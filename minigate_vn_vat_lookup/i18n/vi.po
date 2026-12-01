@@ -1,0 +1,112 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_vn_vat_lookup
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 01:17+0000\n"
+"PO-Revision-Date: 2026-12-01 01:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid "A Vietnamese tax code has 10 digits (branches: 10 digits - 3 digits)."
+msgstr "MST phải gồm 10 số (chi nhánh: 10 số - 3 số)."
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model,name:minigate_vn_vat_lookup.model_res_partner
+msgid "Contact"
+msgstr "Liên hệ"
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid "Contact «%s» already uses this email/phone."
+msgstr "Đã có liên hệ «%s» cùng email/SĐT này."
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid "Could not look up tax code %s (no data or no internet connection)."
+msgstr "Không tra được MST %s (không có dữ liệu hoặc mất mạng)."
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_vn_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vn_vat_lookup.view_partner_form_vn_vat_lookup
+msgid ""
+"Fill company name, address and taxpayer status from the tax code (overwrites"
+" name and address)"
+msgstr "Lấy tên, địa chỉ, tình trạng doanh nghiệp theo MST (ghi đè tên và địa chỉ)"
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_vn_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vn_vat_lookup.view_partner_form_vn_vat_lookup
+msgid "Look up tax code"
+msgstr "Tra MST"
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_partner__vn_vat_normalized
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_users__vn_vat_normalized
+msgid "Normalized VN Tax Code"
+msgstr "MST chuẩn hoá"
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid "Possible duplicate"
+msgstr "Có thể trùng khách"
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_partner__vn_vat_checked_on
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_users__vn_vat_checked_on
+msgid "Tax Code Checked On"
+msgstr "Tra MST lúc"
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid "Tax code %(vat)s already exists on «%(name)s»."
+msgstr "MST %(vat)s đã có ở «%(name)s»."
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid ""
+"Tax code %(vat)s already exists on «%(name)s». Open that contact instead of "
+"creating a new one."
+msgstr "MST %(vat)s đã có ở «%(name)s». Mở liên hệ đó thay vì tạo mới."
+
+#. module: minigate_vn_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vn_vat_lookup/models/res_partner.py:0
+msgid "Tax code already exists"
+msgstr "MST đã có"
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_partner__vn_vat_status
+#: model:ir.model.fields,field_description:minigate_vn_vat_lookup.field_res_users__vn_vat_status
+msgid "Taxpayer Status"
+msgstr "Tình trạng MST"
+
+#. module: minigate_vn_vat_lookup
+#: model:ir.model.fields,help:minigate_vn_vat_lookup.field_res_partner__vn_vat_status
+#: model:ir.model.fields,help:minigate_vn_vat_lookup.field_res_users__vn_vat_status
+msgid "Taxpayer status returned by the tax code lookup (e.g. active)."
+msgstr "Tình trạng người nộp thuế lấy từ tra cứu MST (vd: NNT đang hoạt động)."

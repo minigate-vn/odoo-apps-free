@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_vn_vat_lookup" model="ir.ui.view">
+        <field name="name">res.partner.form.vn.vat.lookup</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet//field[@name='vat']" position="after">
+                <field name="vn_vat_status" invisible="not vn_vat_status"
+                       decoration-danger="vn_vat_status and 'đang hoạt động' not in vn_vat_status"/>
+                <field name="vn_vat_checked_on" invisible="not vn_vat_checked_on"/>
+                <div colspan="2" invisible="not vat">
+                    <button name="action_vn_vat_lookup" type="object" string="Look up tax code" icon="fa-search"
+                            class="btn btn-link p-0"
+                            help="Fill company name, address and taxpayer status from the tax code (overwrites name and address)"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
