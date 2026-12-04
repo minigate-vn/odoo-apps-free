@@ -1,8 +1,9 @@
+/** @odoo-module **/
 // Speech server engine: dictation and reading through the company's speech server (via Odoo, so keys stay on the server).
 // Dictation: the microphone is recorded in short pieces cut at each pause; every piece is turned into text as
 // soon as it ends, so the words appear while you keep speaking.
 import { _t } from "@web/core/l10n/translation";
-import { rpc } from "@web/core/network/rpc";
+import { jsonrpc as rpc } from "@web/core/network/rpc_service";
 import { registry } from "@web/core/registry";
 
 const PAUSE_MS = 700; // a pause this long ends a piece

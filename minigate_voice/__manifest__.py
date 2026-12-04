@@ -5,7 +5,7 @@
                "(natural Vietnamese voices, voices made from a real person's recording, dictation in ~100 languages).",
     "description": "Dictation and read-aloud for every Odoo screen. Browser speech out of the box; optional private "
                    "speech server (Docker, included) or any OpenAI-compatible speech API.",
-    "version": "19.0.1.3.1",
+    "version": "17.0.1.3.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",

@@ -1,3 +1,4 @@
+/** @odoo-module **/
 // Top bar: microphone (speak into the last text box), speaker (read the selection or the text box) and settings.
 import { Component, useState } from "@odoo/owl";
 import { registry } from "@web/core/registry";

@@ -1,9 +1,10 @@
+/** @odoo-module **/
 // Voice Input & Read Aloud: one service shared by the systray, the chatter/Discuss composer and message actions.
 // Speech to text: browser SpeechRecognition (Chrome, Edge, Safari). Text to speech: browser speechSynthesis.
 import { reactive } from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
 import { registry } from "@web/core/registry";
-import { user } from "@web/core/user";
+import { session } from "@web/session";
 
 const STORE_KEY = "minigate_voice.settings";
 const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
@@ -178,7 +179,7 @@ export const voiceService = {
             );
         }
         function lang() {
-            return state.lang || user.lang || document.documentElement.lang || "en-US";
+            return state.lang || session.user_context?.lang?.replace("_", "-") || document.documentElement.lang || "en-US";
         }
         // the most human voices first: Edge's «Online (Natural)», then other online voices, then local ones
         const quality = (v) => (/natural/i.test(v.name) ? 0 : !v.localService ? 1 : 2);

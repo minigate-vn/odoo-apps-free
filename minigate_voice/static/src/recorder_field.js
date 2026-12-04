@@ -1,3 +1,4 @@
+/** @odoo-module **/
 // Recording field: record a voice sample right in the form (or upload a file), listen to it, record again.
 import { Component, onWillUnmount, useState } from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";

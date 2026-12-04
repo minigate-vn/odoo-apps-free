@@ -4,13 +4,13 @@
         <field name="name">minigate.voice.custom.voice.list</field>
         <field name="model">minigate.voice.custom.voice</field>
         <field name="arch" type="xml">
-            <list>
+            <tree>
                 <field name="name"/>
                 <field name="person"/>
                 <field name="seconds"/>
                 <field name="state" widget="badge" decoration-success="state == 'ready'" decoration-danger="state == 'error'"/>
                 <field name="create_date" string="Made on"/>
-            </list>
+            </tree>
         </field>
     </record>
 
@@ -62,7 +62,7 @@
     <record id="custom_voice_action" model="ir.actions.act_window">
         <field name="name">Voices from recordings</field>
         <field name="res_model">minigate.voice.custom.voice</field>
-        <field name="view_mode">list,form</field>
+        <field name="view_mode">tree,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">Make a reading voice from a real person</p>
             <p>Record 8–15 seconds of an employee (who agrees) reading naturally: the speech server then reads every text with that voice.</p>

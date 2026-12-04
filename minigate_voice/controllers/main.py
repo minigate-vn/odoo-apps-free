@@ -36,7 +36,7 @@ class VoicePro(http.Controller):
     def _allowed(self):
         return request.env.user._is_internal()
 
-    @http.route("/minigate_voice/config", type="jsonrpc", auth="user")
+    @http.route("/minigate_voice/config", type="json", auth="user")
     def config(self):
         conf = _conf()
         active = conf["engine"] == "server" and bool(conf["url"]) and self._allowed()
