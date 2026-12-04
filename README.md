@@ -4,7 +4,6 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 
 | Module | Summary |
 |---|---|
-| [`minigate_vn_vat_lookup`](minigate_vn_vat_lookup) | Vietnamese tax code (MST) lookup: auto-fill name, address, province, taxpayer status; block duplicate tax codes; warn on duplicate email/phone |
 | [`minigate_voice`](minigate_voice) | Voice Input & Read Aloud: dictation into any Odoo text box (spoken punctuation), read aloud any selection, chatter or Discuss message; browser speech or your own private speech server (included): natural Vietnamese voices, voices from a real person's recording, ~100 dictation languages |
 
 ## Install
