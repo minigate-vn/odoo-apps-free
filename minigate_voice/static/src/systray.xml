@@ -5,20 +5,20 @@
             <button class="btn o_mg_voice_mic" t-att-class="{ 'o_mg_voice_on': this.state.listening }"
                     t-on-mousedown="(ev) => this.keepFocus(ev)" t-on-click="() => this.voice.toggleListening()"
                     title="Speak into the text box (speech to text)">
-                <i class="oi" t-att-data-icon="this.state.listening ? 'stop_circle' : 'mic'" role="img" aria-label="Microphone"/>
+                <i t-attf-class="fa {{ this.state.listening ? 'fa-stop-circle' : 'fa-microphone' }}" role="img" aria-label="Microphone"/>
             </button>
             <button class="btn o_mg_voice_speaker" t-att-class="{ 'o_mg_voice_on': this.state.speaking }"
                     t-on-mousedown="(ev) => this.keepFocus(ev)" t-on-click="() => this.voice.readSelectionOrField()"
                     title="Read aloud the selected text or the text box">
-                <i class="oi" t-att-data-icon="this.state.speaking ? 'stop_circle' : 'volume_up'" role="img" aria-label="Read aloud"/>
+                <i t-attf-class="fa {{ this.state.speaking ? 'fa-stop-circle' : 'fa-volume-up' }}" role="img" aria-label="Read aloud"/>
             </button>
             <button class="btn px-1 o_mg_voice_cfg" t-on-mousedown="(ev) => this.keepFocus(ev)"
                     t-on-click="() => this.togglePanel()" title="Voice settings">
-                <i class="oi" data-icon="tune" role="img" aria-label="Voice settings"/>
+                <i class="fa fa-sliders" role="img" aria-label="Voice settings"/>
             </button>
             <div t-if="this.ui.open" class="o_mg_voice_panel dropdown-menu show p-3">
                 <div class="fw-bold mb-2">Voice Input &amp; Read Aloud</div>
-                <div t-if="this.state.engine" class="small text-success mb-2"><i class="oi me-1" data-icon="graphic_eq"/>Engine: <t t-out="this.state.engine"/></div>
+                <div t-if="this.state.engine" class="small text-success mb-2"><i class="fa fa-bullhorn me-1"/>Engine: <t t-out="this.state.engine"/></div>
                 <label class="form-label small mb-1">Language</label>
                 <select class="form-select form-select-sm mb-2" t-on-change="(ev) => this.voice.setLang(ev.target.value)">
                     <option value="" t-att-selected="!this.state.lang">Odoo language (<t t-out="this.voice.lang()"/>)</option>
@@ -56,7 +56,7 @@
                 </div>
             </div>
             <div t-if="this.state.listening" class="o_mg_voice_bubble shadow">
-                <i class="oi me-2" data-icon="graphic_eq"/>
+                <i class="fa fa-bullhorn me-2"/>
                 <span t-if="this.state.interim" t-out="this.state.interim"/>
                 <span t-else="" class="text-muted">Listening… speak now</span>
                 <button class="btn btn-sm btn-light ms-3" t-on-mousedown="(ev) => this.keepFocus(ev)" t-on-click="() => this.voice.stopListening()">Stop</button>

@@ -41,7 +41,7 @@ class ResConfigSettings(models.TransientModel):
 
     @api.model
     def _mg_voice_voice_options(self):
-        get = self.env["ir.config_parameter"].sudo().get_str
+        get = self.env["ir.config_parameter"].sudo().get_param
         url, key, current = (get(P + "url") or "").rstrip("/"), get(P + "key") or "", get(P + "voice") or ""
         options = []
         if url:
@@ -59,7 +59,7 @@ class ResConfigSettings(models.TransientModel):
         return options
 
     def set_values(self):
-        get = self.env["ir.config_parameter"].sudo().get_str
+        get = self.env["ir.config_parameter"].sudo().get_param
         before = (get(P + "engine"), get(P + "url"), get(P + "key"))
         res = super().set_values()
         if before != (get(P + "engine"), get(P + "url"), get(P + "key")):

@@ -1,3 +1,5 @@
+import base64
+
 import requests
 
 from odoo import _, api, fields, models
@@ -32,7 +34,7 @@ class VoiceCustomVoice(models.Model):
     _name_uniq = models.Constraint("unique(name)", "Another voice already has this name.")
 
     def _server(self):
-        get = self.env["ir.config_parameter"].sudo().get_str
+        get = self.env["ir.config_parameter"].sudo().get_param
         url = (get(P + "url") or "").rstrip("/")
         if get(P + "engine") != "server" or not url:
             raise UserError(_("Turn on the speech server first: Settings › Voice Input & Read Aloud › Speech server."))
@@ -55,8 +57,8 @@ class VoiceCustomVoice(models.Model):
             if not rec.sample:
                 raise UserError(_("Record or upload the sample first."))
             url, headers = self._server()
-            data = rec.sample.content  # Odoo 20: a BinaryValue holding the raw bytes
-            name = rec.sample_filename or rec.sample.filename or "sample.webm"
+            data = base64.b64decode(rec.with_context(bin_size=False).sample)
+            name = rec.sample_filename or "sample.webm"
             try:
                 res = requests.post(url + "/voices", headers=headers, timeout=180,
                                     data={"name": rec.name}, files={"file": (name, data)})
@@ -74,7 +76,7 @@ class VoiceCustomVoice(models.Model):
         self.ensure_one()
         if self.state != "ready":
             raise UserError(_("Make the voice first."))
-        self.env["ir.config_parameter"].sudo().set_str(P + "voice", self.name)
+        self.env["ir.config_parameter"].sudo().set_param(P + "voice", self.name)
         return {"type": "ir.actions.client", "tag": "display_notification",
                 "params": {"title": _("Voice Input & Read Aloud"), "type": "success", "sticky": False,
                            "message": _("«%s» now reads for everyone who has not picked a voice.", self.name)}}

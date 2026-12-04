@@ -12,7 +12,7 @@ MAX_TEXT = 4000
 
 
 def _conf():
-    get = request.env["ir.config_parameter"].sudo().get_str
+    get = request.env["ir.config_parameter"].sudo().get_param
     return {
         "engine": get(P + "engine", "browser"),
         "url": (get(P + "url") or "").rstrip("/"),

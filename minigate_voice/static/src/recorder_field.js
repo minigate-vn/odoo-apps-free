@@ -1,20 +1,20 @@
 // Recording field: record a voice sample right in the form (or upload a file), listen to it, record again.
-import { Component, onWillUnmount, proxy, useProps } from "@odoo/owl";
+import { Component, onWillUnmount, useState } from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
-import { BinaryField, binaryField, binaryFieldProps } from "@web/views/fields/binary/binary_field";
+import { BinaryField, binaryField } from "@web/views/fields/binary/binary_field";
 
 const MAX_SECONDS = 20;
 
 export class VoiceRecorderField extends Component {
     static template = "minigate_voice.VoiceRecorderField";
     static components = { BinaryField };
-    props = useProps(binaryFieldProps);
+    static props = { ...BinaryField.props };
 
     setup() {
         this.notification = useService("notification");
-        this.rec = proxy({ recording: false, seconds: 0, url: "", level: 0 });
+        this.rec = useState({ recording: false, seconds: 0, url: "", level: 0 });
         this.mic = null;
         onWillUnmount(() => {
             this.stop(true);
@@ -103,7 +103,7 @@ export class VoiceRecorderField extends Component {
         const reader = new FileReader();
         reader.onload = () => {
             const filename = `voice-sample-${new Date().toISOString().slice(0, 19).replace(/[T:]/g, "-")}.${ext}`;
-            const changes = { [this.props.name]: { filename, content: reader.result.split(",")[1] } };
+            const changes = { [this.props.name]: reader.result.split(",")[1] };
             if (this.props.fileNameField) {
                 changes[this.props.fileNameField] = filename;
             }
