@@ -12,67 +12,155 @@
     <div class="oe_row oe_spaced">
         <h2 class="oe_slogan">What it does</h2>
         <ul>
-            <li><b>Microphone in the top bar.</b> Click in any text box (a task description, a note, an email, a chatter message, a Discuss chat), press the microphone and speak: the words are typed where the cursor is.</li>
-            <li><b>Spoken punctuation.</b> Say &#171;comma&#187;, &#171;period&#187;, &#171;question mark&#187;, &#171;new line&#187; (or &#171;d&#7845;u ph&#7849;y&#187;, &#171;ch&#7845;m c&#226;u&#187;, &#171;d&#7845;u h&#7887;i&#187;, &#171;xu&#7889;ng d&#242;ng&#187; in Vietnamese).</li>
-            <li><b>Speaker in the top bar.</b> Select any text on the page (or click in a text box) and press the speaker: Odoo reads it aloud. Works on emails shown in frames too.</li>
-            <li><b>&#171;Read aloud&#187; on every chatter and Discuss message.</b></li>
-            <li><b>21 languages</b> for dictation and reading, voice and reading speed chosen by each user (&#9881; button).</li>
-            <li><b>Nothing to install to start:</b> out of the box it uses the speech of the browser (Chrome, Edge, Safari). In Microsoft Edge, pick a &#9733; &#171;Online (Natural)&#187; voice for a reading that sounds like a person.</li>
+            <li><b>Dictation:</b> a microphone in the top bar types what you say into the text box where your cursor is: notes, descriptions, emails, chatter and Discuss messages.</li>
+            <li><b>Spoken punctuation:</b> say "comma", "period", "question mark", "new line".</li>
+            <li><b>Read aloud:</b> a speaker in the top bar reads the selected text; every chatter and Discuss message has a "Read aloud" item.</li>
+            <li><b>Each user chooses</b> the language (21 languages), the reading voice and the reading speed.</li>
+            <li><b>Nothing to set up to start:</b> it uses the speech of the browser. Optional: your own private speech server (included in the app), or any OpenAI-compatible speech service.</li>
         </ul>
     </div>
 </section>
 
 <section class="oe_container">
     <div class="oe_row oe_spaced">
-        <h3 class="oe_slogan">The microphone, the speaker and the voice settings in the top bar</h3>
+        <h2 class="oe_slogan">How to use</h2>
+
+        <h3>1. Install</h3>
+        <p>Apps &rsaquo; search <b>Voice Input</b> &rsaquo; <b>Activate</b>. Reload the page: three new buttons appear in the top bar,
+           the microphone, the speaker and the voice settings.</p>
+
+        <h3>2. Type with your voice</h3>
+        <ol>
+            <li>Click in the text box where the words must go, for example <b>Log note</b> in the chatter.</li>
+            <li>Press the <b>microphone</b> in the top bar. The first time, the browser asks for the microphone: press <b>Allow</b>.</li>
+            <li>Speak. What you say appears in the bubble, then in the text box. Say "comma" or "period" for punctuation.
+                Press <b>Stop</b> (or the microphone again) when you are done.</li>
+        </ol>
         <div class="oe_span12">
-            <img src="shot_topbar.png" class="oe_picture oe_screenshot" alt="Voice buttons and settings panel in the Odoo top bar"/>
+            <img src="step_dictate.png" class="oe_picture oe_screenshot" alt="Dictation: 1 text box, 2 microphone, 3 listening bubble"/>
+        </div>
+
+        <h3>3. Listen to a text</h3>
+        <ol>
+            <li>Select the text to read with the mouse (or click in a text box to read all of it).</li>
+            <li>Press the <b>speaker</b> in the top bar. Press it again to stop.</li>
+            <li>Or, on any chatter or Discuss message: open the message menu (&#8942;) and choose <b>Read aloud</b>.</li>
+        </ol>
+        <div class="oe_span12">
+            <img src="step_read.png" class="oe_picture oe_screenshot" alt="Read aloud: 1 selected text, 2 speaker, 3 Read aloud on a message"/>
+        </div>
+
+        <h3>4. Choose the language, the voice and the speed</h3>
+        <ol>
+            <li>Press the <b>settings</b> button next to the speaker.</li>
+            <li><b>Language</b>: the language you speak and that is read (by default the Odoo language of the user).</li>
+            <li><b>Reading voice</b>: the voices of your browser and computer. In Microsoft Edge, the voices marked &#9733; ("Online (Natural)") sound like a real person.</li>
+            <li><b>Reading speed</b>: from 0.6&times; to 1.6&times;.</li>
+        </ol>
+        <p>Each user's choices are kept in his or her browser.</p>
+        <div class="oe_span12">
+            <img src="step_panel.png" class="oe_picture oe_screenshot" alt="Voice settings: 1 settings button, 2 language, 3 voice, 4 speed"/>
+        </div>
+
+        <h3>5. Optional: use your own speech server</h3>
+        <p>Use it when the audio must stay in your company, for Firefox (which has no dictation of its own),
+           or for better Vietnamese voices. First start the server (see <b>Setup</b> below), then:</p>
+        <ol>
+            <li>Settings &rsaquo; <b>Voice Input &amp; Read Aloud</b> &rsaquo; Speech engine: <b>Speech server</b>.</li>
+            <li><b>Server Address</b>: <code>http://voice-server:9300/v1</code> (Odoo and the server in the same Docker network)
+                or <code>http://&lt;server-ip&gt;:9300/v1</code>.</li>
+            <li><b>API Key</b>: the key written in the server's <code>.env</code> file. Press <b>Save</b>.</li>
+            <li>Press <b>Test connection</b>: a green message says "Connected" and how many voices the server has.</li>
+            <li><b>Voices from recordings</b>: see step 6.</li>
+        </ol>
+        <p>Also works with OpenAI or any OpenAI-compatible speech service: type its address and key, and its model names.</p>
+        <div class="oe_span12">
+            <img src="step_settings.png" class="oe_picture oe_screenshot" alt="Speech server settings: 1 engine, 2 address, 3 key, 4 test, 5 voices from recordings"/>
+        </div>
+
+        <h3>6. Optional: a reading voice from a real person</h3>
+        <p>Needs the speech server. Settings &rsaquo; Voice Input &amp; Read Aloud &rsaquo; <b>Voices from recordings</b> &rsaquo; <b>New</b>:</p>
+        <ol>
+            <li>Give the voice a name and write whose voice it is.</li>
+            <li>Tick <b>The person agreed</b>: only make the voice of someone who agreed to it.</li>
+            <li>Press <b>Start recording</b> and read the text shown, calmly, in a quiet room (8 to 15 seconds), then <b>Stop</b>.
+                Or upload a recording (common audio files: wav, mp3, m4a, ogg, webm).</li>
+            <li>Press <b>Make the voice</b> (about 10 seconds). The voice now appears in every voice list.
+                Deleting the record in Odoo deletes the voice on the server.</li>
+        </ol>
+        <div class="oe_span12">
+            <img src="step_recording.png" class="oe_picture oe_screenshot" alt="Voice from a recording: 1 name, 2 consent, 3 record, 4 make the voice"/>
         </div>
     </div>
 </section>
 
 <section class="oe_container oe_dark">
     <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan">Optional: your own private speech server (included, free)</h2>
-        <p>For companies that do not want the audio to leave their network, the app comes with a speech server
-           (folder <code>voice_server</code>, Docker, runs on a normal CPU, no graphics card):</p>
+        <h2 class="oe_slogan">Setup of the speech server (optional)</h2>
+        <p>The server is in the folder <code>minigate_voice/voice_server</code> of this app. It needs Docker on a 64-bit Linux server:
+           about 3 GB of RAM, 3 GB of disk, no graphics card.</p>
+<pre>cd minigate_voice/voice_server
+echo "VOICE_KEY=$(openssl rand -hex 16)" &gt; .env     # write the same key in Odoo
+docker compose up -d                                # the first start downloads about 2.5 GB of models
+docker logs -f voice-server                         # wait for "ready in ..."</pre>
         <ul>
-            <li><b>Dictation in about 100 languages</b> with punctuation (Whisper models), in every browser, including Firefox.</li>
-            <li><b>24 natural Vietnamese voices</b> (North, Central, South) and English, French, Spanish, Italian, Portuguese, Hindi voices.</li>
-            <li><b>A voice made from a real person.</b> Record 8&#8211;15 seconds of an employee (who agrees) right in Odoo: the server then reads every text with that voice.</li>
-            <li>Long texts are read in pieces with natural pauses at commas and full stops.</li>
-            <li>Or connect OpenAI, or any OpenAI-compatible speech service, with its key: same settings screen.</li>
+            <li><b>Odoo in Docker on the same machine:</b> in <code>docker-compose.yml</code>, uncomment the two <code>networks</code> parts
+                and write the name of Odoo's Docker network (<code>docker network ls</code>) instead of <code>odoo_default</code>, then use <code>http://voice-server:9300/v1</code>.</li>
+            <li><b>Odoo on another machine:</b> uncomment <code>ports: ["9300:9300"]</code>, open port 9300 to the Odoo server only,
+                and use <code>http://&lt;server-ip&gt;:9300/v1</code>.</li>
+            <li>Speed on an ordinary 8-core CPU: 5 seconds of speech become text in about 3.5 seconds (1.5 seconds with
+                <code>STT_MODEL=small</code>); a sentence is read in about 2 seconds.</li>
         </ul>
-        <p>Settings &#8250; <i>Voice Input &amp; Read Aloud</i>: choose &#171;Speech server&#187;, type the address and key, press <i>Test connection</i>.
-           Each user can still choose to read with the company server or with the browser's voices.</p>
     </div>
 </section>
 
 <section class="oe_container">
     <div class="oe_row oe_spaced">
-        <h3 class="oe_slogan">Settings: browser speech or your own speech server</h3>
-        <div class="oe_span12">
-            <img src="shot_settings.png" class="oe_picture oe_screenshot" alt="Voice settings in Odoo Settings"/>
-        </div>
-        <h3 class="oe_slogan">A reading voice from a real person's recording</h3>
-        <div class="oe_span12">
-            <img src="shot_recording.png" class="oe_picture oe_screenshot" alt="Record a voice sample in Odoo"/>
-        </div>
+        <h2 class="oe_slogan">Compatibility</h2>
+        <table class="table table-bordered">
+            <tr><th>Odoo version</th><th>Community</th><th>Enterprise</th></tr>
+            <tr><td>17.0, 18.0, 19.0, 20.0</td><td>Yes (tested)</td><td>Yes: the app only uses modules Enterprise also has (web, mail, base_setup)</td></tr>
+        </table>
+        <ul>
+            <li>Tested on Odoo Community. Works the same on Enterprise; tell us if you see a difference.</li>
+            <li>Odoo.sh and your own server (on-premise). Odoo Online does not allow apps from the store.</li>
+            <li>Browsers: Chrome, Edge and Safari for dictation with the browser's speech; every browser, Firefox included, with the speech server.</li>
+        </ul>
     </div>
 </section>
 
 <section class="oe_container oe_dark">
     <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan">Privacy</h2>
+        <h2 class="oe_slogan">Limits</h2>
         <ul>
-            <li>Browser speech: Chrome and Edge send the dictated audio to Google / Microsoft, Safari to Apple; Edge's online voices send the text to be read to Microsoft. The settings panel tells each user.</li>
-            <li>Speech server: audio and text go only to your server, through Odoo (the server key never reaches the browser). Recordings used to make voices stay in your Odoo and on your server; deleting the voice in Odoo deletes it on the server.</li>
-            <li>Only make a voice of someone who agreed to it: the app asks for this consent before making the voice.</li>
+            <li>With the browser's speech, Chrome and Edge send the dictated audio to Google / Microsoft, Safari to Apple;
+                Edge's Natural voices send the text to be read to Microsoft. The settings panel tells each user. Use the speech server to keep everything in your company.</li>
+            <li>The speech server has natural Vietnamese voices built in. Voices for English, French, Spanish, Italian, Portuguese and Hindi
+                need the optional Kokoro model (see <code>voice_server/README.md</code>); without it, use the browser's voices for those languages.</li>
+            <li>Voices made from a recording are made by the Vietnamese voice engine: they read Vietnamese text.</li>
+            <li>The microphone only works on pages opened with <b>https://</b> (or on localhost): this is a browser rule.</li>
         </ul>
-        <h2 class="oe_slogan">Versions and support</h2>
-        <p>Available for Odoo 17, 18, 19 and 20 (Community and Enterprise). Need it for an older version, or a custom change?
-           Write to us: we make it for you.</p>
-        <p>MINIGATE Technology Co., Ltd. (Ho Chi Minh City, Vietnam) &#8212; custom Odoo modules, upgrades and support.
-           <a href="https://minigate.com.vn" target="_blank">minigate.com.vn</a></p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">FAQ</h2>
+        <p><b>The microphone button does nothing / "not allowed".</b> Open Odoo with https://, then allow the microphone:
+           click the lock icon left of the address, Microphone &rsaquo; Allow, and reload the page.</p>
+        <p><b>The panel says "This browser cannot turn speech into text".</b> Firefox has no dictation of its own: use Chrome, Edge or Safari, or the speech server.</p>
+        <p><b>The reading voice sounds robotic.</b> Open Odoo in Microsoft Edge and choose a &#9733; "Online (Natural)" voice, or use the speech server.</p>
+        <p><b>"Test connection" fails.</b> Check that the server is running (<code>docker ps</code>), that the address ends with <code>/v1</code>,
+           that Odoo can reach it (same Docker network, or port 9300 open) and that the key is the same as in <code>.env</code>.</p>
+        <p><b>Dictation writes in the wrong language.</b> Choose the language in the settings panel (step 4).</p>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Support</h2>
+        <p>Questions, a bug, or a version older than 17.0? Write to <a href="mailto:lienhe@minigate.com.vn">lienhe@minigate.com.vn</a>.</p>
+        <p>MINIGATE Technology Co., Ltd. (Ho Chi Minh City, Vietnam) &mdash; custom Odoo modules, upgrades and support.
+           Need a module of your own? <a href="https://minigate.com.vn" target="_blank">minigate.com.vn</a></p>
     </div>
 </section>

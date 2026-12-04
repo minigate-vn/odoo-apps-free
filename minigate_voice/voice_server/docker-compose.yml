@@ -19,3 +19,7 @@ services:
     # networks: [odoo_default]
 volumes:
   voice-models:
+# Odoo's Docker network (see «docker network ls»), needed when you uncomment «networks» above:
+# networks:
+#   odoo_default:
+#     external: true
