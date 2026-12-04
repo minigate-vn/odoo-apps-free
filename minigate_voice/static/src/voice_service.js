@@ -1,6 +1,6 @@
 // Voice Input & Read Aloud: one service shared by the systray, the chatter/Discuss composer and message actions.
 // Speech to text: browser SpeechRecognition (Chrome, Edge, Safari). Text to speech: browser speechSynthesis.
-import { reactive } from "@odoo/owl";
+import { proxy } from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
 import { registry } from "@web/core/registry";
 import { user } from "@web/core/user";
@@ -125,7 +125,7 @@ export const voiceService = {
         } catch {
             saved = {};
         }
-        const state = reactive({
+        const state = proxy({
             canListen: Boolean(Recognition),
             canSpeak: Boolean(synth),
             listening: false,

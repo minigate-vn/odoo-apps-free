@@ -1,5 +1,5 @@
 // Top bar: microphone (speak into the last text box), speaker (read the selection or the text box) and settings.
-import { Component, useState } from "@odoo/owl";
+import { Component, proxy } from "@odoo/owl";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 
@@ -8,11 +8,10 @@ export class VoiceSystray extends Component {
 
     setup() {
         this.voice = useService("minigate_voice");
-        this.ui = useState({ open: false });
-        this.voiceState = useState(this.voice.state);
+        this.ui = proxy({ open: false });
     }
     get state() {
-        return this.voiceState;
+        return this.voice.state;
     }
     get browserMode() {
         return Boolean(this.state.engine) && this.state.readWith === "browser";

@@ -9,7 +9,6 @@
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
-    "support": "lienhe@minigate.com.vn",
     "license": "LGPL-3",
     "depends": ["web", "mail", "base_setup"],
     "data": [

@@ -4,10 +4,10 @@
         <div class="o_mg_voice_recorder d-flex flex-column gap-2 w-100">
             <div t-if="!this.props.readonly" class="d-flex align-items-center gap-2">
                 <button t-if="!this.rec.recording" type="button" class="btn btn-danger o_mg_rec_start" t-on-click="() => this.start()">
-                    <i class="fa fa-microphone me-1"/>Start recording
+                    <i class="oi me-1" data-icon="mic"/>Start recording
                 </button>
                 <button t-else="" type="button" class="btn btn-dark o_mg_rec_stop" t-on-click="() => this.stop()">
-                    <i class="fa fa-stop-circle me-1"/>Stop (<t t-out="this.rec.seconds"/> s)
+                    <i class="oi me-1" data-icon="stop_circle"/>Stop (<t t-out="this.rec.seconds"/> s)
                 </button>
                 <div t-if="this.rec.recording" class="progress flex-grow-1" style="height: 8px; max-width: 220px;">
                     <div class="progress-bar bg-danger" t-att-style="'width:' + this.rec.level + '%'"/>
