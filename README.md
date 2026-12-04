@@ -17,3 +17,5 @@ LGPL-3.0 or later — see [LICENSE](LICENSE) and [COPYING](COPYING).
 ## Contact
 
 https://minigate.com.vn
+
+| `minigate_topbar_user_name` | Show User Name in Top Bar: always show the logged-in user's name next to the avatar |
