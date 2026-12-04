@@ -31,7 +31,7 @@ class VoiceCustomVoice(models.Model):
     seconds = fields.Float("Speech used (s)", readonly=True, digits=(4, 1))
     message = fields.Char(readonly=True)
 
-    _name_uniq = models.Constraint("unique(name)", "Another voice already has this name.")
+    _sql_constraints = [("name_uniq", "unique(name)", "Another voice already has this name.")]
 
     def _server(self):
         get = self.env["ir.config_parameter"].sudo().get_param
