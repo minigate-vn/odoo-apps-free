@@ -1,0 +1,21 @@
+# Speech server for «Voice Input & Read Aloud». Start: docker compose up -d   (first start downloads the models, ~2.5 GB, a few minutes)
+# Odoo › Settings › Voice Input & Read Aloud › Server address: http://voice-server:9300/v1 (same Docker network) or http://<server-ip>:9300/v1
+services:
+  voice-server:
+    build: .
+    image: minigate/voice-server:1.2
+    container_name: voice-server
+    restart: unless-stopped
+    environment:
+      VOICE_KEY: ${VOICE_KEY:-}          # set a key and type the same key in Odoo
+      STT_MODEL: ${STT_MODEL:-medium}    # small = faster, medium = more accurate
+      STT_THREADS: ${STT_THREADS:-8}
+      TTS_VOICE: ${TTS_VOICE:-Ngọc Huyền}
+    volumes:
+      - voice-models:/models
+    # Odoo in the same Docker network reaches it as http://voice-server:9300/v1 (join Odoo's network below).
+    # To reach it from another machine instead, publish the port and set VOICE_KEY:
+    # ports: ["9300:9300"]
+    # networks: [odoo_default]
+volumes:
+  voice-models:

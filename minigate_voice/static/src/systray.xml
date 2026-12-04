@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="minigate_voice.Systray">
+        <div class="o_mg_voice o-dropdown d-flex align-items-center position-relative">
+            <button class="btn o_mg_voice_mic" t-att-class="{ 'o_mg_voice_on': this.state.listening }"
+                    t-on-mousedown="(ev) => this.keepFocus(ev)" t-on-click="() => this.voice.toggleListening()"
+                    title="Speak into the text box (speech to text)">
+                <i t-attf-class="fa {{ this.state.listening ? 'fa-stop-circle' : 'fa-microphone' }}" role="img" aria-label="Microphone"/>
+            </button>
+            <button class="btn o_mg_voice_speaker" t-att-class="{ 'o_mg_voice_on': this.state.speaking }"
+                    t-on-mousedown="(ev) => this.keepFocus(ev)" t-on-click="() => this.voice.readSelectionOrField()"
+                    title="Read aloud the selected text or the text box">
+                <i t-attf-class="fa {{ this.state.speaking ? 'fa-stop-circle' : 'fa-volume-up' }}" role="img" aria-label="Read aloud"/>
+            </button>
+            <button class="btn px-1 o_mg_voice_cfg" t-on-mousedown="(ev) => this.keepFocus(ev)"
+                    t-on-click="() => this.togglePanel()" title="Voice settings">
+                <i class="fa fa-sliders" role="img" aria-label="Voice settings"/>
+            </button>
+            <div t-if="this.ui.open" class="o_mg_voice_panel dropdown-menu show p-3">
+                <div class="fw-bold mb-2">Voice Input &amp; Read Aloud</div>
+                <div t-if="this.state.engine" class="small text-success mb-2"><i class="fa fa-bullhorn me-1"/>Engine: <t t-out="this.state.engine"/></div>
+                <label class="form-label small mb-1">Language</label>
+                <select class="form-select form-select-sm mb-2" t-on-change="(ev) => this.voice.setLang(ev.target.value)">
+                    <option value="" t-att-selected="!this.state.lang">Odoo language (<t t-out="this.voice.lang()"/>)</option>
+                    <t t-foreach="this.voice.LANGUAGES" t-as="l" t-key="l[0]">
+                        <option t-att-value="l[0]" t-att-selected="this.state.lang === l[0]" t-out="l[1]"/>
+                    </t>
+                </select>
+                <t t-if="this.state.engine">
+                    <label class="form-label small mb-1">Read aloud with</label>
+                    <select class="form-select form-select-sm mb-2 o_mg_voice_readwith" t-on-change="(ev) => this.voice.setReadWith(ev.target.value)">
+                        <option value="" t-att-selected="!this.browserMode">Company speech server (private)</option>
+                        <option value="browser" t-att-selected="this.browserMode">This browser's voices (Edge: most natural)</option>
+                    </select>
+                </t>
+                <label class="form-label small mb-1">Reading voice</label>
+                <select class="form-select form-select-sm mb-2 o_mg_voice_voice" t-on-change="(ev) => this.voice.setVoice(ev.target.value)">
+                    <option value="" t-att-selected="!this.chosenVoice">Automatic<t t-if="this.autoVoiceLabel"> (<t t-out="this.autoVoiceLabel"/>)</t></option>
+                    <t t-foreach="this.voicesForLang" t-as="v" t-key="v.uri">
+                        <option t-att-value="v.uri" t-att-selected="this.chosenVoice === v.uri"><t t-if="v.natural">★ </t><t t-out="v.name"/> (<t t-out="v.lang"/>)</option>
+                    </t>
+                </select>
+                <div t-if="(!this.state.engine or this.browserMode) and this.naturalHint" class="small text-warning-emphasis mb-2">
+                    For a voice that sounds like a real person, open Odoo in Microsoft Edge and pick «Microsoft HoaiMy Online (Natural)» (Vietnamese) or another ★ voice.
+                </div>
+                <div t-if="this.browserMode" class="small text-muted mb-2">
+                    The browser's online voices send the text to the browser maker (Microsoft for Edge) to be read. Dictation still uses the company server.
+                </div>
+                <label class="form-label small mb-1">Reading speed: <t t-out="this.state.rate"/>×</label>
+                <input type="range" class="form-range mb-2" min="0.6" max="1.6" step="0.1" t-att-value="this.state.rate"
+                       t-on-change="(ev) => this.voice.setRate(ev.target.value)"/>
+                <div class="small text-muted">
+                    <div t-if="!this.state.canListen" class="text-danger">This browser cannot turn speech into text: use Chrome, Edge or Safari.</div>
+                    <div>Say «comma», «period», «question mark», «new line» (or «dấu phẩy», «chấm câu», «dấu hỏi», «xuống dòng») to add punctuation.</div>
+                    <div t-if="!this.state.engine" class="mt-1">Speech to text is done by your browser (Chrome/Edge send the audio to Google, Safari to Apple). Reading aloud uses the voices installed on this device.</div>
+                </div>
+            </div>
+            <div t-if="this.state.listening" class="o_mg_voice_bubble shadow">
+                <i class="fa fa-bullhorn me-2"/>
+                <span t-if="this.state.interim" t-out="this.state.interim"/>
+                <span t-else="" class="text-muted">Listening… speak now</span>
+                <button class="btn btn-sm btn-light ms-3" t-on-mousedown="(ev) => this.keepFocus(ev)" t-on-click="() => this.voice.stopListening()">Stop</button>
+            </div>
+        </div>
+    </t>
+</templates>

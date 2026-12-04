@@ -1,0 +1,33 @@
+.o_mg_voice {
+    .o_mg_voice_on i {
+        color: var(--bs-danger, #dc3545);
+        animation: o_mg_voice_pulse 1s ease-in-out infinite;
+    }
+    .o_mg_voice_panel {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: auto;
+        width: 320px;
+        z-index: 1060;
+    }
+    .o_mg_voice_bubble {
+        position: fixed;
+        left: 50%;
+        bottom: 24px;
+        transform: translateX(-50%);
+        max-width: 90vw;
+        display: flex;
+        align-items: center;
+        padding: 10px 16px;
+        border-radius: 24px;
+        background: var(--bs-body-bg, #fff);
+        color: var(--bs-body-color, #222);
+        border: 1px solid var(--bs-border-color, #ddd);
+        z-index: 1070;
+        i { color: var(--bs-danger, #dc3545); }
+    }
+}
+@keyframes o_mg_voice_pulse {
+    50% { opacity: 0.35; }
+}

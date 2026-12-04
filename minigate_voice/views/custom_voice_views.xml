@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="custom_voice_view_list" model="ir.ui.view">
+        <field name="name">minigate.voice.custom.voice.list</field>
+        <field name="model">minigate.voice.custom.voice</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="person"/>
+                <field name="seconds"/>
+                <field name="state" widget="badge" decoration-success="state == 'ready'" decoration-danger="state == 'error'"/>
+                <field name="create_date" string="Made on"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="custom_voice_view_form" model="ir.ui.view">
+        <field name="name">minigate.voice.custom.voice.form</field>
+        <field name="model">minigate.voice.custom.voice</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_make_voice" type="object" string="Make the voice" class="btn-primary" invisible="state == 'ready'"/>
+                    <button name="action_make_voice" type="object" string="Make it again" invisible="state != 'ready'"/>
+                    <button name="action_use_as_default" type="object" string="Use as default voice" invisible="state != 'ready'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Lan – reception" readonly="state == 'ready'"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="person"/>
+                            <field name="consent"/>
+                        </group>
+                        <group>
+                            <field name="seconds" invisible="state != 'ready'"/>
+                            <field name="message" invisible="not message"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="status">
+                        <b>How to record a voice that sounds like the person</b>
+                        <ol class="mb-1">
+                            <li>Quiet room, phone or headset microphone about 20 cm from the mouth.</li>
+                            <li>Press <b>Start recording</b> and read the text below the way you speak to a customer: calm, not too fast, with real pauses at commas and full stops.</li>
+                            <li>Press <b>Stop</b>, listen, record again if there is noise. 8–15 seconds is enough.</li>
+                            <li>Tick «The person agreed», then <b>Make the voice</b> (about 10 seconds).</li>
+                        </ol>
+                        <div class="mt-2 p-2 bg-white border rounded fs-5">Hello, I am happy to work with you. The weather is nice today, so let's start a little early. If anything is unclear, just ask me, and I will answer right away.</div>
+                    </div>
+                    <group>
+                        <field name="sample" filename="sample_filename" widget="mg_voice_recorder"/>
+                        <field name="sample_filename" invisible="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="custom_voice_action" model="ir.actions.act_window">
+        <field name="name">Voices from recordings</field>
+        <field name="res_model">minigate.voice.custom.voice</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Make a reading voice from a real person</p>
+            <p>Record 8–15 seconds of an employee (who agrees) reading naturally: the speech server then reads every text with that voice.</p>
+        </field>
+    </record>
+</odoo>

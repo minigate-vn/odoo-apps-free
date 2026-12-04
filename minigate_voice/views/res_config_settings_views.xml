@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.voice</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='languages_setting_container']" position="after">
+                <block title="Voice Input &amp; Read Aloud" name="mg_voice_setting_container">
+                    <setting string="Speech engine" help="Speak instead of typing, and read texts aloud, with your own speech server or a paid speech service.">
+                        <field name="mg_voice_engine" widget="radio"/>
+                        <div class="content-group mt-2" invisible="mg_voice_engine != 'server'">
+                            <div class="row mt-1">
+                                <label for="mg_voice_url" class="col-lg-4 o_light_label"/>
+                                <field name="mg_voice_url" class="col-lg-8" placeholder="http://voice-server:9300/v1"/>
+                            </div>
+                            <div class="row mt-1">
+                                <label for="mg_voice_key" class="col-lg-4 o_light_label"/>
+                                <field name="mg_voice_key" class="col-lg-8" password="True"/>
+                            </div>
+                            <div class="row mt-1">
+                                <label for="mg_voice_voice" class="col-lg-4 o_light_label"/>
+                                <field name="mg_voice_voice" class="col-lg-8"/>
+                            </div>
+                            <div class="row mt-1">
+                                <label for="mg_voice_stt_model" class="col-lg-4 o_light_label"/>
+                                <field name="mg_voice_stt_model" class="col-lg-8"/>
+                            </div>
+                            <div class="row mt-1">
+                                <label for="mg_voice_tts_model" class="col-lg-4 o_light_label"/>
+                                <field name="mg_voice_tts_model" class="col-lg-8"/>
+                            </div>
+                            <button name="action_mg_voice_test" type="object" string="Test connection" icon="oi-arrow-right" class="btn-link mt-2"/>
+                            <button name="%(minigate_voice.custom_voice_action)d" type="action" string="Voices from recordings (a real person's voice)" icon="oi-arrow-right" class="btn-link mt-1"/>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

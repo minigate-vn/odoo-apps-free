@@ -1,0 +1,780 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_voice
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 12:58+0000\n"
+"PO-Revision-Date: 2026-12-04 12:58+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__sample
+msgid "8 to 15 seconds of this person reading naturally, in a quiet room."
+msgstr "8–15 giây người này đọc tự nhiên, trong phòng yên tĩnh."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "<b>How to record a voice that sounds like the person</b>"
+msgstr "<b>Cách thu để giọng đọc giống người thật</b>"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "A voice that is ready cannot be renamed: delete it and make it again."
+msgstr "Giọng đã tạo không đổi tên được: xoá rồi tạo lại."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_key
+msgid "API Key"
+msgstr "Khoá API"
+
+#. module: minigate_voice
+#: model:ir.model.constraint,message:minigate_voice.constraint_minigate_voice_custom_voice_name_uniq
+msgid "Another voice already has this name."
+msgstr "Đã có giọng khác mang tên này."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Automatic"
+msgstr "Tự chọn"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_url
+msgid ""
+"Base address of the speech API, ending with /v1. Your own server: "
+"http://voice-server:9300/v1. OpenAI: https://api.openai.com/v1"
+msgstr ""
+"Địa chỉ gốc của dịch vụ giọng nói, kết thúc bằng /v1. Máy chủ riêng: "
+"http://voice-server:9300/v1. OpenAI: https://api.openai.com/v1"
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__res_config_settings__mg_voice_engine__browser
+msgid "Browser (free, built in)"
+msgstr "Trình duyệt (miễn phí, có sẵn)"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_engine
+msgid ""
+"Browser: the speech of Chrome/Edge/Safari. Speech server: your own speech "
+"server (folder voice_server of this app), OpenAI, or any OpenAI-compatible "
+"speech API."
+msgstr ""
+"Trình duyệt: giọng nói có sẵn của Chrome/Edge/Safari. Máy chủ giọng nói: máy"
+" chủ riêng của công ty (thư mục voice_server trong app này), OpenAI, hoặc "
+"dịch vụ tương thích OpenAI."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Cannot reach %(url)s: %(err)s"
+msgstr "Không kết nối được %(url)s: %(err)s"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Cannot reach the speech server: %s"
+msgstr "Không kết nối được máy chủ giọng nói: %s"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "Click in a text box first, then press the microphone."
+msgstr "Bấm vào một ô chữ trước, rồi bấm micro."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Company speech server (private)"
+msgstr "Máy chủ giọng nói của công ty (kín)"
+
+#. module: minigate_voice
+#: model:ir.model,name:minigate_voice.model_res_config_settings
+msgid "Config Settings"
+msgstr "Cài đặt cấu hình"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Connected."
+msgstr "Đã kết nối."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Connected. %s voices available."
+msgstr "Đã kết nối. Có %s giọng đọc."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_voice
+msgid "Default Voice"
+msgstr "Giọng đọc mặc định"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_stt_model
+msgid "Dictation Model"
+msgstr "Mô hình nghe giọng"
+
+#. module: minigate_voice
+#: model:ir.module.module,description:base.module_minigate_voice
+msgid ""
+"Dictation and read-aloud for every Odoo screen. Browser speech out of the "
+"box; optional private speech server (Docker, included) or any OpenAI-"
+"compatible speech API."
+msgstr ""
+"Nói thành chữ và đọc to trên mọi màn hình Odoo. Dùng ngay giọng của trình "
+"duyệt; tuỳ chọn máy chủ giọng nói riêng (Docker, có sẵn) hoặc dịch vụ tương "
+"thích OpenAI."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__display_name
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Engine:"
+msgstr "Bộ đọc:"
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__minigate_voice_custom_voice__state__error
+msgid "Failed"
+msgstr "Lỗi"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__sample_filename
+msgid "File name"
+msgstr "Tên file"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Fill in the server address first."
+msgstr "Hãy điền địa chỉ máy chủ trước."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"For a voice that sounds like a real person, open Odoo in Microsoft Edge and "
+"pick «Microsoft HoaiMy Online (Natural)» (Vietnamese) or another ★ voice."
+msgstr ""
+"Muốn giọng nghe như người thật: mở Odoo bằng Microsoft Edge rồi chọn "
+"«Microsoft HoaiMy Online (Natural)» (tiếng Việt) hoặc giọng khác có ★."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__id
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_tts_model
+msgid "Ignored by your own server. OpenAI: tts-1 or gpt-4o-mini-tts."
+msgstr "Máy chủ riêng bỏ qua ô này. OpenAI: tts-1 hoặc gpt-4o-mini-tts."
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_stt_model
+msgid "Ignored by your own server. OpenAI: whisper-1 or gpt-4o-transcribe."
+msgstr "Máy chủ riêng bỏ qua ô này. OpenAI: whisper-1 hoặc gpt-4o-transcribe."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Listening… speak now"
+msgstr "Đang nghe… mời nói"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_list
+msgid "Made on"
+msgstr "Ngày tạo"
+
+#. module: minigate_voice
+#: model_terms:ir.actions.act_window,help:minigate_voice.custom_voice_action
+msgid "Make a reading voice from a real person"
+msgstr "Tạo giọng đọc từ giọng một người thật"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Make it again"
+msgstr "Tạo lại"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Make the voice"
+msgstr "Tạo giọng"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Make the voice first."
+msgstr "Hãy tạo giọng trước."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__message
+msgid "Message"
+msgstr "Thông báo"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Microphone"
+msgstr "Micro"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid ""
+"No %s voice on this device: the text may sound wrong. Add the language voice"
+" in your system settings."
+msgstr ""
+"Máy này chưa có giọng %s nên đọc có thể sai. Hãy cài thêm giọng của ngôn ngữ"
+" này trong cài đặt máy."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "No microphone found."
+msgstr "Không tìm thấy micro."
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__minigate_voice_custom_voice__state__draft
+msgid "Not made yet"
+msgstr "Chưa tạo"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Odoo language ("
+msgstr "Ngôn ngữ Odoo ("
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Press <b>Start recording</b> and read the text below the way you speak to a "
+"customer: calm, not too fast, with real pauses at commas and full stops."
+msgstr ""
+"Bấm <b>Bắt đầu thu âm</b> rồi đọc đoạn chữ bên dưới như đang nói với khách: "
+"thong thả, không vội, ngừng thật ở dấu phẩy và dấu chấm."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Press <b>Stop</b>, listen, record again if there is noise. 8–15 seconds is "
+"enough."
+msgstr "Bấm <b>Dừng</b>, nghe lại; có tiếng ồn thì thu lại. 8–15 giây là đủ."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Quiet room, phone or headset microphone about 20 cm from the mouth."
+msgstr ""
+"Phòng yên tĩnh, micro điện thoại hoặc tai nghe cách miệng khoảng 20 cm."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/mail_actions.js:0
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Read aloud"
+msgstr "Đọc to"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Read aloud the selected text or the text box"
+msgstr "Đọc to đoạn đã bôi đen hoặc ô chữ"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Read aloud with"
+msgstr "Đọc bằng"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_tts_model
+msgid "Reading Model"
+msgstr "Mô hình đọc"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Reading speed:"
+msgstr "Tốc độ đọc:"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Reading voice"
+msgstr "Giọng đọc"
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__minigate_voice_custom_voice__state__ready
+msgid "Ready"
+msgstr "Sẵn sàng"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Ready: pick «%s» in the voice lists (reload the page)."
+msgstr "Xong: chọn «%s» trong danh sách giọng (tải lại trang)."
+
+#. module: minigate_voice
+#: model_terms:ir.actions.act_window,help:minigate_voice.custom_voice_action
+msgid ""
+"Record 8–15 seconds of an employee (who agrees) reading naturally: the "
+"speech server then reads every text with that voice."
+msgstr ""
+"Thu 8–15 giây một nhân viên (đã đồng ý) đọc tự nhiên: máy chủ sẽ đọc mọi văn"
+" bản bằng giọng đó."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Record or upload the sample first."
+msgstr "Hãy thu âm hoặc tải file ghi âm lên trước."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__sample
+msgid "Recording"
+msgstr "Bản thu âm"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+msgid ""
+"Recording needs an https:// address and a recent browser. You can upload a "
+"file instead."
+msgstr ""
+"Thu âm cần địa chỉ https:// và trình duyệt mới. Có thể tải file ghi âm lên "
+"thay thế."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"Say «comma», «period», «question mark», «new line» (or «dấu phẩy», «chấm "
+"câu», «dấu hỏi», «xuống dòng») to add punctuation."
+msgstr ""
+"Nói «dấu phẩy», «chấm câu», «dấu hỏi», «chấm than», «hai chấm», «xuống dòng»"
+" để thêm dấu câu."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "Select the text to read, or click in a text box."
+msgstr "Bôi đen đoạn cần đọc, hoặc bấm vào một ô chữ."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_url
+msgid "Server Address"
+msgstr "Địa chỉ máy chủ"
+
+#. module: minigate_voice
+#: model:ir.module.module,summary:base.module_minigate_voice
+msgid ""
+"Speak instead of typing in any Odoo field, chatter or Discuss, and have any "
+"text, message or selection read aloud. Free: works with the browser's "
+"speech, or with your own private speech server (natural Vietnamese voices, "
+"voices made from a real person's recording, dictation in ~100 languages)."
+msgstr ""
+"Nói thay vì gõ trong mọi ô của Odoo, phần trao đổi và Thảo luận; nghe đọc to"
+" mọi văn bản, tin nhắn, đoạn bôi đen. Dùng giọng nói có sẵn của trình duyệt:"
+" không cần máy chủ, không cần khoá API."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid ""
+"Speak instead of typing, and read texts aloud, with your own speech server "
+"or a paid speech service."
+msgstr ""
+"Nói thay gõ và đọc to văn bản bằng máy chủ giọng nói riêng hoặc dịch vụ trả "
+"phí."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Speak into the text box (speech to text)"
+msgstr "Nói vào ô chữ (giọng nói thành chữ)"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_engine
+msgid "Speech Engine"
+msgstr "Máy giọng nói"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Speech engine"
+msgstr "Máy giọng nói"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "Speech recognition needs an internet connection."
+msgstr "Nhận giọng nói cần có mạng internet."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+#: model:ir.model.fields.selection,name:minigate_voice.selection__res_config_settings__mg_voice_engine__server
+msgid "Speech server"
+msgstr "Máy chủ giọng nói"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"Speech to text is done by your browser (Chrome/Edge send the audio to "
+"Google, Safari to Apple). Reading aloud uses the voices installed on this "
+"device."
+msgstr ""
+"Việc đổi giọng nói thành chữ do trình duyệt làm (Chrome/Edge gửi tiếng nói "
+"lên Google, Safari gửi lên Apple). Đọc to dùng giọng có sẵn trên máy này."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__seconds
+msgid "Speech used (s)"
+msgstr "Số giây giọng nói đã dùng"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "Start recording"
+msgstr "Bắt đầu thu âm"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__state
+msgid "State"
+msgstr "Trạng thái"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Stop"
+msgstr "Dừng"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "Stop ("
+msgstr "Dừng ("
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Test connection"
+msgstr "Kiểm tra kết nối"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__reading_text
+msgid "Text to read"
+msgstr "Đoạn chữ cần đọc"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_key
+msgid "The VOICE_KEY of your server, or the key of the paid service."
+msgstr "VOICE_KEY của máy chủ riêng, hoặc khoá của dịch vụ trả phí."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid ""
+"The browser only allows the microphone on secure pages. Open Odoo with an "
+"https:// address (or on this computer at localhost)."
+msgstr ""
+"Trình duyệt chỉ cho dùng micro trên trang bảo mật. Hãy mở Odoo bằng địa chỉ "
+"https:// (hoặc ngay trên máy chủ qua localhost)."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"The browser's online voices send the text to the browser maker (Microsoft "
+"for Edge) to be read. Dictation still uses the company server."
+msgstr ""
+"Giọng trực tuyến của trình duyệt gửi chữ cần đọc tới hãng làm trình duyệt "
+"(Edge: Microsoft). Nói thành chữ vẫn dùng máy chủ công ty."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid ""
+"The microphone is blocked. Allow it in the browser (lock icon next to the "
+"address)."
+msgstr ""
+"Micro đang bị chặn. Cho phép micro trong trình duyệt (biểu tượng ổ khoá cạnh"
+" địa chỉ trang)."
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__name
+msgid "The name shown in the voice lists, e.g. «Lan – reception»."
+msgstr "Tên hiện trong danh sách giọng, ví dụ «Lan – lễ tân»."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__consent
+msgid "The person agreed"
+msgstr "Người này đã đồng ý"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__person
+msgid "The person who recorded the sample."
+msgstr "Người đã thu giọng mẫu."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "The server answered with error %(code)s: %(body)s"
+msgstr "Máy chủ báo lỗi %(code)s: %(body)s"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "The server refused the key (401). Check the API key."
+msgstr "Máy chủ từ chối khoá (401). Hãy kiểm tra khoá API."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "The speech server could not delete the voice: %s"
+msgstr "Máy chủ giọng nói không xoá được giọng: %s"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "The speech server could not read the text: %s"
+msgstr "Máy chủ giọng nói không đọc được: %s"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "The speech server could not turn the speech into text: %s"
+msgstr "Máy chủ giọng nói không đổi được giọng thành chữ: %s"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_voice
+msgid ""
+"The voices of your speech server (each person can still pick another one "
+"with the ⚙ button). OpenAI: alloy, nova, shimmer…"
+msgstr ""
+"Máy chủ riêng: tên giọng Việt như «Ngọc Huyền», «Minh Triết» (để trống = "
+"giọng mặc định). OpenAI: alloy, nova, shimmer…"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "This browser cannot read text aloud."
+msgstr "Trình duyệt này không đọc chữ thành tiếng được."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "This browser cannot record the microphone."
+msgstr "Trình duyệt này không ghi âm micro được."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "This browser cannot turn speech into text. Use Chrome, Edge or Safari."
+msgstr ""
+"Trình duyệt này không đổi giọng nói thành chữ được. Hãy dùng Chrome, Edge "
+"hoặc Safari."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "This browser cannot turn speech into text: use Chrome, Edge or Safari."
+msgstr ""
+"Trình duyệt này không đổi giọng nói thành chữ được: hãy dùng Chrome, Edge "
+"hoặc Safari."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "This browser's voices (Edge: most natural)"
+msgstr "Giọng của trình duyệt (Edge: tự nhiên nhất)"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "This language is not supported by the browser."
+msgstr "Trình duyệt chưa hỗ trợ ngôn ngữ này."
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__consent
+msgid ""
+"This person agreed that the company makes and uses a reading voice from "
+"their recording. Without it the voice cannot be made."
+msgstr ""
+"Người này đồng ý cho công ty tạo và dùng giọng đọc từ bản thu của họ. Chưa "
+"đồng ý thì không tạo được giọng."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid ""
+"Tick «The person agreed» first: a voice is only made with the person's "
+"consent."
+msgstr ""
+"Hãy tích «Người này đã đồng ý» trước: chỉ tạo giọng khi người đó đồng ý."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Tick «The person agreed», then <b>Make the voice</b> (about 10 seconds)."
+msgstr ""
+"Tích «Người này đã đồng ý», rồi bấm <b>Tạo giọng</b> (khoảng 10 giây)."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+msgid "Too short: read the whole text (8–15 seconds)."
+msgstr "Ngắn quá: đọc hết đoạn chữ (8–15 giây)."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid ""
+"Turn on the speech server first: Settings › Voice Input & Read Aloud › "
+"Speech server."
+msgstr ""
+"Hãy bật máy chủ giọng nói trước: Cài đặt › Nói thành chữ & Đọc to › Máy chủ "
+"giọng nói."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "Turning speech into text…"
+msgstr "Đang đổi giọng nói thành chữ…"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Use as default voice"
+msgstr "Dùng làm giọng mặc định"
+
+#. module: minigate_voice
+#. odoo-javascript
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+#: code:addons/minigate_voice/static/src/systray.xml:0
+#: model:ir.module.module,shortdesc:base.module_minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Voice Input & Read Aloud"
+msgstr "Nói thành chữ & Đọc to"
+
+#. module: minigate_voice
+#: model:ir.model,name:minigate_voice.model_minigate_voice_custom_voice
+msgid "Voice made from a recording"
+msgstr "Giọng tạo từ bản thu"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__name
+msgid "Voice name"
+msgstr "Tên giọng"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+msgid "Voice recording"
+msgstr "Thu âm giọng"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Voice settings"
+msgstr "Cài đặt giọng nói"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/mail_actions.js:0
+msgid "Voice typing"
+msgstr "Nói thay gõ"
+
+#. module: minigate_voice
+#: model:ir.actions.act_window,name:minigate_voice.custom_voice_action
+msgid "Voices from recordings"
+msgstr "Giọng từ bản thu (người thật)"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Voices from recordings (a real person's voice)"
+msgstr "Giọng từ bản thu (giọng người thật)"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__person
+msgid "Whose voice"
+msgstr "Giọng của ai"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "e.g. Lan – reception"
+msgstr "ví dụ: Lan – lễ tân"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "http://voice-server:9300/v1"
+msgstr ""
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "or upload a file:"
+msgstr "hoặc tải file ghi âm lên:"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "s)"
+msgstr "giây)"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "«%s» now reads for everyone who has not picked a voice."
+msgstr "«%s» giờ đọc cho mọi người chưa tự chọn giọng."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Hello, I am happy to work with you. The weather is nice today, so let's "
+"start a little early. If anything is unclear, just ask me, and I will "
+"answer right away."
+msgstr ""
+"Xin chào, tôi rất vui được làm việc cùng anh chị. Hôm nay trời đẹp, mình "
+"bắt đầu sớm một chút nhé. Nếu có gì chưa rõ, anh chị cứ hỏi, tôi sẽ trả lời "
+"ngay."
