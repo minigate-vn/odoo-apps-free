@@ -5,6 +5,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | Module | Summary |
 |---|---|
 | [`minigate_voice`](minigate_voice) | Voice Input & Read Aloud: dictation into any Odoo text box (spoken punctuation), read aloud any selection, chatter or Discuss message; browser speech or your own private speech server (included): natural Vietnamese voices, voices from a real person's recording, ~100 dictation languages |
+| [`minigate_topbar_user_name`](minigate_topbar_user_name) | Show User Name in Top Bar: always see the name of the logged-in user next to the avatar, so you know at once which account you are working with; guide inside the app (English / Vietnamese) |
 
 ## Install
 
