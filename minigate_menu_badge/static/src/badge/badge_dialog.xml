@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="minigate_menu_badge.Dialog">
+        <Dialog size="'md'" title="this.props.title">
+            <p class="text-muted small mb-2">Click a line to open exactly those records. Inside an app, a red number on a menu shows where the work is: click the number to open it.</p>
+            <div class="list-group o_mgb_lines">
+                <t t-foreach="this.props.lines" t-as="line" t-key="line_index">
+                    <button type="button" class="o_mgb_line list-group-item list-group-item-action d-flex align-items-start gap-2 text-start"
+                            t-on-click="() => this.open(line)">
+                        <span class="o_mgb_count" t-att-class="{ 'o_mgb_urgent': line.urgent }" t-out="line.count"/>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold" t-out="line.label"/>
+                            <small t-if="line.where" class="d-block text-muted">Menu: <t t-out="line.where"/></small>
+                        </span>
+                        <span class="text-primary small text-nowrap">Open <i class="fa fa-arrow-right"/></span>
+                    </button>
+                </t>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary" t-on-click="() => this.props.close()">Close</button>
+                <button class="btn btn-link o_mgb_guide" t-on-click="() => this.openGuide()"><i class="fa fa-question-circle"/> Guide</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>
