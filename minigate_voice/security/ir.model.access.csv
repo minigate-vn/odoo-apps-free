@@ -1,2 +1,3 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_custom_voice_admin,custom voice admin,model_minigate_voice_custom_voice,base.group_system,1,1,1,1
+access_custom_voice_user,custom voice user,model_minigate_voice_custom_voice,group_voice_user,1,0,0,0
+access_custom_voice_manager,custom voice manager,model_minigate_voice_custom_voice,group_voice_manager,1,1,1,1
