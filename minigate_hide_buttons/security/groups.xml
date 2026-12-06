@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Users in these groups do not see the button. Set them with the check boxes on the user form
+         (tab "Hidden Buttons"): nothing is hidden for anybody right after the install. -->
+    <record id="group_hide_delete" model="res.groups">
+        <field name="name">Hide the Delete button</field>
+    </record>
+    <record id="group_hide_print" model="res.groups">
+        <field name="name">Hide the Print menu</field>
+    </record>
+    <record id="group_hide_export" model="res.groups">
+        <field name="name">Hide the Export menu</field>
+    </record>
+</odoo>

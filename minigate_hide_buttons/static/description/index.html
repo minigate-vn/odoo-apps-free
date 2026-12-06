@@ -1,0 +1,167 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan" style="color:#0b0b0b">Hide Delete, Print and Export Buttons per User</h2>
+        <h3 class="oe_slogan">Protect your company data: choose, user by user, who cannot export your customer list, print documents or delete records. Odoo 17, 18, 19, 20. Free.</h3>
+        <div class="oe_span12">
+            <img src="before_after.png" class="oe_picture oe_screenshot" alt="Actions menu before and after hiding Delete, Print and Export"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Why this app</h2>
+        <h3>Keep your data in the company</h3>
+        <ul>
+            <li><b>Stop data leaving with staff.</b> With the Export button, anyone can download your whole customer list, quotations or price lists to Excel in a few seconds and take it away. Hide Export for the people who do not need it.</li>
+            <li><b>Stop documents going out on paper.</b> Hide the Print menu so quotations, invoices and other reports are printed only by the people you choose.</li>
+            <li><b>Stop records being deleted.</b> Hide Delete so a mistake or a bad day does not remove a customer, an order or a lead.</li>
+            <li><b>For sensitive data, forbid it on the server too.</b> The app hides the buttons on the screen. Also remove the <b>Export</b> right of the user (user form &rsaquo; Access Rights &rsaquo; Export, in developer mode) and give a role without delete right: then Odoo itself refuses to export or delete, even outside the screens. See <b>Limits</b> below.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Video guide</h2>
+        <p>A short video with voice-over and subtitles: why the app was made, how to install it, how to tick the boxes and what the user sees after.</p>
+        <p><a href="https://youtu.be/0kK35-DPvgw" target="_blank"><b>Watch the video guide (1 min 40 s)</b></a></p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Key features</h2>
+        <ul>
+            <li>Adds a <b>Hidden Buttons</b> tab to the user form, with three boxes: <b>Hide the Delete button</b>, <b>Hide the Print menu</b>, <b>Hide the Export menu</b>.</li>
+            <li><b>Delete</b> is hidden in the Actions menu of list and form views, and in the menu of kanban cards.</li>
+            <li><b>Print</b> (the menu of reports) is hidden in list and form views.</li>
+            <li><b>Export</b> is hidden in the Actions menu and the <b>Export All</b> button of list views is hidden too.</li>
+            <li>Works in every app (Contacts, Sales, CRM, Inventory, Invoicing...). Nothing is hidden after install: you choose user by user.</li>
+            <li><b>Guide inside the app</b> (English and Vietnamese, step by step with pictures): Settings &rsaquo; Users &amp; Companies &rsaquo; <b>Guide</b>.</li>
+        </ul>
+        <div class="oe_span12">
+            <img src="guide.png" class="oe_picture oe_screenshot" alt="The guide inside the app: chapters on the left, English / Vietnamese switch"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">How to use</h2>
+
+        <h3>1. Install</h3>
+        <ol>
+            <li>Open <b>Apps</b> and remove the <b>Apps</b> filter in the search box.</li>
+            <li>Search for <b>Hide Delete</b> (1) and press <b>Activate</b> on the app (2).</li>
+            <li>Nothing is hidden for anybody yet: you choose user by user.</li>
+        </ol>
+        <div class="oe_span12">
+            <img src="step_install.png" class="oe_picture oe_screenshot" alt="Apps: 1 search for the app, 2 the app card"/>
+        </div>
+
+        <h3>2. Open the user</h3>
+        <p>Settings &rsaquo; <b>Users &amp; Companies</b> (1) &rsaquo; <b>Users</b> (2), then open the user. You need the <b>Administration / Settings</b> right.</p>
+        <div class="oe_span12">
+            <img src="step_users_menu.png" class="oe_picture oe_screenshot" alt="1 Users and Companies menu, 2 Users"/>
+        </div>
+
+        <h3>3. Tick what to hide</h3>
+        <p>Open the <b>Hidden Buttons</b> tab (1). Tick <b>Hide the Delete button</b> (2), <b>Hide the Print menu</b> (3) and/or
+           <b>Hide the Export menu</b> (4). The form saves by itself (or press the cloud icon at the top).</p>
+        <div class="oe_span12">
+            <img src="step_user.png" class="oe_picture oe_screenshot" alt="User form: 1 Hidden Buttons tab, 2 Delete, 3 Print, 4 Export"/>
+        </div>
+
+        <h3>4. What the user saw before</h3>
+        <p>In a list (here Contacts, two lines selected) the user has the <b>Print</b> menu (1) and, in <b>Actions</b>, <b>Export</b> (2) and <b>Delete</b> (3).</p>
+        <div class="oe_span12">
+            <img src="step_before.png" class="oe_picture oe_screenshot" alt="Before: 1 Print, 2 Export, 3 Delete"/>
+        </div>
+
+        <h3>5. What the user sees now</h3>
+        <p>The user reloads the page (F5) or logs in again. The <b>Print</b> menu is gone and only <b>Actions</b> is left (1);
+           its menu (2) has no <b>Export</b> and no <b>Delete</b>. The same in form views and in the menu of kanban cards.</p>
+        <div class="oe_span12">
+            <img src="step_after.png" class="oe_picture oe_screenshot" alt="After: 1 only Actions, 2 menu without Export and Delete"/>
+        </div>
+
+        <h3>6. Show the buttons again, open the guide</h3>
+        <p>Untick the box on the user: the buttons come back at the user's next page reload.
+           The guide is always at Settings &rsaquo; <b>Users &amp; Companies</b> (1) &rsaquo; <b>Guide</b> (2).</p>
+        <div class="oe_span12">
+            <img src="step_guide_menu.png" class="oe_picture oe_screenshot" alt="1 Users and Companies menu, 2 Guide"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Setup and access rights</h2>
+        <p>Nothing to set up. The three boxes are three security groups
+           (<i>Hide the Delete button</i>, <i>Hide the Print menu</i>, <i>Hide the Export menu</i>):
+           in developer mode you can also add users to them from <b>Settings &rsaquo; Users &amp; Companies &rsaquo; Groups</b>.
+           Only administrators (Administration / Settings) can tick the boxes; users cannot change them for themselves.
+           The <b>Guide</b> menu is under Settings, so it is visible to administrators.</p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Compatibility</h2>
+        <table class="table table-bordered">
+            <tr><th>Odoo version</th><th>Community</th><th>Enterprise</th></tr>
+            <tr><td>17.0, 18.0, 19.0, 20.0</td><td>Yes (tested)</td><td>Yes: the app only depends on <code>web</code>, which Enterprise also has</td></tr>
+        </table>
+        <ul>
+            <li>Tested on Odoo Community, versions 17.0 to 20.0. Works the same on Enterprise; tell us if you see a difference.</li>
+            <li>Odoo.sh and your own server (on-premise). Odoo Online does not allow apps from the store.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Limits</h2>
+        <ul>
+            <li><b>The buttons are hidden on the screen only.</b> The server does not forbid deleting, printing or exporting.
+                To forbid it for real, remove the delete right of the user's groups (Settings &rsaquo; Technical &rsaquo; Access Rights)
+                and remove the export right of the user (tab Access Rights in developer mode: <i>Access to export feature</i> in 17-18, <i>Export</i> in 19-20).</li>
+            <li>Buttons that an app puts in the header of a form (for example <b>Print</b> or <b>Send &amp; Print</b> on an invoice)
+                are not hidden: only the Print menu of reports is.</li>
+            <li>The trash icon on the lines inside a form (for example the lines of a quotation) is not hidden.</li>
+            <li>A change takes effect at the user's next page reload.</li>
+            <li>Back-end users only. The portal and the website are not changed.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">FAQ</h2>
+        <p><b>I ticked the boxes but the user still sees the buttons.</b> The user must reload the page (F5) or log in again.</p>
+        <p><b>I do not see the Hidden Buttons tab.</b> Open the user from Settings &rsaquo; Users &amp; Companies &rsaquo; Users
+           (not from the user's own Preferences), with the Administration / Settings right.</p>
+        <p><b>Can I hide the buttons for myself, the administrator?</b> Yes. Untick the box to get them back.</p>
+        <p><b>Can I hide them for a whole team at once?</b> Yes: turn on developer mode, open the group <i>Hide the Delete button</i> (Settings &rsaquo; Users &amp; Companies &rsaquo; Groups) and add the users.</p>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Support</h2>
+        <p>Questions, a bug, or a version older than 17.0? Write to <a href="mailto:lienhe@minigate.com.vn">lienhe@minigate.com.vn</a>. We reply within 2 working days.</p>
+        <p>MINIGATE Technology Co., Ltd. (Ho Chi Minh City, Vietnam) &#8212; custom Odoo modules, upgrades and support.
+           Need a module of your own? <a href="https://minigate.com.vn" target="_blank">minigate.com.vn</a></p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Changelog</h2>
+        <ul>
+            <li><b>1.1.0</b> (2026-12-06): guide inside the app (English and Vietnamese, with pictures), Vietnamese translation, more automatic tests, new icon, video guide.</li>
+            <li><b>1.0.0</b> (2026-12-05): first version.</li>
+        </ul>
+    </div>
+</section>
