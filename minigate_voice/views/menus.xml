@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- An app icon on the home screen, so people find the Guide (the voice buttons themselves live in the top bar). -->
+    <menuitem id="menu_root" name="Voice" sequence="200" web_icon="minigate_voice,static/description/icon.png"
+              groups="minigate_voice.group_voice_user"/>
+    <menuitem id="menu_custom_voice" name="Voices from recordings" parent="menu_root" sequence="20"
+              action="minigate_voice.custom_voice_action" groups="minigate_voice.group_voice_manager"/>
+    <menuitem id="menu_settings" name="Settings" parent="menu_root" sequence="30"
+              action="base_setup.action_general_configuration" groups="base.group_system"/>
+</odoo>
