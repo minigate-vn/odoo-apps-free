@@ -54,6 +54,9 @@
                     <div>Say «comma», «period», «question mark», «new line» (or «dấu phẩy», «chấm câu», «dấu hỏi», «xuống dòng») to add punctuation.</div>
                     <div t-if="!this.state.engine" class="mt-1">Speech to text is done by your browser (Chrome/Edge send the audio to Google, Safari to Apple). Reading aloud uses the voices installed on this device.</div>
                 </div>
+                <button class="btn btn-link btn-sm px-0 mt-2 o_mg_voice_guide" t-on-click="() => this.openGuide()">
+                    <i class="oi me-1" data-icon="menu_book" role="img" aria-label="Guide"/>Open the guide
+                </button>
             </div>
             <div t-if="this.state.listening" class="o_mg_voice_bubble shadow">
                 <i class="oi me-2" data-icon="graphic_eq"/>
