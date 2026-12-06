@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate_menu_badge</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Menu Badges" string="Menu Badges" name="minigate_menu_badge">
+                    <block title="What is counted" name="mgb_sources" help="Each number counts only the work of the person who is logged in.">
+                        <setting id="mgb_activities" help="Every app: activities of the user that are overdue (red) or due today.">
+                            <field name="mgb_activities"/>
+                        </setting>
+                        <setting id="mgb_discuss" help="Unread notifications and unread messages in channels and chats.">
+                            <field name="mgb_discuss"/>
+                        </setting>
+                        <setting id="mgb_calendar" help="Calendar: meetings of the user that are still to come today.">
+                            <field name="mgb_calendar"/>
+                        </setting>
+                        <setting id="mgb_todo" help="To-do: the user's own to-dos that are not done.">
+                            <field name="mgb_todo"/>
+                        </setting>
+                        <setting id="mgb_tasks" help="Project: tasks of the user due today or late. Tasks in a folded stage (Done, Cancelled) are not counted.">
+                            <field name="mgb_tasks"/>
+                        </setting>
+                        <setting id="mgb_crm" help="CRM: leads and opportunities that have no salesperson.">
+                            <field name="mgb_crm"/>
+                        </setting>
+                        <setting id="mgb_invoices" help="Invoicing: posted customer invoices and vendor bills past their due date and not fully paid.">
+                            <field name="mgb_invoices"/>
+                        </setting>
+                        <setting id="mgb_time_off" help="Time Off: requests waiting for approval (time off officers only).">
+                            <field name="mgb_time_off"/>
+                        </setting>
+                    </block>
+                    <block title="Display" name="mgb_display">
+                        <setting id="mgb_refresh" string="Refresh every (minutes)" help="The numbers also refresh when the home menu is opened and when you come back to the browser tab.">
+                            <field name="mgb_refresh_minutes"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

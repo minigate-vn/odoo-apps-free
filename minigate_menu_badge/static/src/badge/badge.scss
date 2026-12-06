@@ -1,0 +1,22 @@
+// Menu Badges — numbers on apps and sub menus. Orange = due / new, red = overdue / needs action now.
+.o_mgb_badge, .o_mgb_count {
+    display: inline-block;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: 10px;
+    background: #F5A524;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    vertical-align: middle;
+    &.o_mgb_urgent { background: #E5484D; }
+}
+.o_mgb_badge { cursor: pointer; margin-left: 6px; &:hover { filter: brightness(1.1); } }
+// standard apps dropdown / phone side menu: number at the right end of the app line
+.dropdown-item.o_app, li.o_app { display: flex; align-items: center; .o_mgb_app { margin-left: auto; } }
+// Enterprise home menu (app icons): number on the top right corner of the icon
+.o_home_menu .o_app { position: relative; .o_mgb_app { position: absolute; top: -6px; right: 4px; margin: 0; z-index: 2; } }
+.o_mgb_bell { color: inherit; .fa-bell { font-size: 15px; } }

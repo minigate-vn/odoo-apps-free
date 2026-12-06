@@ -1,0 +1,287 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_menu_badge
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 05:50+0000\n"
+"PO-Revision-Date: 2026-12-06 05:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_menu_badge
+#: model:ir.module.module,summary:base.module_minigate_menu_badge
+msgid "A number on every app icon shows what is waiting for you: overdue activities, late tasks, unread messages, bills past due. Click it to open exactly those records."
+msgstr "Mỗi biểu tượng ứng dụng hiện số việc đang chờ anh chị: hoạt động quá hạn, nhiệm vụ trễ, tin chưa đọc, hoá đơn quá hạn. Bấm vào số để mở đúng các phiếu đó."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_activities
+msgid "Activities overdue or due today"
+msgstr "Hoạt động quá hạn hoặc đến hạn hôm nay"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "CRM: leads and opportunities that have no salesperson."
+msgstr "CRM: tiềm năng, cơ hội chưa có nhân viên phụ trách."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Calendar: meetings of the user that are still to come today."
+msgstr "Lịch: cuộc hẹn của người dùng còn lại trong hôm nay."
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Click a line to open exactly those records. Inside an app, a red number on a menu shows where the work is: click the number to open it."
+msgstr "Bấm một dòng để mở đúng các phiếu đó. Trong ứng dụng, số đỏ trên menu cho biết việc nằm ở đâu: bấm vào số để mở."
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_service.js:0
+msgid "Click the number to open the new items"
+msgstr "Bấm vào số để mở đúng các mục mới"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_service.js:0
+msgid "Click the number to see what and where"
+msgstr "Bấm vào số để xem có gì và ở đâu"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Close"
+msgstr "Đóng"
+
+#. module: minigate_menu_badge
+#: model:ir.model,name:minigate_menu_badge.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Display"
+msgstr "Hiển thị"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_minigate_menu_badge__display_name
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Each number counts only the work of the person who is logged in."
+msgstr "Mỗi con số chỉ đếm việc của chính người đang đăng nhập."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Every app: activities of the user that are overdue (red) or due today."
+msgstr "Mọi ứng dụng: hoạt động của người dùng quá hạn (đỏ) hoặc đến hạn hôm nay."
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_minigate_menu_badge__id
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Invoicing: posted customer invoices and vendor bills past their due date and not fully paid."
+msgstr "Hoá đơn: hoá đơn bán và hoá đơn mua đã vào sổ, quá hạn thanh toán, chưa trả đủ."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_crm
+msgid "Leads and opportunities nobody owns"
+msgstr "Tiềm năng, cơ hội chưa ai phụ trách"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_calendar
+msgid "Meetings left today"
+msgstr "Cuộc hẹn còn lại hôm nay"
+
+#. module: minigate_menu_badge
+#: model:ir.model,name:minigate_menu_badge.model_minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Menu Badges"
+msgstr "Menu Badges"
+
+#. module: minigate_menu_badge
+#: model:ir.actions.client,name:minigate_menu_badge.action_guide
+#: model:ir.ui.menu,name:minigate_menu_badge.menu_guide
+msgid "Menu Badges Guide"
+msgstr "Hướng dẫn Menu Badges"
+
+#. module: minigate_menu_badge
+#: model:ir.module.module,shortdesc:base.module_minigate_menu_badge
+msgid "Menu Badges: What's New in Each App"
+msgstr "Menu Badges: Số việc mới trên từng ứng dụng"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Menu:"
+msgstr "Ở menu:"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Open"
+msgstr "Mở"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_invoices
+msgid "Overdue customer invoices and vendor bills"
+msgstr "Hoá đơn bán và hoá đơn mua quá hạn"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_tasks
+msgid "Project tasks due today or overdue"
+msgstr "Nhiệm vụ dự án đến hạn hôm nay hoặc quá hạn"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Project: tasks of the user due today or late. Tasks in a folded stage (Done, Cancelled) are not counted."
+msgstr "Dự án: nhiệm vụ của người dùng đến hạn hôm nay hoặc trễ hạn. Nhiệm vụ ở cột gập (Xong, Đã hủy) không được đếm."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_refresh_minutes
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Refresh every (minutes)"
+msgstr "Tải lại số sau (phút)"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "The numbers also refresh when the home menu is opened and when you come back to the browser tab."
+msgstr "Số cũng tự tải lại khi mở danh sách ứng dụng và khi quay lại thẻ trình duyệt."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Time Off: requests waiting for approval (time off officers only)."
+msgstr "Nghỉ phép: đơn chờ duyệt (chỉ người duyệt nghỉ phép)."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_time_off
+msgid "Time off requests to approve"
+msgstr "Đơn nghỉ phép chờ duyệt"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "To-do: the user's own to-dos that are not done."
+msgstr "Việc cần làm: việc cần làm của người dùng chưa xong."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_todo
+msgid "To-dos not done"
+msgstr "Việc cần làm chưa xong"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_discuss
+msgid "Unread messages in Discuss"
+msgstr "Tin chưa đọc trong Thảo luận"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Unread notifications and unread messages in channels and chats."
+msgstr "Thông báo chưa đọc và tin chưa đọc trong kênh, trò chuyện."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "What is counted"
+msgstr "Đếm những gì"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_service.js:0
+msgid "What's new in %s"
+msgstr "Có gì mới ở %s"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "activities due today (%(model)s)"
+msgstr "hoạt động đến hạn hôm nay (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "activities due today on %(records)s record(s) (%(model)s)"
+msgstr "hoạt động đến hạn hôm nay trên %(records)s phiếu (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "leads/opportunities nobody owns"
+msgstr "tiềm năng/cơ hội chưa ai phụ trách"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "meetings left today"
+msgstr "cuộc hẹn còn lại hôm nay"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue activities (%(model)s)"
+msgstr "hoạt động quá hạn (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue activities on %(records)s record(s) (%(model)s)"
+msgstr "hoạt động quá hạn trên %(records)s phiếu (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue customer invoices"
+msgstr "hoá đơn bán quá hạn chưa thu"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue vendor bills"
+msgstr "hoá đơn mua quá hạn chưa trả"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "tasks due today or overdue"
+msgstr "nhiệm vụ đến hạn hôm nay hoặc quá hạn"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "time off requests to approve"
+msgstr "đơn nghỉ phép chờ duyệt"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "to-dos not done"
+msgstr "việc cần làm chưa xong"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "unread messages in channels and chats"
+msgstr "tin chưa đọc trong kênh và trò chuyện"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "unread notifications"
+msgstr "thông báo chưa đọc"
