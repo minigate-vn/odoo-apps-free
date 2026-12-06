@@ -7,6 +7,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_voice`](minigate_voice) | Voice Input & Read Aloud: dictation into any Odoo text box (spoken punctuation), read aloud any selection, chatter or Discuss message; browser speech or your own private speech server (included): natural Vietnamese voices, voices from a real person's recording, ~100 dictation languages |
 | [`minigate_topbar_user_name`](minigate_topbar_user_name) | Show User Name in Top Bar: always see the name of the logged-in user next to the avatar, so you know at once which account you are working with; guide inside the app (English / Vietnamese) |
 | [`minigate_menu_badge`](minigate_menu_badge) | Menu Badges: What's New in Each App: a number on every app icon shows what is waiting for you (overdue activities, late tasks, unread messages, bills past due); click it to open exactly those records; bridge module for OCA web_responsive; guide inside the app (English / Vietnamese) |
+| [`minigate_hide_buttons`](minigate_hide_buttons) | Hide Delete, Print and Export Buttons per User: tick, user by user, who no longer sees Delete, the Print menu and Export in every app, so staff cannot casually export your customer list, print documents or delete records; guide inside the app (English / Vietnamese) |
 
 ## Install
 

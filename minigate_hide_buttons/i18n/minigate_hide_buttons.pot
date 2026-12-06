@@ -1,0 +1,109 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_hide_buttons
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 07:23+0000\n"
+"PO-Revision-Date: 2026-12-06 07:23+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_ir_http__display_name
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_res_users__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.actions.client,name:minigate_hide_buttons.action_guide
+#: model:ir.ui.menu,name:minigate_hide_buttons.menu_guide
+msgid "Guide"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model,name:minigate_hide_buttons.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model_terms:ir.ui.view,arch_db:minigate_hide_buttons.view_users_form_hide_buttons
+msgid "Hidden Buttons"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.module.module,shortdesc:base.module_minigate_hide_buttons
+msgid "Hide Delete, Print and Export Buttons per User"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_res_users__mg_hide_delete
+#: model:res.groups,name:minigate_hide_buttons.group_hide_delete
+msgid "Hide the Delete button"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_res_users__mg_hide_export
+#: model:res.groups,name:minigate_hide_buttons.group_hide_export
+msgid "Hide the Export menu"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_res_users__mg_hide_print
+#: model:res.groups,name:minigate_hide_buttons.group_hide_print
+msgid "Hide the Print menu"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_ir_http__id
+#: model:ir.model.fields,field_description:minigate_hide_buttons.field_res_users__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.module.module,summary:base.module_minigate_hide_buttons
+msgid ""
+"Protect your data: hide Delete, Print and Export user by user, so staff "
+"cannot casually export your customer list, print documents or delete "
+"records."
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model_terms:ir.ui.view,arch_db:minigate_hide_buttons.view_users_form_hide_buttons
+msgid ""
+"The buttons are hidden in the screens only. To forbid deleting or exporting for real, also remove\n"
+"                        the delete right of the user's groups (Settings › Technical › Access Rights) and the export right\n"
+"                        of the user (tab Access Rights, in developer mode). Guide: Settings › Users &amp; Companies › Guide."
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,help:minigate_hide_buttons.field_res_users__mg_hide_print
+msgid ""
+"This user does not see the Print menu (reports) of lists, forms and kanban "
+"views."
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,help:minigate_hide_buttons.field_res_users__mg_hide_delete
+msgid ""
+"This user does not see «Delete» in the Actions menu of lists, forms and "
+"kanban cards."
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model.fields,help:minigate_hide_buttons.field_res_users__mg_hide_export
+msgid ""
+"This user does not see «Export» in the Actions menu, nor the export button "
+"of lists."
+msgstr ""
+
+#. module: minigate_hide_buttons
+#: model:ir.model,name:minigate_hide_buttons.model_res_users
+msgid "User"
+msgstr ""
