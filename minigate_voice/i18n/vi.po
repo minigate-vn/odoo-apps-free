@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 20.0-20260926\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 12:58+0000\n"
-"PO-Revision-Date: 2026-12-04 12:58+0000\n"
+"POT-Creation-Date: 2026-12-05 06:24+0000\n"
+"PO-Revision-Date: 2026-12-05 06:24+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -183,6 +183,25 @@ msgstr ""
 "«Microsoft HoaiMy Online (Natural)» (tiếng Việt) hoặc giọng khác có ★."
 
 #. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+#: model:ir.actions.client,name:minigate_voice.action_guide
+#: model:ir.ui.menu,name:minigate_voice.menu_guide
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Hello, I am happy to work with you. The weather is nice today, so let's "
+"start a little early. If anything is unclear, just ask me, and I will answer"
+" right away."
+msgstr ""
+"Xin chào, tôi rất vui được làm việc cùng anh chị. Hôm nay trời đẹp, mình bắt"
+" đầu sớm một chút nhé. Nếu có gì chưa rõ, anh chị cứ hỏi, tôi sẽ trả lời "
+"ngay."
+
+#. module: minigate_voice
 #: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__id
 #: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__id
 msgid "ID"
@@ -247,6 +266,11 @@ msgid "Make the voice first."
 msgstr "Hãy tạo giọng trước."
 
 #. module: minigate_voice
+#: model:res.groups,name:minigate_voice.group_voice_manager
+msgid "Manager: voices from recordings"
+msgstr "Quản lý: giọng từ bản thu"
+
+#. module: minigate_voice
 #: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__message
 msgid "Message"
 msgstr "Thông báo"
@@ -256,6 +280,11 @@ msgstr "Thông báo"
 #: code:addons/minigate_voice/static/src/systray.xml:0
 msgid "Microphone"
 msgstr "Micro"
+
+#. module: minigate_voice
+#: model:res.groups.privilege,placeholder:minigate_voice.privilege_voice
+msgid "No"
+msgstr "Không"
 
 #. module: minigate_voice
 #. odoo-javascript
@@ -283,6 +312,12 @@ msgstr "Chưa tạo"
 #: code:addons/minigate_voice/static/src/systray.xml:0
 msgid "Odoo language ("
 msgstr "Ngôn ngữ Odoo ("
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Open the guide"
+msgstr "Mở hướng dẫn"
 
 #. module: minigate_voice
 #: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
@@ -405,6 +440,11 @@ msgid "Server Address"
 msgstr "Địa chỉ máy chủ"
 
 #. module: minigate_voice
+#: model:ir.ui.menu,name:minigate_voice.menu_settings
+msgid "Settings"
+msgstr "Cài đặt"
+
+#. module: minigate_voice
 #: model:ir.module.module,summary:base.module_minigate_voice
 msgid ""
 "Speak instead of typing in any Odoo field, chatter or Discuss, and have any "
@@ -497,11 +537,6 @@ msgstr "Dừng ("
 #: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
 msgid "Test connection"
 msgstr "Kiểm tra kết nối"
-
-#. module: minigate_voice
-#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__reading_text
-msgid "Text to read"
-msgstr "Đoạn chữ cần đọc"
 
 #. module: minigate_voice
 #: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_key
@@ -687,12 +722,24 @@ msgid "Use as default voice"
 msgstr "Dùng làm giọng mặc định"
 
 #. module: minigate_voice
+#: model:res.groups,name:minigate_voice.group_voice_user
+msgid "User: speak and listen"
+msgstr "Người dùng: nói và nghe"
+
+#. module: minigate_voice
+#: model:ir.ui.menu,name:minigate_voice.menu_root
+msgid "Voice"
+msgstr "Giọng nói"
+
+#. module: minigate_voice
 #. odoo-javascript
 #. odoo-python
 #: code:addons/minigate_voice/models/custom_voice.py:0
 #: code:addons/minigate_voice/models/res_config_settings.py:0
 #: code:addons/minigate_voice/static/src/systray.xml:0
+#: model:ir.module.category,name:minigate_voice.module_category_voice
 #: model:ir.module.module,shortdesc:base.module_minigate_voice
+#: model:res.groups.privilege,name:minigate_voice.privilege_voice
 #: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
 msgid "Voice Input & Read Aloud"
 msgstr "Nói thành chữ & Đọc to"
@@ -727,6 +774,7 @@ msgstr "Nói thay gõ"
 
 #. module: minigate_voice
 #: model:ir.actions.act_window,name:minigate_voice.custom_voice_action
+#: model:ir.ui.menu,name:minigate_voice.menu_custom_voice
 msgid "Voices from recordings"
 msgstr "Giọng từ bản thu (người thật)"
 
@@ -767,14 +815,3 @@ msgstr "giây)"
 #: code:addons/minigate_voice/models/custom_voice.py:0
 msgid "«%s» now reads for everyone who has not picked a voice."
 msgstr "«%s» giờ đọc cho mọi người chưa tự chọn giọng."
-
-#. module: minigate_voice
-#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
-msgid ""
-"Hello, I am happy to work with you. The weather is nice today, so let's "
-"start a little early. If anything is unclear, just ask me, and I will "
-"answer right away."
-msgstr ""
-"Xin chào, tôi rất vui được làm việc cùng anh chị. Hôm nay trời đẹp, mình "
-"bắt đầu sớm một chút nhé. Nếu có gì chưa rõ, anh chị cứ hỏi, tôi sẽ trả lời "
-"ngay."

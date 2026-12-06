@@ -9,6 +9,7 @@ export class VoiceSystray extends Component {
 
     setup() {
         this.voice = useService("minigate_voice");
+        this.action = useService("action");
         this.ui = useState({ open: false });
         this.voiceState = useState(this.voice.state);
     }
@@ -37,6 +38,10 @@ export class VoiceSystray extends Component {
         const list = this.state.engine ? this.state.browserVoices : this.state.voices;
         const code = this.voice.lang().slice(0, 2).toLowerCase();
         return !list.some((v) => v.natural && v.lang.slice(0, 2).toLowerCase() === code);
+    }
+    openGuide() {
+        this.ui.open = false;
+        this.action.doAction("minigate_voice.action_guide");
     }
     togglePanel() {
         this.ui.open = !this.ui.open;

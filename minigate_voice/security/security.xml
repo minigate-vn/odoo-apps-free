@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_voice" model="ir.module.category">
+        <field name="name">Voice Input &amp; Read Aloud</field>
+        <field name="sequence">90</field>
+    </record>
+    <!-- User: microphone and speaker buttons, picks a voice. Every internal user gets it (no change from 1.3). -->
+    <record id="group_voice_user" model="res.groups">
+        <field name="name">User: speak and listen</field>
+        <field name="category_id" ref="module_category_voice"/>
+    </record>
+    <!-- Manager: makes voices from a real person's recording (needs the person's consent). -->
+    <record id="group_voice_manager" model="res.groups">
+        <field name="name">Manager: voices from recordings</field>
+        <field name="category_id" ref="module_category_voice"/>
+        <field name="implied_ids" eval="[(4, ref('group_voice_user'))]"/>
+    </record>
+    <record id="base.group_user" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_voice_user'))]"/>
+    </record>
+    <record id="base.group_system" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_voice_manager'))]"/>
+    </record>
+</odoo>
