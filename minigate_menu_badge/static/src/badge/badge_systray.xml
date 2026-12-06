@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="minigate_menu_badge.Systray">
+        <div class="o_mgb_systray d-flex align-items-center">
+            <button t-if="this.data" type="button" class="o_mgb_bell btn btn-link px-2" t-on-click="() => this.onClick()"
+                    t-att-title="this.data.details.join('\n')">
+                <i class="fa fa-bell"/>
+                <span class="o_mgb_count ms-1" t-att-class="{ 'o_mgb_urgent': this.data.urgent }" t-out="this.data.count"/>
+            </button>
+        </div>
+    </t>
+</templates>
