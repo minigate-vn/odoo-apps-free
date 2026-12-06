@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_users_form_hide_buttons" model="ir.ui.view">
+        <field name="name">res.users.form.hide.buttons</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='access_rights']" position="after">
+                <page string="Hidden Buttons" name="mg_hidden_buttons" invisible="share">
+                    <group>
+                        <group>
+                            <field name="mg_hide_delete"/>
+                            <field name="mg_hide_print"/>
+                            <field name="mg_hide_export"/>
+                        </group>
+                    </group>
+                    <div class="text-muted">
+                        The buttons are hidden in the screens only. To forbid deleting or exporting for real, also remove
+                        the delete right of the user's groups (Settings › Technical › Access Rights) and the export right
+                        of the user (tab Access Rights, in developer mode). Guide: Settings › Users &amp; Companies › Guide.
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
