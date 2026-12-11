@@ -1,0 +1,66 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* minigate_concurrent_edit_guard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_concurrent_edit_guard
+#: model:ir.actions.client,name:minigate_concurrent_edit_guard.action_guide
+#: model:ir.ui.menu,name:minigate_concurrent_edit_guard.menu_guide
+msgid "Guide"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model_terms:ir.ui.view,arch_db:minigate_concurrent_edit_guard.res_config_settings_view_form
+msgid "Concurrent Edit Guard"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model_terms:ir.ui.view,arch_db:minigate_concurrent_edit_guard.res_config_settings_view_form
+msgid "Warn before overwriting"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model_terms:ir.ui.view,arch_db:minigate_concurrent_edit_guard.res_config_settings_view_form
+msgid "When someone else saved a record after you opened it, nothing is saved and you get a message."
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model_terms:ir.ui.view,arch_db:minigate_concurrent_edit_guard.res_config_settings_view_form
+msgid "Skip these models"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model_terms:ir.ui.view,arch_db:minigate_concurrent_edit_guard.res_config_settings_view_form
+msgid "Technical names separated by commas, for example: sale.order,res.partner"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model:ir.model.fields,field_description:minigate_concurrent_edit_guard.field_res_config_settings__mg_edit_guard_enabled
+msgid "Warn before overwriting"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#: model:ir.model.fields,field_description:minigate_concurrent_edit_guard.field_res_config_settings__mg_edit_guard_excluded_models
+msgid "Skip these models"
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#. odoo-python
+#: code:addons/minigate_concurrent_edit_guard/models/base.py:77
+#, python-format
+msgid "%(who)s changed this record at %(when)s, after you opened it.\nNothing was saved, so their changes are safe.\n\nCopy what you typed, reload the page, then paste it back and save."
+msgstr ""
+
+#. module: minigate_concurrent_edit_guard
+#. odoo-python
+#: code:addons/minigate_concurrent_edit_guard/models/base.py:80
+#, python-format
+msgid "Another user"
+msgstr ""

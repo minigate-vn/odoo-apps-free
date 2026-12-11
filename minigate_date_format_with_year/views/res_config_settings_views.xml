@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.date.format.with.year</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Date Format with Year" string="Date Format with Year"
+                     name="minigate_date_format_with_year" groups="base.group_system">
+                    <block title="Date Format with Year">
+                        <setting id="mg_date_year_enabled" string="Always show the year in dates"
+                                 help="Dates in lists, forms and the message history show day/month/year in your language's format, for example 09/12/2026, instead of short forms such as Dec 9. Takes effect when users reload the page.">
+                            <field name="mg_date_year_enabled"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
