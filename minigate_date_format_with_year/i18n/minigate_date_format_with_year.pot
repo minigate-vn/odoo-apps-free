@@ -1,0 +1,33 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* minigate_date_format_with_year
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_date_format_with_year
+#: model:ir.actions.client,name:minigate_date_format_with_year.action_guide
+#: model:ir.ui.menu,name:minigate_date_format_with_year.menu_guide
+msgid "Guide"
+msgstr ""
+
+#. module: minigate_date_format_with_year
+#: model_terms:ir.ui.view,arch_db:minigate_date_format_with_year.res_config_settings_view_form
+msgid "Date Format with Year"
+msgstr ""
+
+#. module: minigate_date_format_with_year
+#: model_terms:ir.ui.view,arch_db:minigate_date_format_with_year.res_config_settings_view_form
+#: model:ir.model.fields,field_description:minigate_date_format_with_year.field_res_config_settings__mg_date_year_enabled
+msgid "Always show the year in dates"
+msgstr ""
+
+#. module: minigate_date_format_with_year
+#: model_terms:ir.ui.view,arch_db:minigate_date_format_with_year.res_config_settings_view_form
+msgid "Dates in lists, forms and the message history show day/month/year in your language's format, for example 09/12/2026, instead of short forms such as Dec 9. Takes effect when users reload the page."
+msgstr ""

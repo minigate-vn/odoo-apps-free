@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- In-app Guide (MINIGATE guide frame 1.0). Menu «Guide» at the end of the app's top menu, for every user of the app. -->
+<odoo>
+    <record id="action_guide" model="ir.actions.client">
+        <field name="name">Guide</field>
+        <field name="tag">minigate_concurrent_edit_guard.guide</field>
+    </record>
+    <menuitem id="menu_guide" name="Guide" parent="base.menu_users" action="action_guide" sequence="999"/>
+</odoo>

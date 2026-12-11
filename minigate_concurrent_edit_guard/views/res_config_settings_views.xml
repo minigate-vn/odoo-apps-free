@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.concurrent.edit.guard</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Concurrent Edit Guard" string="Concurrent Edit Guard"
+                     name="minigate_concurrent_edit_guard" groups="base.group_system">
+                    <block title="Concurrent Edit Guard">
+                        <setting id="mg_edit_guard_enabled" string="Warn before overwriting"
+                                 help="When someone else saved a record after you opened it, nothing is saved and you get a message.">
+                            <field name="mg_edit_guard_enabled"/>
+                        </setting>
+                        <setting id="mg_edit_guard_excluded" string="Skip these models"
+                                 help="Technical names separated by commas, for example: sale.order,res.partner">
+                            <field name="mg_edit_guard_excluded_models" placeholder="sale.order,res.partner"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
