@@ -1,0 +1,34 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* minigate_readable_incoming_emails
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+"Language: vi\n"
+
+#. module: minigate_readable_incoming_emails
+#: model:ir.actions.client,name:minigate_readable_incoming_emails.action_guide
+#: model:ir.ui.menu,name:minigate_readable_incoming_emails.menu_guide
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+#. module: minigate_readable_incoming_emails
+#: model_terms:ir.ui.view,arch_db:minigate_readable_incoming_emails.res_config_settings_view_form
+msgid "Readable Incoming Emails"
+msgstr "Thư đến dễ đọc"
+
+#. module: minigate_readable_incoming_emails
+#: model_terms:ir.ui.view,arch_db:minigate_readable_incoming_emails.res_config_settings_view_form
+#: model:ir.model.fields,field_description:minigate_readable_incoming_emails.field_res_config_settings__mg_readable_emails_enabled
+msgid "Make faint email text readable"
+msgstr "Làm rõ chữ mờ trong thư"
+
+#. module: minigate_readable_incoming_emails
+#: model_terms:ir.ui.view,arch_db:minigate_readable_incoming_emails.res_config_settings_view_form
+msgid "Text in messages and emails that is almost invisible on the screen (for example white text from an email written in dark mode) is shown in a readable colour. The stored email is not changed. Takes effect when users reload the page."
+msgstr "Chữ trong tin nhắn và thư gần như không thấy trên màn hình (ví dụ chữ trắng của thư viết ở chế độ tối) được hiện bằng màu dễ đọc. Thư đã lưu không bị sửa. Có hiệu lực khi mọi người tải lại trang."
