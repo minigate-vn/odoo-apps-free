@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.readable.incoming.emails</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Readable Incoming Emails" string="Readable Incoming Emails"
+                     name="minigate_readable_incoming_emails" groups="base.group_system">
+                    <block title="Readable Incoming Emails">
+                        <setting id="mg_readable_emails_enabled" string="Make faint email text readable"
+                                 help="Text in messages and emails that is almost invisible on the screen (for example white text from an email written in dark mode) is shown in a readable colour. The stored email is not changed. Takes effect when users reload the page.">
+                            <field name="mg_readable_emails_enabled"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
