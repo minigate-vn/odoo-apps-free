@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Who may enter the keys of the tax ID registers. Administrators always may;
+         an administrator can give this right to an accountant without making them administrator. -->
+    <record id="group_vat_source_manager" model="res.groups">
+        <field name="name">Tax ID Sources: manage keys</field>
+    </record>
+    <record id="base.group_system" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_vat_source_manager'))]"/>
+    </record>
+</odoo>
