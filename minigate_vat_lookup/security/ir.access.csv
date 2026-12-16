@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_vat_lookup_source_admin,vat lookup source admin,minigate.vat.lookup.source,group_vat_source_manager,ru,
