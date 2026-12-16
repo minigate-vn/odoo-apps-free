@@ -12,6 +12,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_readable_incoming_emails`](minigate_readable_incoming_emails) | Readable Incoming Emails - White or very faint text in received emails (for example from an email written in dark mode) is shown in a readable colour in the chatter and in Discuss. The stored email is not changed. |
 | [`minigate_concurrent_edit_guard`](minigate_concurrent_edit_guard) | Concurrent Edit Guard - Stop two people from silently overwriting each other: if someone else saved the record while you had it open, you are warned and nothing is overwritten. |
 | [`minigate_date_format_with_year`](minigate_date_format_with_year) | Date Format with Year - Dates always show day, month and year (for example 09/12/2026) in lists, forms and the message history, instead of short forms that leave the year out. |
+| [`minigate_vat_lookup`](minigate_vat_lookup) | Company Tax ID Lookup & Duplicate Check - Type a company tax ID (Vietnam, EU, UK, Norway, Switzerland, Taiwan, Japan, Australia): Odoo fills in the registered name and address and stops duplicate customers. |
 
 ## Install
 
