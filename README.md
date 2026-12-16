@@ -9,6 +9,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_menu_badge`](minigate_menu_badge) | Menu Badges: What's New in Each App: a number on every app icon shows what is waiting for you (overdue activities, late tasks, unread messages, bills past due); click it to open exactly those records; bridge module for OCA web_responsive; guide inside the app (English / Vietnamese) |
 | [`minigate_hide_buttons`](minigate_hide_buttons) | Hide Delete, Print and Export Buttons per User: tick, user by user, who no longer sees Delete, the Print menu and Export in every app, so staff cannot casually export your customer list, print documents or delete records; guide inside the app (English / Vietnamese) |
 | [`minigate_leave_type_description`](minigate_leave_type_description) | Leave Type Description - Write a description for each time off type, show it on the request as soon as the type is chosen, a Time Off Rules page for every employee, and a clear message when a request cannot be approved. |
+| [`minigate_readable_incoming_emails`](minigate_readable_incoming_emails) | Readable Incoming Emails - White or very faint text in received emails (for example from an email written in dark mode) is shown in a readable colour in the chatter and in Discuss. The stored email is not changed. |
 
 ## Install
 
