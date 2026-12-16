@@ -1,0 +1,489 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_vat_lookup
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 06:23+0000\n"
+"PO-Revision-Date: 2026-12-05 06:23+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "12-digit numbers are personal identification numbers of people and household businesses. This app only looks up companies, so this number is not looked up. Type the details by hand."
+msgstr "Mã 12 số là số định danh cá nhân của người và hộ kinh doanh. Ứng dụng chỉ tra công ty nên không tra mã này. Anh chị gõ tay thông tin."
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "<strong>Required credit.</strong> The licence of this register asks you to show this text, word for word, wherever you use its data (for example on documents or pages built from it):"
+msgstr "<strong>Câu ghi nguồn bắt buộc.</strong> Giấy phép của nơi đăng ký này yêu cầu ghi nguyên văn câu sau ở mọi nơi dùng dữ liệu của họ (ví dụ tài liệu hay trang làm từ dữ liệu này):"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_minigate_vat_lookup_source__test_number
+msgid "A public tax ID used by the Test button."
+msgstr "Một mã số thuế công khai dùng cho nút Thử."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__active
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__url
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Address"
+msgstr "Địa chỉ"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_au_abr
+msgid "Australia"
+msgstr "Úc"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_au_abr
+msgid "Australia – ABN Lookup (Australian Business Register)"
+msgstr "Úc – ABN Lookup (Cơ quan đăng ký kinh doanh Úc)"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_eu_vies
+msgid "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Northern Ireland (XI)"
+msgstr "Áo, Bỉ, Bulgaria, Croatia, Síp, Séc, Đan Mạch, Estonia, Phần Lan, Pháp, Đức, Hy Lạp, Hungary, Ireland, Ý, Latvia, Litva, Luxembourg, Malta, Hà Lan, Ba Lan, Bồ Đào Nha, Romania, Slovakia, Slovenia, Tây Ban Nha, Thuỵ Điển, Bắc Ireland (XI)"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__code
+msgid "Code"
+msgstr "Mã"
+
+#. module: minigate_vat_lookup
+#: model:ir.model,name:minigate_vat_lookup.model_res_partner
+msgid "Contact"
+msgstr "Liên hệ"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Contact «%s» already uses this email/phone."
+msgstr "Đã có liên hệ «%s» cùng email/SĐT này."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Could not look up tax code %s (no data, no key for this country, or no internet connection)."
+msgstr "Không tra được mã số thuế %s (không có dữ liệu, chưa nhập khoá cho nước này, hoặc không có mạng)."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__countries
+msgid "Countries"
+msgstr "Các nước"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_partner__mg_vat_key
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_users__mg_vat_key
+msgid "Country + tax ID without spaces, used to find duplicates (e.g. VN:0319717320, BE:0477472701)."
+msgstr "Nước + mã số thuế viết liền, dùng để tìm trùng (ví dụ VN:0319717320, BE:0477472701)."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__display_name
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_eu_vies
+msgid "European Union – VIES (European Commission)"
+msgstr "Liên minh châu Âu – VIES (Uỷ ban châu Âu)"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_partner_form_vn_vat_lookup
+msgid "Fill company name, address and status from the official register (overwrites name and address)"
+msgstr "Điền tên công ty, địa chỉ và tình trạng từ cơ quan đăng ký chính thức (ghi đè tên và địa chỉ)"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "Fill in a test number first."
+msgstr "Nhập một số để thử trước đã."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__fills_address
+msgid "Fills Address"
+msgstr "Điền địa chỉ"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__fills_name
+msgid "Fills Name"
+msgstr "Điền tên"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_au_abr
+msgid ""
+"Free GUID from abr.business.gov.au. Gives the name, state and postcode (no "
+"street). If the register withdraws a record, delete it from your contacts."
+msgstr ""
+"GUID miễn phí ở abr.business.gov.au. Cho tên, bang và mã bưu chính (không có "
+"tên đường). Nơi đăng ký rút một bản ghi thì xoá bản ghi đó khỏi danh bạ của "
+"anh chị."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_jp_nta
+msgid "Free application ID from the National Tax Agency (2–4 weeks). The ID is yours: do not share it. Article 6 of the Web-API terms asks you to show the sentence below in Japanese."
+msgstr "Mã ứng dụng miễn phí của Cục Thuế Nhật (2–4 tuần). Mã là của riêng anh chị: không chia sẻ. Điều 6 điều khoản Web-API yêu cầu hiện câu tiếng Nhật bên dưới."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_vn_casso
+msgid ""
+"Private service, not a tax authority. Free key at open.casso.vn (quota per "
+"app). Read Casso's terms before you enter a key. Replaces the free VietQR "
+"service."
+msgstr ""
+"Dịch vụ tư nhân, không phải cơ quan thuế. Khoá miễn phí ở open.casso.vn (có "
+"hạn mức mỗi ứng dụng). Đọc điều khoản của Casso trước khi nhập khoá. Thay "
+"dịch vụ VietQR miễn phí."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_gb_hmrc
+msgid "Free. Register an application on the HMRC Developer Hub (takes about 2 weeks)."
+msgstr "Miễn phí. Đăng ký ứng dụng ở HMRC Developer Hub (mất khoảng 2 tuần)."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__id
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "It works"
+msgstr "Chạy được"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_jp_nta
+msgid "Japan"
+msgstr "Nhật Bản"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_jp_nta
+msgid "Japan – National Tax Agency corporate number"
+msgstr "Nhật Bản – mã số pháp nhân của Cục Thuế"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Key"
+msgstr "Khoá"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key1
+msgid "Key 1"
+msgstr "Khoá 1"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "Key 1:"
+msgstr "Khoá 1:"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key2
+msgid "Key 2"
+msgstr "Khoá 2"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key1_label
+msgid "Key1 Label"
+msgstr "Tên khoá 1"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key2_label
+msgid "Key2 Label"
+msgstr "Tên khoá 2"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_vn_vietqr
+msgid ""
+"Legacy free service, off by default: it may stop at any time. Use a Casso key "
+"instead."
+msgstr ""
+"Dịch vụ miễn phí cũ, tắt sẵn: có thể ngừng bất cứ lúc nào. Hãy dùng khoá "
+"Casso."
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_partner_form_vn_vat_lookup
+msgid "Look up tax ID"
+msgstr "Tra MST"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Name"
+msgstr "Tên"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__needs_key
+msgid "Needs Your Own Key"
+msgstr "Cần khoá riêng"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_ch_uid
+msgid "No key. At most 20 look-ups a minute. Off by default: we could not find terms of use for this web service. Read the terms of the Federal Statistical Office before you switch it on."
+msgstr "Không cần khoá. Tối đa 20 lần tra mỗi phút. Tắt sẵn: chúng tôi chưa tìm thấy điều khoản sử dụng của dịch vụ này. Đọc điều khoản của Cục Thống kê Liên bang Thuỵ Sĩ trước khi bật."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_eu_vies
+msgid "No key. Checks the VAT number; name and address only where the country shares them (not Germany, Spain and a few others)."
+msgstr "Không cần khoá. Kiểm tra mã số VAT; tên và địa chỉ chỉ có nếu nước đó cho (Đức, Tây Ban Nha và vài nước khác không cho)."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_tw_gcis
+msgid "No key. Companies only (sole proprietorships are not in this register); the name of the representative is never copied. Open Government Data License 1.0: show the credit below, otherwise the licence is void."
+msgstr "Không cần khoá. Chỉ có công ty (không có doanh nghiệp một chủ); không bao giờ chép tên người đại diện. Giấy phép dữ liệu mở chính phủ 1.0: phải ghi câu ghi nguồn bên dưới, nếu không giấy phép mất hiệu lực."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_no_brreg
+msgid "No key. Open data under the Norwegian licence for Open Government data (NLOD 2.0): show the credit below. Sole proprietorships carry the owner's name: use them only on the contact card, never for marketing lists."
+msgstr "Không cần khoá. Dữ liệu mở theo giấy phép dữ liệu mở chính phủ Na Uy (NLOD 2.0): phải ghi câu ghi nguồn bên dưới. Doanh nghiệp một chủ mang tên chủ: chỉ dùng trên thẻ liên hệ, không dùng làm danh sách tiếp thị."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_no_brreg
+msgid "Norway"
+msgstr "Na Uy"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_no_brreg
+msgid "Norway – Brønnøysund Register Centre"
+msgstr "Na Uy – Trung tâm đăng ký Brønnøysund"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__note
+msgid "Note"
+msgstr "Ghi chú"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_minigate_vat_lookup_source__url
+msgid "Only for sources whose address can change. Leave empty to use the default."
+msgstr "Chỉ dùng khi địa chỉ của nguồn thay đổi. Để trống là dùng địa chỉ mặc định."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Possible duplicate"
+msgstr "Có thể trùng khách"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__name
+msgid "Register"
+msgstr "Nơi đăng ký"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__attribution
+msgid "Required Credit"
+msgstr "Câu ghi nguồn bắt buộc"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_minigate_vat_lookup_source__attribution
+msgid "Sentence the register's licence or terms ask you to show wherever its data is used, word for word."
+msgstr "Câu mà giấy phép hoặc điều khoản của nơi đăng ký yêu cầu ghi nguyên văn ở mọi nơi dùng dữ liệu."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__sequence
+msgid "Sequence"
+msgstr "Trình tự"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_partner__vn_vat_status
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_users__vn_vat_status
+msgid "Status returned by the official register (e.g. active, valid VAT number)."
+msgstr "Tình trạng do cơ quan đăng ký trả về (ví dụ đang hoạt động, mã VAT hợp lệ)."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_ch_uid
+msgid "Switzerland"
+msgstr "Thuỵ Sĩ"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_ch_uid
+msgid "Switzerland – UID register (Federal Statistical Office)"
+msgstr "Thuỵ Sĩ – sổ đăng ký UID (Cục Thống kê Liên bang)"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_tw_gcis
+msgid "Taiwan"
+msgstr "Đài Loan"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_tw_gcis
+msgid "Taiwan – company register (Ministry of Economic Affairs)"
+msgstr "Đài Loan – sổ đăng ký công ty (Bộ Kinh tế)"
+
+#. module: minigate_vat_lookup
+#: model:ir.actions.client,name:minigate_vat_lookup.action_guide
+#: model:ir.ui.menu,name:minigate_vat_lookup.menu_guide
+msgid "Tax Code Guide"
+msgstr "Hướng dẫn tra MST"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__vn_vat_checked_on
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_users__vn_vat_checked_on
+msgid "Tax ID Checked On"
+msgstr "Ngày tra MST"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__mg_vat_key
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_users__mg_vat_key
+msgid "Tax ID Key"
+msgstr "Khoá tìm trùng MST"
+
+#. module: minigate_vat_lookup
+#: model:ir.model,name:minigate_vat_lookup.model_minigate_vat_lookup_source
+msgid "Tax ID Lookup Source"
+msgstr "Nguồn tra MST"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "Tax ID Source"
+msgstr "Nguồn tra MST"
+
+#. module: minigate_vat_lookup
+#: model:ir.actions.act_window,name:minigate_vat_lookup.action_vat_lookup_source
+#: model:ir.ui.menu,name:minigate_vat_lookup.menu_vat_lookup_source
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Tax ID Sources"
+msgstr "Nguồn tra MST"
+
+#. module: minigate_vat_lookup
+#: model:res.groups,name:minigate_vat_lookup.group_vat_source_manager
+msgid "Tax ID Sources: manage keys"
+msgstr "Nguồn tra MST: quản lý khoá"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__vn_vat_status
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_users__vn_vat_status
+msgid "Tax ID Status"
+msgstr "Tình trạng MST"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax code %(vat)s already exists on «%(name)s»."
+msgstr "MST %(vat)s đã có ở «%(name)s»."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax code %(vat)s already exists on «%(name)s». Open that contact instead of creating a new one."
+msgstr "MST %(vat)s đã có ở «%(name)s». Mở liên hệ đó thay vì tạo mới."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax code already exists"
+msgstr "MST đã có"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "Test"
+msgstr "Thử"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__test_number
+msgid "Test Number"
+msgstr "Số để thử"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "The source answered, but does not know this number."
+msgstr "Nguồn có trả lời nhưng không có số này."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "The source did not answer: %s"
+msgstr "Nguồn không trả lời: %s"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "The test number does not belong to this source."
+msgstr "Số để thử không thuộc nguồn này."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "This tax ID cannot be looked up: the country is not supported or the number has the wrong length. See Contacts > Configuration > Tax ID Sources."
+msgstr "Không tra được mã số thuế này: nước chưa hỗ trợ hoặc số không đủ độ dài. Xem Liên hệ > Cấu hình > Nguồn tra MST."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_gb_hmrc
+msgid "United Kingdom"
+msgstr "Anh"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_gb_hmrc
+msgid "United Kingdom – HMRC Check a UK VAT number"
+msgstr "Anh – HMRC Check a UK VAT number"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__enabled
+msgid "Use"
+msgstr "Dùng"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_vn_casso
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_vn_vietqr
+msgid "Vietnam"
+msgstr "Việt Nam"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_vn_casso
+msgid "Vietnam - Casso Open Platform (private service)"
+msgstr "Việt Nam - Casso Open Platform (dịch vụ tư nhân)"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_vn_vietqr
+msgid "Vietnam – VietQR (legacy, may stop at any time)"
+msgstr "Việt Nam – VietQR (cũ, có thể ngừng bất cứ lúc nào)"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "· Key 2:"
+msgstr "· Khoá 2:"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax ID not looked up"
+msgstr "Chưa tra được mã số thuế"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "The lookup service did not answer. You can go on filling in the form. To try again, type a name and click «Look up tax ID»."
+msgstr "Dịch vụ tra cứu không trả lời. Anh chị cứ điền tiếp. Muốn thử lại thì gõ tên rồi bấm «Tra MST»."

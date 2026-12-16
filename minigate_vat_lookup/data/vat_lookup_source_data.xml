@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Registers (and, for Vietnam, the private service Casso). Keys are typed by the customer in Contacts > Configuration > Tax ID Sources: MINIGATE ships none. -->
+<odoo>
+    <record id="source_vn_casso" model="minigate.vat.lookup.source">
+        <field name="sequence">10</field><field name="code">vn_casso</field>
+        <field name="name">Vietnam - Casso Open Platform (private service)</field>
+        <field name="countries">Vietnam</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/><field name="needs_key" eval="True"/>
+        <field name="key1_label">App ID</field><field name="key2_label">App Secret</field>
+        <field name="test_number">0319717320</field>
+        <field name="note">Private service, not a tax authority. Free key at open.casso.vn (quota per app). Read Casso's terms before you enter a key. Replaces the free VietQR service.</field>
+    </record>
+    <record id="source_vn_vietqr" model="minigate.vat.lookup.source">
+        <field name="sequence">11</field><field name="code">vn_vietqr</field>
+        <field name="name">Vietnam – VietQR (legacy, may stop at any time)</field>
+        <field name="countries">Vietnam</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/>
+        <field name="test_number">0319717320</field>
+        <field name="note">Legacy free service, off by default: it may stop at any time. Use a Casso key instead.</field>
+    </record>
+    <record id="source_eu_vies" model="minigate.vat.lookup.source">
+        <field name="sequence">20</field><field name="code">eu_vies</field>
+        <field name="name">European Union – VIES (European Commission)</field>
+        <field name="countries">Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Northern Ireland (XI)</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/>
+        <field name="test_number">BE0477472701</field>
+        <field name="note">No key. Checks the VAT number; name and address only where the country shares them (not Germany, Spain and a few others).</field>
+    </record>
+    <record id="source_gb_hmrc" model="minigate.vat.lookup.source">
+        <field name="sequence">30</field><field name="code">gb_hmrc</field>
+        <field name="name">United Kingdom – HMRC Check a UK VAT number</field>
+        <field name="countries">United Kingdom</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/><field name="needs_key" eval="True"/>
+        <field name="key1_label">Client ID</field><field name="key2_label">Client Secret</field>
+        <field name="note">Free. Register an application on the HMRC Developer Hub (takes about 2 weeks).</field>
+    </record>
+    <record id="source_no_brreg" model="minigate.vat.lookup.source">
+        <field name="sequence">40</field><field name="code">no_brreg</field>
+        <field name="name">Norway – Brønnøysund Register Centre</field>
+        <field name="countries">Norway</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/>
+        <field name="test_number">NO923609016</field>
+        <field name="note">No key. Open data under the Norwegian licence for Open Government data (NLOD 2.0): show the credit below. Sole proprietorships carry the owner's name: use them only on the contact card, never for marketing lists.</field>
+        <field name="attribution">Contains data under the Norwegian licence for Open Government data (NLOD) distributed by the Brønnøysund Register Centre (Brønnøysundregistrene).</field>
+    </record>
+    <record id="source_ch_uid" model="minigate.vat.lookup.source">
+        <field name="sequence">50</field><field name="code">ch_uid</field>
+        <field name="name">Switzerland – UID register (Federal Statistical Office)</field>
+        <field name="countries">Switzerland</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/>
+        <field name="test_number">CHE-116.281.710 MWST</field>
+        <field name="note">No key. At most 20 look-ups a minute. Off by default: we could not find terms of use for this web service. Read the terms of the Federal Statistical Office before you switch it on.</field>
+    </record>
+    <record id="source_tw_gcis" model="minigate.vat.lookup.source">
+        <field name="sequence">60</field><field name="code">tw_gcis</field>
+        <field name="name">Taiwan – company register (Ministry of Economic Affairs)</field>
+        <field name="countries">Taiwan</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/>
+        <field name="test_number">TW22099131</field>
+        <field name="note">No key. Companies only (sole proprietorships are not in this register); the name of the representative is never copied. Open Government Data License 1.0: show the credit below, otherwise the licence is void.</field>
+        <field name="attribution">經濟部商業發展署 2026 公司登記基本資料-應用一
+此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。
+政府資料開放授權條款：https://data.gov.tw/license
+
+Administration of Commerce, Ministry of Economic Affairs, 2026, Basic Company Registration Information - Application One. The Open Data is made available to the public under the Open Government Data License, User can make use of it when complying to the condition and obligation of its terms. Open Government Data License: https://data.gov.tw/license</field>
+    </record>
+    <record id="source_jp_nta" model="minigate.vat.lookup.source">
+        <field name="sequence">70</field><field name="code">jp_nta</field>
+        <field name="name">Japan – National Tax Agency corporate number</field>
+        <field name="countries">Japan</field>
+        <field name="fills_name" eval="True"/><field name="fills_address" eval="True"/><field name="needs_key" eval="True"/>
+        <field name="key1_label">Application ID</field>
+        <field name="note">Free application ID from the National Tax Agency (2–4 weeks). The ID is yours: do not share it. Article 6 of the Web-API terms asks you to show the sentence below in Japanese.</field>
+        <field name="attribution">このサービスは、国税庁法人番号システムWeb-API機能を利用して取得した情報をもとに作成しているが、サービスの内容は国税庁によって保証されたものではない
+(This service uses information obtained through the National Tax Agency Corporate Number System Web-API, but its content is not guaranteed by the National Tax Agency.)</field>
+    </record>
+    <record id="source_au_abr" model="minigate.vat.lookup.source">
+        <field name="sequence">80</field><field name="code">au_abr</field>
+        <field name="name">Australia – ABN Lookup (Australian Business Register)</field>
+        <field name="countries">Australia</field>
+        <field name="fills_name" eval="True"/><field name="needs_key" eval="True"/>
+        <field name="key1_label">GUID</field>
+        <field name="note">Free GUID from abr.business.gov.au. Gives the name, state and postcode (no street). If the register withdraws a record, delete it from your contacts.</field>
+    </record>
+    <!-- once, at install: sources whose terms are not confirmed start switched off -->
+    <data noupdate="1">
+        <function model="minigate.vat.lookup.source" name="_mg_switch_off_unconfirmed"/>
+    </data>
+</odoo>
