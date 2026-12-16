@@ -1,0 +1,223 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_leave_type_description
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"PO-Revision-Date: 2026-12-14 17:58+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave__mg_type_description
+msgid "About this type"
+msgstr "Về loại nghỉ này"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Approval: %s"
+msgstr "Duyệt: %s"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__can_edit
+msgid "Can Edit"
+msgstr "Được sửa"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "Change the dates of the request, or refuse it."
+msgstr "Hãy đổi ngày của đơn hoặc từ chối đơn."
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_work_entry_type__mg_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__mg_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_type_view_form
+msgid "Detailed Description"
+msgstr "Mô tả chi tiết"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__instructions
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "General instructions"
+msgstr "Hướng dẫn chung"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_res_company__mg_leave_guide
+msgid "General instructions shown at the top of the Time Off Rules page."
+msgstr "Hướng dẫn chung hiện ở đầu trang Quy định nghỉ."
+
+#. module: minigate_leave_type_description
+#: model:ir.actions.client,name:minigate_leave_type_description.action_guide
+#: model:ir.ui.menu,name:minigate_leave_type_description.menu_guide
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+#. module: minigate_leave_type_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "How to ask for time off in our company: who approves, how many days before, what to do when you are sick..."
+msgstr "Cách xin nghỉ ở công ty: ai duyệt, xin trước mấy ngày, ốm đột xuất thì làm gì..."
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: minigate_leave_type_description
+#: model:ir.module.module,shortdesc:base.module_minigate_leave_type_description
+msgid "Leave Type Description"
+msgstr "Mô tả loại ngày nghỉ"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Needs allocated days"
+msgstr "Cần được cấp ngày nghỉ"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "No allocation needed"
+msgstr "Không cần cấp ngày nghỉ"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "No time off type has a description yet. Time Off managers write it in the time off type, in Detailed Description."
+msgstr "Chưa loại nghỉ nào có mô tả. Quản lý Ngày nghỉ viết mô tả trong loại ngày nghỉ, ở ô Mô tả chi tiết."
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Only Time Off managers can change the general instructions."
+msgstr "Chỉ Quản lý Ngày nghỉ mới sửa được hướng dẫn chung."
+
+#. module: minigate_leave_type_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "Save instructions"
+msgstr "Lưu hướng dẫn"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Taken in: %s"
+msgstr "Tính theo: %s"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "These time off requests cannot be approved because they do not contain any working day:"
+msgstr "Không duyệt được các đơn nghỉ này vì trong khoảng nghỉ không có ngày làm việc nào:"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_res_company__mg_leave_guide
+msgid "Time Off Instructions"
+msgstr "Hướng dẫn xin nghỉ"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+#: model:ir.actions.server,name:minigate_leave_type_description.action_leave_guide
+#: model:ir.model,name:minigate_leave_type_description.model_minigate_leave_guide
+#: model:ir.ui.menu,name:minigate_leave_type_description.menu_leave_guide
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "Time Off Rules"
+msgstr "Quy định nghỉ"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__types_html
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "Time off types"
+msgstr "Các loại nghỉ"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Time off types without a description are not listed."
+msgstr "Loại nghỉ chưa có mô tả không hiện ở đây."
+
+#. module: minigate_leave_type_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_type_view_form
+msgid "When to use this type, papers to bring, how many days before to ask..."
+msgstr "Khi nào dùng loại này, cần giấy tờ gì, xin trước mấy ngày..."
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_leave__mg_type_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_work_entry_type__mg_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_leave_type__mg_description
+msgid "When to use this type, papers to bring, how many days before to ask... Shown on the time off request when this type is chosen, and on the Time Off Rules page."
+msgstr "Khi nào dùng loại này, cần giấy tờ gì, xin trước mấy ngày... Hiện trên đơn nghỉ khi chọn loại này và trên trang Quy định nghỉ."
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "no name"
+msgstr "không tên"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "none"
+msgstr "không có"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "other approved time off «%(name)s» (%(start)s – %(stop)s)"
+msgstr "trùng đơn nghỉ khác đã duyệt «%(name)s» (%(start)s – %(stop)s)"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "public holiday «%(name)s» (%(start)s – %(stop)s)"
+msgstr "trùng ngày lễ «%(name)s» (%(start)s – %(stop)s)"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "these days are days off in the working schedule (%(days)s)"
+msgstr "các ngày này là ngày nghỉ trong lịch làm việc (%(days)s)"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "• %(employee)s — %(type)s, from %(start)s to %(stop)s — working schedule «%(calendar)s»: %(why)s."
+msgstr "• %(employee)s — %(type)s, từ %(start)s đến %(stop)s — lịch làm việc «%(calendar)s»: %(why)s."
