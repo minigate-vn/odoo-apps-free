@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="leave_type_view_form" model="ir.ui.view">
+        <field name="model">hr.leave.type</field>
+        <field name="inherit_id" ref="hr_holidays.edit_holiday_status_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <separator string="Detailed Description" name="mg_description"/>
+                <field name="mg_description" nolabel="1"
+                       placeholder="When to use this type, papers to bring, how many days before to ask..."/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
