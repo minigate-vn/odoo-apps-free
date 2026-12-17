@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!-- Odoo 17: two buttons in the floating toolbar of the editor, after Bold/Italic… (shown only when they can be used) -->
+    <t t-inherit="web_editor.toolbar" t-inherit-mode="extension">
+        <xpath expr="//div[@id='decoration']" position="after">
+            <div id="mg-table-merge" class="btn-group d-none">
+                <div id="mg-merge-cells" data-call="mgMergeCells" title="Merge cells" class="btn fa fa-object-group fa-fw d-none"/>
+                <div id="mg-split-cell" data-call="mgSplitCell" title="Split cell" class="btn fa fa-object-ungroup fa-fw d-none"/>
+            </div>
+        </xpath>
+    </t>
+</templates>
