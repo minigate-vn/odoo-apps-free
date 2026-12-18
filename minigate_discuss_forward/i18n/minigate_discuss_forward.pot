@@ -1,0 +1,189 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_discuss_forward
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 19:24+0000\n"
+"PO-Revision-Date: 2026-12-14 19:24+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_discuss_forward
+#: model:ir.module.module,description:base.module_minigate_discuss_forward
+msgid ""
+"\n"
+"Forward Discuss Messages\n"
+"========================\n"
+"Odoo Discuss has no Forward button: to pass a message and its files from one channel to a colleague or to another\n"
+"channel you have to copy the text, download the files and send everything again, and the receiver does not know\n"
+"who wrote it first.\n"
+"\n"
+"* Hover a message in a Discuss channel or chat and press **Forward**.\n"
+"* Tick more messages of the same conversation if needed (up to 50).\n"
+"* Choose a colleague (a direct chat is opened for you) or a channel you are a member of, and press **Forward**.\n"
+"* The receiver sees \"Forwarded from <author> - <date>\", the original text and a copy of the files.\n"
+"\n"
+"Works in Odoo 17, 18, 19 and 20, Community and Enterprise. Uses the access rights of Discuss: you can only forward\n"
+"messages you can read, to channels you are in.\n"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Cancel"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Channel"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Choose a colleague or a channel."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Choose at least one message to forward."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Colleague"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#: model:ir.model.fields,field_description:minigate_discuss_forward.field_mail_message__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+#: code:addons/minigate_discuss_forward/static/src/js/message_action.js:0
+msgid "Forward"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forward %s messages"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#: model:ir.module.module,shortdesc:base.module_minigate_discuss_forward
+msgid "Forward Discuss Messages"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forward messages"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#: model:ir.module.module,summary:base.module_minigate_discuss_forward
+msgid ""
+"Forward one or several Discuss messages, with their files, to a colleague or"
+" to a channel you are in. The receiver sees who wrote the message first."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Forward to"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Forwarded from %(author)s · %(date)s"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forwarded to %s"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#: model:ir.actions.client,name:minigate_discuss_forward.action_guide
+#: model:ir.ui.menu,name:minigate_discuss_forward.menu_guide
+msgid "Guide"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#: model:ir.model.fields,field_description:minigate_discuss_forward.field_mail_message__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#: model:ir.model,name:minigate_discuss_forward.model_mail_message
+msgid "Message"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Messages to forward"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Nothing found."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Only Discuss messages can be forwarded here."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Search a colleague or a channel…"
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "This conversation does not exist any more."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can forward at most %s messages at once."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can only forward to a channel you are a member of."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can only forward to a colleague who uses Odoo."
+msgstr ""
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "unknown"
+msgstr ""

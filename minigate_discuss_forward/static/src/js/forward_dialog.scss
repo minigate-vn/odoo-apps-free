@@ -1,0 +1,17 @@
+.o_mg_forward_dialog {
+    .o_mg_forward_messages {
+        max-height: 55vh;
+        overflow-y: auto;
+    }
+    .o_mg_forward_message {
+        cursor: pointer;
+    }
+    .o_mg_forward_targets {
+        max-height: 48vh;
+        overflow-y: auto;
+    }
+}
+.o_mg_forwarded_from {
+    opacity: 0.75;
+    font-size: 0.9em;
+}

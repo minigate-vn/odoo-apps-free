@@ -1,0 +1,21 @@
+// «Forward» in the actions of a message (hover a message), only in Discuss channels and chats.
+import { _t } from "@web/core/l10n/translation";
+import { registerMessageAction } from "@mail/core/common/message_actions";
+import { MgForwardDialog } from "./forward_dialog";
+
+function canForward(message, thread) {
+    const type = message.message_type;
+    return !!thread && thread.model === "discuss.channel" && type === "comment" && !message.isEmpty;
+}
+
+function openForward(env, message, thread) {
+    env.services.dialog.add(MgForwardDialog, { channelId: thread.id, messageId: message.id });
+}
+
+registerMessageAction("mg-forward", {
+    condition: ({ message, thread }) => canForward(message, thread),
+    icon: "fa fa-share",
+    name: _t("Forward"),
+    onSelected: ({ message, thread, store }) => openForward(store.env, message, thread),
+    sequence: 75,
+});
