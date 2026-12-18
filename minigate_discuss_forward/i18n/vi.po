@@ -1,0 +1,143 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_discuss_forward
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 19:24+0000\n"
+"PO-Revision-Date: 2026-12-14 19:24+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Cancel"
+msgstr "Hủy"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Channel"
+msgstr "Kênh"
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Choose a colleague or a channel."
+msgstr "Hãy chọn một đồng nghiệp hoặc một kênh."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Choose at least one message to forward."
+msgstr "Hãy chọn ít nhất một tin để chuyển tiếp."
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Colleague"
+msgstr "Đồng nghiệp"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+#: code:addons/minigate_discuss_forward/static/src/js/message_action.js:0
+msgid "Forward"
+msgstr "Chuyển tiếp"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forward %s messages"
+msgstr "Chuyển tiếp %s tin"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forward messages"
+msgstr "Chuyển tiếp tin nhắn"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Forward to"
+msgstr "Chuyển tới"
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Forwarded from %(author)s · %(date)s"
+msgstr "Chuyển tiếp từ %(author)s · %(date)s"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forwarded to %s"
+msgstr "Đã chuyển tiếp tới %s"
+
+#. module: minigate_discuss_forward
+#: model:ir.actions.client,name:minigate_discuss_forward.action_guide
+#: model:ir.ui.menu,name:minigate_discuss_forward.menu_guide
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Messages to forward"
+msgstr "Tin cần chuyển tiếp"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Nothing found."
+msgstr "Không tìm thấy."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Only Discuss messages can be forwarded here."
+msgstr "Ở đây chỉ chuyển tiếp được tin nhắn Thảo luận."
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Search a colleague or a channel…"
+msgstr "Tìm đồng nghiệp hoặc kênh…"
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "This conversation does not exist any more."
+msgstr "Cuộc trò chuyện này không còn nữa."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can forward at most %s messages at once."
+msgstr "Mỗi lần chỉ chuyển tiếp được tối đa %s tin."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can only forward to a channel you are a member of."
+msgstr "Chỉ chuyển tiếp được vào kênh mà bạn là thành viên."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can only forward to a colleague who uses Odoo."
+msgstr "Chỉ chuyển tiếp được cho đồng nghiệp có dùng Odoo."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "unknown"
+msgstr "không rõ"
