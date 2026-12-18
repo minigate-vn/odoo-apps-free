@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="minigate_discuss_forward.ForwardDialog">
+        <Dialog title="this.dialogTitle" size="'lg'" contentClass="'o_mg_forward_dialog'">
+            <div class="row g-3">
+                <div class="col-md-7">
+                    <div class="fw-bold mb-1">1. <span>Messages to forward</span>
+                        <span class="text-muted fw-normal ms-1">(<t t-out="this.state.selected.length"/> / <t t-out="this.max"/>)</span>
+                    </div>
+                    <div class="o_mg_forward_messages border rounded">
+                        <label t-foreach="this.state.messages" t-as="m" t-key="m.id" class="o_mg_forward_message d-flex gap-2 p-2 border-bottom m-0"
+                               t-att-class="{ 'bg-100': this.isSelected(m.id) }" t-att-data-id="m.id">
+                            <input type="checkbox" class="form-check-input mt-1 flex-shrink-0" t-att-checked="this.isSelected(m.id)" t-on-change="() => this.toggle(m.id)"/>
+                            <div class="flex-grow-1 overflow-hidden">
+                                <div class="small"><b t-out="m.author"/> <span class="text-muted ms-1" t-out="m.date"/></div>
+                                <div class="text-break" t-out="m.text"/>
+                                <div t-foreach="m.files" t-as="f" t-key="f_index" class="small text-muted"><t t-out="f"/></div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="fw-bold mb-1">2. <span>Forward to</span></div>
+                    <input type="text" class="form-control o_mg_forward_search mb-2" placeholder="Search a colleague or a channel…" t-on-input="this.onSearch"/>
+                    <div class="list-group o_mg_forward_targets">
+                        <button t-foreach="this.state.targets" t-as="t" t-key="t.type + '-' + t.id" type="button"
+                                class="list-group-item list-group-item-action d-flex align-items-center gap-2 o_mg_forward_target"
+                                t-att-class="{ 'active': this.isChosen(t) }" t-att-data-type="t.type" t-att-data-id="t.id" t-on-click="() => this.choose(t)">
+                            <span class="text-truncate flex-grow-1" t-out="t.name"/>
+                            <small class="opacity-75" t-if="t.type === 'partner'">Colleague</small><small class="opacity-75" t-else="">Channel</small>
+                        </button>
+                        <div t-if="!this.state.targets.length" class="text-muted small p-2">Nothing found.</div>
+                    </div>
+                </div>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary o_mg_forward_button" t-att-disabled="!this.canForward" t-on-click="this.forward">
+                    <t t-out="this.forwardLabel"/>
+                </button>
+                <button class="btn btn-secondary" t-on-click="this.props.close">Cancel</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>
