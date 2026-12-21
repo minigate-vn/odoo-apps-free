@@ -14,6 +14,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_date_format_with_year`](minigate_date_format_with_year) | Date Format with Year - Dates always show day, month and year (for example 09/12/2026) in lists, forms and the message history, instead of short forms that leave the year out. |
 | [`minigate_vat_lookup`](minigate_vat_lookup) | Company Tax ID Lookup & Duplicate Check - Type a company tax ID (Vietnam, EU, UK, Norway, Switzerland, Taiwan, Japan, Australia): Odoo fills in the registered name and address and stops duplicate customers. |
 | [`minigate_discuss_forward`](minigate_discuss_forward) | Forward Discuss Messages - Forward one or several Discuss messages, with their files, to a colleague or to a channel you are in. The receiver sees who wrote the message first. |
+| [`minigate_access_error_fix`](minigate_access_error_fix) | Access Error Fix Pack - Stop common 'You don't have access' errors that block whole screens, without giving anyone more rights: analytic account names, chatter with customer replies, confirming quotations. |
 
 ## Install
 
