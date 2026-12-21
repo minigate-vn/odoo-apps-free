@@ -1,0 +1,26 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_access_error_fix_sale_crm
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 20:10+0000\n"
+"PO-Revision-Date: 2026-12-14 20:10+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.module.module,shortdesc:base.module_minigate_access_error_fix_sale_crm
+msgid "Access Error Fix Pack - Sales & CRM"
+msgstr "Gói sửa lỗi quyền - Bán hàng & CRM"
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.module.module,summary:base.module_minigate_access_error_fix_sale_crm
+msgid "Part of Access Error Fix Pack: confirm your own quotation even when its opportunity belongs to a colleague. Installed automatically with Sales + CRM."
+msgstr "Một phần của Gói sửa lỗi quyền: xác nhận được báo giá của mình dù cơ hội thuộc đồng nghiệp. Tự cài khi có Bán hàng + CRM."
