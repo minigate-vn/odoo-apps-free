@@ -1,0 +1,59 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_access_error_fix_sale_crm
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 20:10+0000\n"
+"PO-Revision-Date: 2026-12-14 20:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.module.module,description:base.module_minigate_access_error_fix_sale_crm
+msgid ""
+"\n"
+"Access Error Fix Pack - Sales & CRM\n"
+"===================================\n"
+"Installed automatically when Access Error Fix Pack, Sales and CRM are installed.\n"
+"\n"
+"A salesperson who sees only their own documents confirms their OWN quotation. The quotation is linked to an\n"
+"opportunity of a colleague, so Odoo stops with \"You don't have access to Lead/Opportunity\" and the order cannot be\n"
+"confirmed. With this part, only the \"update the expected revenue of the opportunity\" step runs with system rights:\n"
+"the order is confirmed, the opportunity revenue is updated, and the salesperson still cannot open the colleague's\n"
+"opportunity.\n"
+msgstr ""
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.module.module,shortdesc:base.module_minigate_access_error_fix_sale_crm
+msgid "Access Error Fix Pack - Sales & CRM"
+msgstr ""
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.model.fields,field_description:minigate_access_error_fix_sale_crm.field_crm_lead__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.model.fields,field_description:minigate_access_error_fix_sale_crm.field_crm_lead__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.model,name:minigate_access_error_fix_sale_crm.model_crm_lead
+msgid "Lead"
+msgstr ""
+
+#. module: minigate_access_error_fix_sale_crm
+#: model:ir.module.module,summary:base.module_minigate_access_error_fix_sale_crm
+msgid ""
+"Part of Access Error Fix Pack: confirm your own quotation even when its "
+"opportunity belongs to a colleague. Installed automatically with Sales + "
+"CRM."
+msgstr ""
