@@ -1,0 +1,32 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_access_error_fix
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 20:09+0000\n"
+"PO-Revision-Date: 2026-12-14 20:09+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_access_error_fix
+#: model:ir.module.module,shortdesc:base.module_minigate_access_error_fix
+msgid "Access Error Fix Pack"
+msgstr "Gói sửa lỗi quyền"
+
+#. module: minigate_access_error_fix
+#: model:ir.actions.client,name:minigate_access_error_fix.action_guide
+#: model:ir.ui.menu,name:minigate_access_error_fix.menu_guide
+msgid "Access Errors Guide"
+msgstr "Hướng dẫn lỗi quyền"
+
+#. module: minigate_access_error_fix
+#: model:ir.module.module,summary:base.module_minigate_access_error_fix
+msgid "Stop common 'You don't have access' errors that block whole screens, without giving anyone more rights: analytic account names, chatter with customer replies, confirming quotations."
+msgstr "Hết các lỗi «Bạn không có quyền truy cập» hay chặn cả màn hình mà không cho ai thêm quyền: tên tài khoản phân tích, lịch sử có thư khách trả lời, xác nhận báo giá."

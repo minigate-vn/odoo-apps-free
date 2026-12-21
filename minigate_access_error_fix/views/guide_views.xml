@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- In-app Guide (MINIGATE guide frame 1.0). Menu «Access Errors Guide» at the end of Settings › Users &amp; Companies (administrators). -->
+<odoo>
+    <record id="action_guide" model="ir.actions.client">
+        <field name="name">Access Errors Guide</field>
+        <field name="tag">minigate_access_error_fix.guide</field>
+    </record>
+    <menuitem id="menu_guide" name="Access Errors Guide" parent="base.menu_users" action="action_guide" sequence="999"/>
+</odoo>
