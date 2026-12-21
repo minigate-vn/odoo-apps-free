@@ -15,6 +15,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_vat_lookup`](minigate_vat_lookup) | Company Tax ID Lookup & Duplicate Check - Type a company tax ID (Vietnam, EU, UK, Norway, Switzerland, Taiwan, Japan, Australia): Odoo fills in the registered name and address and stops duplicate customers. |
 | [`minigate_table_merge_cells`](minigate_table_merge_cells) | Merge & Split Table Cells - Merge selected table cells into one, and split them again, in the text editor of Odoo (notes, descriptions, quotation terms, emails). Rectangles of any size, undo with Ctrl+Z. |
 | [`minigate_discuss_forward`](minigate_discuss_forward) | Forward Discuss Messages - Forward one or several Discuss messages, with their files, to a colleague or to a channel you are in. The receiver sees who wrote the message first. |
+| [`minigate_access_error_fix`](minigate_access_error_fix) | Access Error Fix Pack - Stop common 'You don't have access' errors that block whole screens, without giving anyone more rights: analytic account names, chatter with customer replies, confirming quotations. |
 
 ## Install
 
