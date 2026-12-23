@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.confirm.external</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="91"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Confirm Before Emailing Customers" string="Confirm Before Emailing Customers"
+                     name="minigate_confirm_external_email" groups="base.group_system">
+                    <block title="Confirm Before Emailing Customers">
+                        <setting id="mg_confirm_external" string="Ask before emailing people outside the company"
+                                 company_dependent="1"
+                                 help="Before Send under a document, show who outside the company will receive the message and ask.">
+                            <field name="mg_confirm_external"/>
+                            <div class="mt-2" invisible="not mg_confirm_external">
+                                <span>Ask from </span>
+                                <field name="mg_confirm_external_min" class="oe_inline" style="width: 4em"/>
+                                <span> outside people</span>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

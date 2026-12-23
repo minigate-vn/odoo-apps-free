@@ -1,0 +1,130 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_confirm_external_email
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 13:47+0000\n"
+"PO-Revision-Date: 2026-12-16 13:47+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "<span> outside people</span>"
+msgstr "<span> người bên ngoài</span>"
+
+#. module: minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "<span>Ask from </span>"
+msgstr "<span>Hỏi khi có từ </span>"
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_company__mg_confirm_external
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_config_settings__mg_confirm_external
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "Ask before emailing people outside the company"
+msgstr "Hỏi trước khi gửi email cho người ngoài công ty"
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_company__mg_confirm_external_min
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_config_settings__mg_confirm_external_min
+msgid "Ask from this number of outside people"
+msgstr "Hỏi khi có từ số người bên ngoài này"
+
+#. module: minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "Before Send under a document, show who outside the company will receive the message and ask."
+msgstr "Trước khi bấm Gửi dưới một phiếu, cho biết ai ngoài công ty sẽ nhận tin và hỏi lại."
+
+#. module: minigate_confirm_external_email
+#: model:ir.module.module,shortdesc:base.module_minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "Confirm Before Emailing Customers"
+msgstr "Hỏi lại trước khi gửi cho khách"
+
+#. module: minigate_confirm_external_email
+#: model:ir.actions.client,name:minigate_confirm_external_email.action_guide
+#: model:ir.ui.menu,name:minigate_confirm_external_email.menu_guide
+msgid "Confirm Before Emailing Guide"
+msgstr "Hướng dẫn Hỏi lại trước khi gửi cho khách"
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Could not check who outside your company will receive this message."
+msgstr "Không kiểm được ai ngoài công ty sẽ nhận tin này."
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_users__mg_confirm_external_off
+msgid "Do not ask me before emailing outside people"
+msgstr "Không hỏi tôi trước khi gửi email cho người bên ngoài"
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Email people outside your company?"
+msgstr "Gửi email cho người ngoài công ty?"
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Go back"
+msgstr "Quay lại"
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_mail_compose_message__mg_external_warning
+msgid "Mg External Warning"
+msgstr "Cảnh báo người nhận bên ngoài"
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Send"
+msgstr "Gửi"
+
+#. module: minigate_confirm_external_email
+#: model:ir.module.module,summary:base.module_minigate_confirm_external_email
+msgid "Shows who outside your company will receive a message, before it is sent. Stops internal remarks from reaching customers by mistake."
+msgstr "Cho biết ai ngoài công ty sẽ nhận tin, trước khi gửi. Tránh để lời nội bộ lọt tới khách."
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,help:minigate_confirm_external_email.field_res_users__mg_confirm_external_off
+msgid "Switches off, for you only, the question shown before a message is emailed to people outside the company."
+msgstr "Tắt, chỉ cho riêng bạn, câu hỏi hiện ra trước khi tin được gửi email cho người ngoài công ty."
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,help:minigate_confirm_external_email.field_res_company__mg_confirm_external_min
+#: model:ir.model.fields,help:minigate_confirm_external_email.field_res_config_settings__mg_confirm_external_min
+msgid "The question appears when at least this many people outside the company will receive the message."
+msgstr "Câu hỏi hiện ra khi có ít nhất chừng này người ngoài công ty sẽ nhận tin."
+
+#. module: minigate_confirm_external_email
+#. odoo-python
+#: code:addons/minigate_confirm_external_email/models/mail_compose_message.py:0
+msgid "This email will be sent outside your company to: %s"
+msgstr "Thư này sẽ gửi ra ngoài công ty cho: %s"
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "This message will be emailed to people outside your company:"
+msgstr "Tin này sẽ được gửi email cho người ngoài công ty:"
+
+#. module: minigate_confirm_external_email
+#. odoo-python
+#: code:addons/minigate_confirm_external_email/models/mail_compose_message.py:0
+msgid "and %s more"
+msgstr "và %s người khác"
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "… and %s more"
+msgstr "… và %s người khác"
