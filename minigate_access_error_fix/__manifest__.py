@@ -22,8 +22,8 @@ person could not see before stays hidden.
 
 Each fix is active only on the Odoo versions that have the error (tested on clean Odoo Community 17, 18, 19, 20).
 """,
-    "version": "17.0.1.0.0",
-    "category": "Hidden/Tools",
+    "version": "17.0.1.0.1",
+    "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
     "support": "lienhe@minigate.com.vn",
