@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="email_compose_message_wizard_form" model="ir.ui.view">
+        <field name="name">mail.compose.message.form.inherit.minigate.confirm.external</field>
+        <field name="model">mail.compose.message</field>
+        <field name="inherit_id" ref="mail.email_compose_message_wizard_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="(//div[@invisible=&quot;composition_mode == 'mass_mail'&quot;])[1]" position="before">
+                <div class="alert alert-warning py-2 mb-2 o_mg_external_warning" role="alert" invisible="not mg_external_warning">
+                    <field name="mg_external_warning" readonly="1" nolabel="1"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -17,6 +17,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_discuss_forward`](minigate_discuss_forward) | Forward Discuss Messages - Forward one or several Discuss messages, with their files, to a colleague or to a channel you are in. The receiver sees who wrote the message first. |
 | [`minigate_access_error_fix`](minigate_access_error_fix) | Access Error Fix Pack - Stop common 'You don't have access' errors that block whole screens, without giving anyone more rights: analytic account names, chatter with customer replies, confirming quotations. |
 | [`minigate_attachment_reminder`](minigate_attachment_reminder) | Attachment Reminder - Asks before you send an email that mentions an attachment but has none. Works in the chatter and in the full email window (quotations, invoices...). |
+| [`minigate_confirm_external_email`](minigate_confirm_external_email) | Confirm Before Emailing Customers - Shows who outside your company will receive a message, before it is sent. Stops internal remarks from reaching customers by mistake. |
 
 ## Install
 
