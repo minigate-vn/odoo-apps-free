@@ -1,0 +1,193 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_confirm_external_email
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 13:47+0000\n"
+"PO-Revision-Date: 2026-12-16 13:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_confirm_external_email
+#: model:ir.module.module,description:base.module_minigate_confirm_external_email
+msgid ""
+"\n"
+"Confirm Before Emailing Customers\n"
+"=================================\n"
+"\"Send message\" and \"Log note\" sit side by side under every document. Someone writes \"this customer always pays\n"
+"late\" in the wrong box, presses Send, and the customer, who follows the quotation, receives it by email.\n"
+"\n"
+"* When you press **Send** under a document and people outside your company will receive the message by email,\n"
+"  Odoo shows their names and email addresses and asks: **Send**, or **Go back** (your text stays).\n"
+"* The list is computed by Odoo's own rule: followers of the document, people you mention, suggested recipients.\n"
+"* In the full email window, a yellow line shows who outside the company will receive the email.\n"
+"* Log notes and Discuss are never checked. Each user can switch the question off for themselves in their preferences;\n"
+"  administrators switch it off for the company or ask only from a number of outside people.\n"
+"\n"
+"Works in Odoo 17, 18, 19 and 20, Community and Enterprise. Nothing sent outside your Odoo.\n"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "<span> outside people</span>"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "<span>Ask from </span>"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_company__mg_confirm_external
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_config_settings__mg_confirm_external
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "Ask before emailing people outside the company"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_company__mg_confirm_external_min
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_config_settings__mg_confirm_external_min
+msgid "Ask from this number of outside people"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid ""
+"Before Send under a document, show who outside the company will receive the "
+"message and ask."
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model,name:minigate_confirm_external_email.model_res_company
+msgid "Company"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model,name:minigate_confirm_external_email.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.module.module,shortdesc:base.module_minigate_confirm_external_email
+#: model_terms:ir.ui.view,arch_db:minigate_confirm_external_email.res_config_settings_view_form
+msgid "Confirm Before Emailing Customers"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.actions.client,name:minigate_confirm_external_email.action_guide
+#: model:ir.ui.menu,name:minigate_confirm_external_email.menu_guide
+msgid "Confirm Before Emailing Guide"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Could not check who outside your company will receive this message."
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_mail_compose_message__display_name
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_company__display_name
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_users__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_users__mg_confirm_external_off
+msgid "Do not ask me before emailing outside people"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model,name:minigate_confirm_external_email.model_mail_compose_message
+msgid "Email composition wizard"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Email people outside your company?"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Go back"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_mail_compose_message__id
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_company__id
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_config_settings__id
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_res_users__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,field_description:minigate_confirm_external_email.field_mail_compose_message__mg_external_warning
+msgid "Mg External Warning"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "Send"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.module.module,summary:base.module_minigate_confirm_external_email
+msgid ""
+"Shows who outside your company will receive a message, before it is sent. "
+"Stops internal remarks from reaching customers by mistake."
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,help:minigate_confirm_external_email.field_res_users__mg_confirm_external_off
+msgid ""
+"Switches off, for you only, the question shown before a message is emailed "
+"to people outside the company."
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model.fields,help:minigate_confirm_external_email.field_res_company__mg_confirm_external_min
+#: model:ir.model.fields,help:minigate_confirm_external_email.field_res_config_settings__mg_confirm_external_min
+msgid ""
+"The question appears when at least this many people outside the company will"
+" receive the message."
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-python
+#: code:addons/minigate_confirm_external_email/models/mail_compose_message.py:0
+msgid "This email will be sent outside your company to: %s"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "This message will be emailed to people outside your company:"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#: model:ir.model,name:minigate_confirm_external_email.model_res_users
+msgid "User"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-python
+#: code:addons/minigate_confirm_external_email/models/mail_compose_message.py:0
+msgid "and %s more"
+msgstr ""
+
+#. module: minigate_confirm_external_email
+#. odoo-javascript
+#: code:addons/minigate_confirm_external_email/static/src/js/confirm_external.js:0
+msgid "… and %s more"
+msgstr ""

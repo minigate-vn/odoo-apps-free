@@ -17,6 +17,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_access_error_fix`](minigate_access_error_fix) | Access Error Fix Pack - Stop common 'You don't have access' errors that block whole screens, without giving anyone more rights: analytic account names, chatter with customer replies, confirming quotations. |
 | [`minigate_access_error_fix_sale_crm`](minigate_access_error_fix_sale_crm) | Access Error Fix Pack - Sales & CRM - Part of Access Error Fix Pack: confirm your own quotation even when its opportunity belongs to a colleague. Installed automatically with Sales + CRM. |
 | [`minigate_attachment_reminder`](minigate_attachment_reminder) | Attachment Reminder - Asks before you send an email that mentions an attachment but has none. Works in the chatter and in the full email window (quotations, invoices...). |
+| [`minigate_confirm_external_email`](minigate_confirm_external_email) | Confirm Before Emailing Customers - Shows who outside your company will receive a message, before it is sent. Stops internal remarks from reaching customers by mistake. |
 
 ## Install
 
