@@ -1,7 +1,7 @@
 {
     "name": "Menu Badges: web_responsive bridge",
     "summary": "Places the Menu Badges numbers on the app icons of the OCA web_responsive home screen. Installs by itself.",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
