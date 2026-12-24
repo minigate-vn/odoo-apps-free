@@ -2,7 +2,7 @@
     "name": "Menu Badges: What's New in Each App",
     "summary": "A number on every app icon shows what is waiting for you: overdue activities, late tasks, "
                "unread messages, bills past due. Click it to open exactly those records.",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",

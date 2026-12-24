@@ -1,0 +1,320 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_menu_badge
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 05:50+0000\n"
+"PO-Revision-Date: 2026-12-06 05:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: minigate_menu_badge
+#: model:ir.module.module,summary:base.module_minigate_menu_badge
+msgid ""
+"A number on every app icon shows what is waiting for you: overdue "
+"activities, late tasks, unread messages, bills past due. Click it to open "
+"exactly those records."
+msgstr ""
+"Un nombre sur chaque icône d'application indique ce qui vous attend : "
+"activités en retard, tâches en retard, messages non lus, factures échues. "
+"Cliquez dessus pour ouvrir exactement ces enregistrements."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_activities
+msgid "Activities overdue or due today"
+msgstr "Activités en retard ou prévues aujourd'hui"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "CRM: leads and opportunities that have no salesperson."
+msgstr "CRM : pistes et opportunités sans commercial."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Calendar: meetings of the user that are still to come today."
+msgstr "Calendrier : réunions de l'utilisateur encore à venir aujourd'hui."
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid ""
+"Click a line to open exactly those records. Inside an app, a red number on a"
+" menu shows where the work is: click the number to open it."
+msgstr ""
+"Cliquez sur une ligne pour ouvrir exactement ces enregistrements. Dans une "
+"application, un nombre rouge sur un menu indique où se trouve le travail : "
+"cliquez sur le nombre pour l'ouvrir."
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_service.js:0
+msgid "Click the number to open the new items"
+msgstr "Cliquez sur le nombre pour ouvrir les nouveaux éléments"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_service.js:0
+msgid "Click the number to see what and where"
+msgstr "Cliquez sur le nombre pour voir quoi et où"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Close"
+msgstr "Fermer"
+
+#. module: minigate_menu_badge
+#: model:ir.model,name:minigate_menu_badge.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Display"
+msgstr "Afficher"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_minigate_menu_badge__display_name
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Each number counts only the work of the person who is logged in."
+msgstr "Chaque nombre ne compte que le travail de la personne connectée."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Every app: activities of the user that are overdue (red) or due today."
+msgstr ""
+"Chaque application : activités de l'utilisateur en retard (en rouge) ou "
+"prévues aujourd'hui."
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Guide"
+msgstr "Guide"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_minigate_menu_badge__id
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid ""
+"Invoicing: posted customer invoices and vendor bills past their due date and"
+" not fully paid."
+msgstr ""
+"Facturation : factures clients et factures fournisseurs validées dont la "
+"date d'échéance est dépassée et qui ne sont pas entièrement payées."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_crm
+msgid "Leads and opportunities nobody owns"
+msgstr "Pistes et opportunités sans responsable"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_calendar
+msgid "Meetings left today"
+msgstr "Réunions restantes aujourd'hui"
+
+#. module: minigate_menu_badge
+#: model:ir.model,name:minigate_menu_badge.model_minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Menu Badges"
+msgstr "Menu Badges"
+
+#. module: minigate_menu_badge
+#: model:ir.actions.client,name:minigate_menu_badge.action_guide
+#: model:ir.ui.menu,name:minigate_menu_badge.menu_guide
+msgid "Menu Badges Guide"
+msgstr "Guide de Menu Badges"
+
+#. module: minigate_menu_badge
+#: model:ir.module.module,shortdesc:base.module_minigate_menu_badge
+msgid "Menu Badges: What's New in Each App"
+msgstr "Menu Badges : nouveautés dans chaque application"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Menu:"
+msgstr "Menu :"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_dialog.xml:0
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_invoices
+msgid "Overdue customer invoices and vendor bills"
+msgstr "Factures clients et factures fournisseurs en retard"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_tasks
+msgid "Project tasks due today or overdue"
+msgstr "Tâches de projet prévues aujourd'hui ou en retard"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid ""
+"Project: tasks of the user due today or late. Tasks in a folded stage (Done,"
+" Cancelled) are not counted."
+msgstr ""
+"Projet : tâches de l'utilisateur prévues aujourd'hui ou en retard. Les "
+"tâches dans une étape repliée (Terminé, Annulé) ne sont pas comptées."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_refresh_minutes
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Refresh every (minutes)"
+msgstr "Actualiser toutes les (minutes)"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid ""
+"The numbers also refresh when the home menu is opened and when you come back"
+" to the browser tab."
+msgstr ""
+"Les nombres s'actualisent aussi à l'ouverture du menu d'accueil et lorsque "
+"vous revenez à l'onglet du navigateur."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Time Off: requests waiting for approval (time off officers only)."
+msgstr ""
+"Congés : demandes en attente d'approbation (responsables des congés "
+"uniquement)."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_time_off
+msgid "Time off requests to approve"
+msgstr "Demandes de congés à approuver"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "To-do: the user's own to-dos that are not done."
+msgstr ""
+"À faire : les tâches à faire personnelles de l'utilisateur qui ne sont pas "
+"terminées."
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_todo
+msgid "To-dos not done"
+msgstr "Tâches à faire non terminées"
+
+#. module: minigate_menu_badge
+#: model:ir.model.fields,field_description:minigate_menu_badge.field_res_config_settings__mgb_discuss
+msgid "Unread messages in Discuss"
+msgstr "Messages non lus dans Discussion"
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "Unread notifications and unread messages in channels and chats."
+msgstr ""
+"Notifications non lues et messages non lus dans les canaux et les "
+"conversations."
+
+#. module: minigate_menu_badge
+#: model_terms:ir.ui.view,arch_db:minigate_menu_badge.res_config_settings_view_form
+msgid "What is counted"
+msgstr "Ce qui est compté"
+
+#. module: minigate_menu_badge
+#. odoo-javascript
+#: code:addons/minigate_menu_badge/static/src/badge/badge_service.js:0
+msgid "What's new in %s"
+msgstr "Nouveautés dans %s"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "activities due today (%(model)s)"
+msgstr "activités à échéance aujourd'hui (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "activities due today on %(records)s record(s) (%(model)s)"
+msgstr ""
+"activités à échéance aujourd'hui sur %(records)s enregistrement(s) "
+"(%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "leads/opportunities nobody owns"
+msgstr "pistes/opportunités sans responsable"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "meetings left today"
+msgstr "réunions restantes aujourd'hui"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue activities (%(model)s)"
+msgstr "activités en retard (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue activities on %(records)s record(s) (%(model)s)"
+msgstr "activités en retard sur %(records)s enregistrement(s) (%(model)s)"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue customer invoices"
+msgstr "factures clients en retard"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "overdue vendor bills"
+msgstr "factures fournisseurs en retard"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "tasks due today or overdue"
+msgstr "tâches à échéance aujourd'hui ou en retard"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "time off requests to approve"
+msgstr "demandes de congé à approuver"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "to-dos not done"
+msgstr "tâches non terminées"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "unread messages in channels and chats"
+msgstr "messages non lus dans les canaux et les discussions"
+
+#. module: minigate_menu_badge
+#. odoo-python
+#: code:addons/minigate_menu_badge/models/menu_badge.py:0
+msgid "unread notifications"
+msgstr "notifications non lues"
