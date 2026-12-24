@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mg_expired_quotation_wizard_form" model="ir.ui.view">
+        <field name="name">mg.expired.quotation.wizard.form</field>
+        <field name="model">mg.expired.quotation.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Expired quotation">
+                <p class="text-muted">
+                    The expiration date of these quotations has passed. Prices, costs or stock may have changed since.
+                </p>
+                <field name="order_ids" readonly="1" nolabel="1">
+                    <tree create="0" delete="0">
+                        <field name="name"/>
+                        <field name="partner_id"/>
+                        <field name="validity_date"/>
+                        <field name="amount_total" widget="monetary"/>
+                        <field name="currency_id" column_invisible="1"/>
+                    </tree>
+                </field>
+                <group>
+                    <group string="Extend">
+                        <field name="new_validity_date"/>
+                    </group>
+                    <group string="Or confirm anyway">
+                        <field name="reason" placeholder="e.g. Customer paid the deposit before the expiration date"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_extend_confirm" type="object" string="Extend and confirm" class="btn-primary" data-hotkey="q"/>
+                    <button name="action_confirm_anyway" type="object" string="Confirm anyway" class="btn-secondary" data-hotkey="w"/>
+                    <button string="Cancel" special="cancel" class="btn-secondary" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mg_expired_quotation_wizard" model="ir.actions.act_window">
+        <field name="name">Expired quotation</field>
+        <field name="res_model">mg.expired.quotation.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
