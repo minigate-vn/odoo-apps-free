@@ -1,0 +1,289 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_expired_quotation_guard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 14:19+0000\n"
+"PO-Revision-Date: 2026-12-16 14:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.module.module,description:base.module_minigate_expired_quotation_guard
+msgid ""
+"\n"
+"Expired Quotation Guard\n"
+"=======================\n"
+"A quotation was valid for 30 days. Two months later the customer says yes, a salesperson presses Confirm, and the\n"
+"order goes out at the old price although costs went up. Odoo stops the customer from signing an expired quotation\n"
+"online, but not your own team from confirming it.\n"
+"\n"
+"* **Confirm** on a quotation whose expiration date has passed → a salesperson sees why it is blocked and who can help.\n"
+"* A **sales manager** gets two choices: **Extend and confirm** (new expiration date) or **Confirm anyway** with a reason.\n"
+"  Both are written in the chatter with the name of the manager.\n"
+"* Orders confirmed after expiry get a filter: **Confirmed after expiry**.\n"
+"* A yellow line on the quotation says it has expired, before anyone presses Confirm.\n"
+"* Payments, the customer portal and automatic actions are never blocked. Switch on or off per company in Sales settings.\n"
+"\n"
+"Works in Odoo 17, 18, 19 and 20, Community and Enterprise. Nothing sent outside your Odoo.\n"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,help:minigate_expired_quotation_guard.field_sale_order__mg_expired_on_confirm
+msgid ""
+"A sales manager confirmed this quotation after its expiration date. The "
+"reason is in the chatter."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_company__mg_expired_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_config_settings__mg_expired_guard
+msgid "Block confirming expired quotations"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "Choose a new expiration date from today on."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model,name:minigate_expired_quotation_guard.model_res_company
+msgid "Company"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model,name:minigate_expired_quotation_guard.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Confirm anyway"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_sale_order__mg_expired_on_confirm
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_sales_order_filter_mg_expired_guard
+msgid "Confirmed after expiry"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid ""
+"Confirmed after expiry (valid until %(date)s) by %(user)s. Reason: "
+"%(reason)s"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_order_form_mg_expired_guard
+msgid ""
+"Confirmed after its expiration date by a sales manager. The reason is in the"
+" chatter."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__display_name
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_company__display_name
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_sale_order__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid ""
+"Expiration date extended from %(old)s to %(new)s by %(user)s before "
+"confirming."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_sale_order__mg_expired_now
+msgid "Expired (guard)"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.module.module,shortdesc:base.module_minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.res_config_settings_view_form_mg_expired_guard
+msgid "Expired Quotation Guard"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.actions.client,name:minigate_expired_quotation_guard.action_guide
+#: model:ir.ui.menu,name:minigate_expired_quotation_guard.menu_guide
+msgid "Expired Quotation Guide"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.actions.act_window,name:minigate_expired_quotation_guard.action_mg_expired_quotation_wizard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Expired quotation"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Extend"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Extend and confirm"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "Extend or approve"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model,name:minigate_expired_quotation_guard.model_mg_expired_quotation_wizard
+msgid "Extend or approve an expired quotation"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__id
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_company__id
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_config_settings__id
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_sale_order__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__new_validity_date
+msgid "New expiration date"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid ""
+"Only a sales manager can change the expiration date of a quotation that has "
+"already expired."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.res_config_settings_view_form_mg_expired_guard
+msgid ""
+"Only a sales manager can confirm a quotation after its expiration date: "
+"extend it, or approve it with a reason."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Or confirm anyway"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__order_ids
+msgid "Quotations"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__reason
+msgid "Reason to confirm anyway"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model,name:minigate_expired_quotation_guard.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.module.module,summary:base.module_minigate_expired_quotation_guard
+msgid ""
+"Stops salespeople from confirming a quotation after its expiration date. A "
+"sales manager extends the date or approves it with a reason, written in the "
+"chatter."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid ""
+"The expiration date of these quotations has passed. Prices, costs or stock "
+"may have changed since."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "There is no quotation to confirm."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid ""
+"This quotation has expired, so it cannot be confirmed:\n"
+"%(lines)s\n"
+"\n"
+"Prices or stock may have changed since. Ask a sales manager to extend the expiration date or to approve the order."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_order_form_mg_expired_guard
+msgid ""
+"This quotation has expired. Only a sales manager can confirm it: extend the "
+"expiration date, or approve it with a reason."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid ""
+"This quotation has expired:\n"
+"%(lines)s\n"
+"\n"
+"Extend the expiration date or confirm anyway with a reason."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "Write the reason to confirm an expired quotation."
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "e.g. Customer paid the deposit before the expiration date"
+msgstr ""
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "valid until %s"
+msgstr ""
