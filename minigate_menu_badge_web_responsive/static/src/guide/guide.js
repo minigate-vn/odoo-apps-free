@@ -1,7 +1,9 @@
 /** @odoo-module **/
-// Menu Badges for web_responsive — in-app Guide (English / Tiếng Việt), MINIGATE guide frame 1.0 (05/12/2026).
-// Chapter → Topic → Task, step cards with numbered pictures, search, print, EN/VI switch.
-// Drawn with plain DOM so the same file runs on Odoo 17, 18, 19 and 20. Text and pictures: content.js + static/guide/<en|vi>/.
+// Menu Badges for web_responsive — in-app Guide, MINIGATE guide frame 1.1 (22/12/2026: more languages, Arabic right to left).
+// Chapter → Topic → Task, step cards with numbered pictures, search, print, language switch.
+// Drawn with plain DOM so the same file runs on Odoo 17, 18, 19 and 20. Text and pictures: content.js + static/guide/<lang>/.
+// Languages: en and vi always; es, pt_BR, fr, de, id, ar when content.js has them (UI.title.<lang>). A text missing in a
+// language shows the English one, a picture missing in a language shows the English picture.
 import { Component, onMounted, onWillUnmount, xml } from "@odoo/owl";
 import { registry } from "@web/core/registry";
 import { GUIDE, ROLES, UI } from "./content";
@@ -10,6 +12,47 @@ import { ICONS } from "./icons";
 const MOD = "minigate_menu_badge_web_responsive";
 const IMG = `/${MOD}/static/guide/`;
 const KEY = `${MOD}.guide.lang`;
+
+// every language the frame knows, in the order of the switch
+const LANGS = [["en", "English"], ["vi", "Tiếng Việt"], ["es", "Español"], ["pt_BR", "Português (Brasil)"],
+    ["fr", "Français"], ["de", "Deutsch"], ["id", "Bahasa Indonesia"], ["ar", "العربية"]];
+const RTL = new Set(["ar"]);
+// words of the frame itself, so a module only has to translate its own text (content.js wins when it has the word)
+const FRAME = {
+    sub: { es: "Capítulo → Tema → Tarea", pt_BR: "Capítulo → Tópico → Tarefa", fr: "Chapitre → Rubrique → Tâche", de: "Kapitel → Thema → Aufgabe", id: "Bab → Topik → Tugas", ar: "الفصل ← الموضوع ← المهمة" },
+    search: { es: "Buscar: …", pt_BR: "Pesquisar: …", fr: "Rechercher : …", de: "Suchen: …", id: "Cari: …", ar: "بحث: …" },
+    print: { es: "Imprimir esta página", pt_BR: "Imprimir esta página", fr: "Imprimer cette page", de: "Diese Seite drucken", id: "Cetak halaman ini", ar: "طباعة هذه الصفحة" },
+    langTip: { es: "Cambiar el idioma de esta guía", pt_BR: "Mudar o idioma deste guia", fr: "Changer la langue de ce guide", de: "Sprache dieser Anleitung ändern", id: "Ganti bahasa panduan ini", ar: "تغيير لغة هذا الدليل" },
+    chapter: { es: "Capítulo", pt_BR: "Capítulo", fr: "Chapitre", de: "Kapitel", id: "Bab", ar: "الفصل" },
+    topic: { es: "Tema", pt_BR: "Tópico", fr: "Rubrique", de: "Thema", id: "Topik", ar: "الموضوع" },
+    task: { es: "Tarea", pt_BR: "Tarefa", fr: "Tâche", de: "Aufgabe", id: "Tugas", ar: "المهمة" },
+    step: { es: "Paso", pt_BR: "Passo", fr: "Étape", de: "Schritt", id: "Langkah", ar: "الخطوة" },
+    sections: { es: "temas", pt_BR: "tópicos", fr: "rubriques", de: "Themen", id: "topik", ar: "مواضيع" },
+    foot: { es: "Esta guía forma parte de la aplicación y funciona sin internet.", pt_BR: "Este guia faz parte do aplicativo e funciona sem internet.", fr: "Ce guide fait partie de l’application et fonctionne sans internet.", de: "Diese Anleitung ist Teil der App und funktioniert ohne Internet.", id: "Panduan ini bagian dari aplikasi dan bisa dibuka tanpa internet.", ar: "هذا الدليل جزء من التطبيق ويعمل دون إنترنت." },
+    results: { es: "resultados", pt_BR: "resultados", fr: "résultats", de: "Treffer", id: "hasil", ar: "نتائج" },
+    who: { es: "Quién:", pt_BR: "Quem:", fr: "Qui :", de: "Wer:", id: "Siapa:", ar: "من يقوم بها:" },
+    inChapter: { es: "En este capítulo", pt_BR: "Neste capítulo", fr: "Dans ce chapitre", de: "In diesem Kapitel", id: "Di bab ini", ar: "في هذا الفصل" },
+    inTopic: { es: "Tareas de este tema", pt_BR: "Tarefas deste tópico", fr: "Tâches de cette rubrique", de: "Aufgaben in diesem Thema", id: "Tugas di topik ini", ar: "مهام هذا الموضوع" },
+    prev: { es: "← Anterior", pt_BR: "← Anterior", fr: "← Précédent", de: "← Zurück", id: "← Sebelumnya", ar: "السابق →" },
+    next: { es: "Siguiente →", pt_BR: "Próximo →", fr: "Suivant →", de: "Weiter →", id: "Berikutnya →", ar: "← التالي" },
+    noResult: { es: "No se encontró nada. Pruebe una palabra más corta.", pt_BR: "Nada encontrado. Tente uma palavra mais curta.", fr: "Aucun résultat. Essayez un mot plus court.", de: "Nichts gefunden. Versuchen Sie ein kürzeres Wort.", id: "Tidak ditemukan. Coba kata yang lebih pendek.", ar: "لم يُعثر على شيء. جرّب كلمة أقصر." },
+};
+const FRAME_ROLES = {
+    all: { es: "Todos", pt_BR: "Todos", fr: "Tout le monde", de: "Alle", id: "Semua orang", ar: "الجميع" },
+    user: { es: "Personal", pt_BR: "Equipe", fr: "Personnel", de: "Mitarbeitende", id: "Staf", ar: "الموظفون" },
+    manager: { es: "Responsable", pt_BR: "Gestor", fr: "Responsable", de: "Leitung", id: "Manajer", ar: "المدير" },
+    admin: { es: "Administrador", pt_BR: "Administrador", fr: "Administrateur", de: "Administrator", id: "Administrator", ar: "المسؤول" },
+};
+for (const [k, v] of Object.entries(FRAME)) UI[k] = Object.assign({}, v, UI[k] || {});
+for (const [k, v] of Object.entries(FRAME_ROLES)) ROLES[k] = Object.assign({}, v, ROLES[k] || {});
+// languages this module's content.js really has
+const AVAIL = LANGS.filter(([code]) => code === "en" || (UI.title && UI.title[code] != null));
+// Odoo language code (vi_VN, pt_BR, es_ES, ar_001…) → a guide language this module has, else English
+function guideLang(code) {
+    const c = String(code || "");
+    const want = c.startsWith("pt") ? "pt_BR" : c.slice(0, 2).toLowerCase();
+    return AVAIL.some(([l]) => l === want) ? want : "en";
+}
 
 function esc(text) {
     return String(text == null ? "" : text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -44,8 +87,7 @@ class GuideApp {
     constructor(root) {
         this.root = root;
         const saved = window.localStorage.getItem(KEY);
-        const page = String(odooLang()).toLowerCase();
-        this.lang = saved || (page.startsWith("vi") ? "vi" : "en");
+        this.lang = saved && AVAIL.some(([l]) => l === saved) ? saved : guideLang(odooLang());
         this.at = { ch: null, sec: null, task: null };   // where the reader is; all null = cover
         this.query = "";
         this.open = {};
@@ -54,6 +96,9 @@ class GuideApp {
         this.onKey = this.onKey.bind(this);
         root.addEventListener("click", this.onClick);
         root.addEventListener("input", this.onInput);
+        root.addEventListener("change", (ev) => {
+            if (ev.target.matches("select[data-act=lang]")) this.setLang(ev.target.value);
+        });
         document.addEventListener("keydown", this.onKey);
         // a picture missing in this language → the English one; missing there too → hide the frame
         root.addEventListener("error", (ev) => {
@@ -111,9 +156,7 @@ class GuideApp {
         if (!el) return;
         const act = el.dataset.act;
         if (act === "lang") {
-            this.lang = el.dataset.lang;
-            window.localStorage.setItem(KEY, this.lang);
-            this.render();
+            if (el.tagName !== "SELECT") this.setLang(el.dataset.lang);
         } else if (act === "home") {
             this.at = { ch: null, sec: null, task: null }; this.query = ""; this.render();
         } else if (act === "go") {
@@ -132,6 +175,11 @@ class GuideApp {
             window.print();
         }
     }
+    setLang(lang) {
+        this.lang = lang;
+        window.localStorage.setItem(KEY, this.lang);
+        this.render();
+    }
     go(ch, sec, task) {
         this.at = { ch, sec, task }; this.query = "";
         this.open[ch] = true;
@@ -142,6 +190,9 @@ class GuideApp {
     }
     // ------------------------------------------------------------------ drawing
     render() {
+        // Arabic reads right to left: the whole guide turns around (columns, lists, notes, arrows)
+        this.root.setAttribute("dir", RTL.has(this.lang) ? "rtl" : "ltr");
+        this.root.setAttribute("lang", this.lang.replace("_", "-"));
         this.root.innerHTML = `
             <aside class="g-side">
                 <div class="g-brand" data-act="home">
@@ -188,7 +239,11 @@ class GuideApp {
         if (ch) crumbs += ` <i>›</i> ` + this.link({ ch, sec: null, task: null }, `${this.code(ch)}. ${esc(this.t(ch.title))}`);
         if (sec) crumbs += ` <i>›</i> ` + this.link({ ch, sec, task: null }, `${this.code(ch, sec)}. ${esc(this.t(sec.title))}`);
         if (task) crumbs += ` <i>›</i> <span>${this.code(ch, sec, task)}. ${esc(this.t(task.title))}</span>`;
-        const lang = ["vi", "en"].map((l) => `<button class="${this.lang === l ? "is-on" : ""}" data-act="lang" data-lang="${l}">${l === "vi" ? "Tiếng Việt" : "English"}</button>`).join("");
+        // two languages: two buttons; more: a list
+        const lang = AVAIL.length <= 2
+            ? AVAIL.map(([l, name]) => `<button class="${this.lang === l ? "is-on" : ""}" data-act="lang" data-lang="${l}">${name}</button>`).join("")
+            : `<select data-act="lang" aria-label="${esc(this.t(UI.langTip))}">${AVAIL.map(([l, name]) =>
+                `<option value="${l}" ${this.lang === l ? "selected" : ""}>${name}</option>`).join("")}</select>`;
         return `<div class="g-top"><div class="g-crumb">${crumbs}</div>
             <div class="g-top-right"><div class="g-lang" title="${esc(this.t(UI.langTip))}">${lang}</div>
             <button class="g-btn" data-act="print" title="${esc(this.t(UI.print))}">${ic("printer")}</button></div></div>`;
