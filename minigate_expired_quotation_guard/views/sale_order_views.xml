@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_mg_expired_guard" model="ir.ui.view">
+        <field name="name">sale.order.form.minigate.expired.guard</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form/header" position="after">
+                <field name="mg_expired_now" invisible="1"/>
+                <field name="mg_expired_on_confirm" invisible="1"/>
+                <div class="alert alert-warning mb-0 o_mg_expired_alert" role="alert" invisible="not mg_expired_now">
+                    This quotation has expired. Only a sales manager can confirm it: extend the expiration date, or approve it with a reason.
+                </div>
+                <div class="alert alert-info mb-0 o_mg_expired_done" role="status" invisible="not mg_expired_on_confirm">
+                    Confirmed after its expiration date by a sales manager. The reason is in the chatter.
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_sales_order_filter_mg_expired_guard" model="ir.ui.view">
+        <field name="name">sale.order.search.minigate.expired.guard</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter string="Confirmed after expiry" name="mg_expired_on_confirm" domain="[('mg_expired_on_confirm', '=', True)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

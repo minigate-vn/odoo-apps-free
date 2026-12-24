@@ -19,6 +19,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_access_error_fix_sale_crm`](minigate_access_error_fix_sale_crm) | Access Error Fix Pack - Sales & CRM - Part of Access Error Fix Pack: confirm your own quotation even when its opportunity belongs to a colleague. Installed automatically with Sales + CRM. |
 | [`minigate_attachment_reminder`](minigate_attachment_reminder) | Attachment Reminder - Asks before you send an email that mentions an attachment but has none. Works in the chatter and in the full email window (quotations, invoices...). |
 | [`minigate_confirm_external_email`](minigate_confirm_external_email) | Confirm Before Emailing Customers - Shows who outside your company will receive a message, before it is sent. Stops internal remarks from reaching customers by mistake. |
+| [`minigate_expired_quotation_guard`](minigate_expired_quotation_guard) | Expired Quotation Guard - Stops salespeople from confirming a quotation after its expiration date. A sales manager extends the date or approves it with a reason, written in the chatter. |
 
 ## Install
 

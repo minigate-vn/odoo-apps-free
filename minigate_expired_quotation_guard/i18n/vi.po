@@ -1,0 +1,216 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_expired_quotation_guard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 14:19+0000\n"
+"PO-Revision-Date: 2026-12-16 14:19+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,help:minigate_expired_quotation_guard.field_sale_order__mg_expired_on_confirm
+msgid "A sales manager confirmed this quotation after its expiration date. The reason is in the chatter."
+msgstr "Quản lý bán hàng đã xác nhận báo giá này sau ngày hết hạn. Lý do ghi ở phần trao đổi."
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_company__mg_expired_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_res_config_settings__mg_expired_guard
+msgid "Block confirming expired quotations"
+msgstr "Chặn xác nhận báo giá hết hạn"
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Cancel"
+msgstr "Hủy"
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "Choose a new expiration date from today on."
+msgstr "Chọn ngày hết hạn mới, từ hôm nay trở đi."
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Confirm anyway"
+msgstr "Vẫn xác nhận"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_sale_order__mg_expired_on_confirm
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_sales_order_filter_mg_expired_guard
+msgid "Confirmed after expiry"
+msgstr "Xác nhận sau khi hết hạn"
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "Confirmed after expiry (valid until %(date)s) by %(user)s. Reason: %(reason)s"
+msgstr "Xác nhận sau khi hết hạn (hiệu lực tới %(date)s) bởi %(user)s. Lý do: %(reason)s"
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_order_form_mg_expired_guard
+msgid "Confirmed after its expiration date by a sales manager. The reason is in the chatter."
+msgstr "Đã được quản lý bán hàng xác nhận sau ngày hết hạn. Lý do ghi ở phần trao đổi."
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "Expiration date extended from %(old)s to %(new)s by %(user)s before confirming."
+msgstr "Ngày hết hạn được gia hạn từ %(old)s tới %(new)s bởi %(user)s trước khi xác nhận."
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_sale_order__mg_expired_now
+msgid "Expired (guard)"
+msgstr "Đã hết hạn (chặn)"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.module.module,shortdesc:base.module_minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.res_config_settings_view_form_mg_expired_guard
+msgid "Expired Quotation Guard"
+msgstr "Chặn xác nhận báo giá hết hạn"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.actions.client,name:minigate_expired_quotation_guard.action_guide
+#: model:ir.ui.menu,name:minigate_expired_quotation_guard.menu_guide
+msgid "Expired Quotation Guide"
+msgstr "Hướng dẫn Chặn xác nhận báo giá hết hạn"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.actions.act_window,name:minigate_expired_quotation_guard.action_mg_expired_quotation_wizard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Expired quotation"
+msgstr "Báo giá đã hết hạn"
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Extend"
+msgstr "Gia hạn"
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Extend and confirm"
+msgstr "Gia hạn và xác nhận"
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "Extend or approve"
+msgstr "Gia hạn hoặc duyệt"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__new_validity_date
+msgid "New expiration date"
+msgstr "Ngày hết hạn mới"
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "Only a sales manager can change the expiration date of a quotation that has already expired."
+msgstr "Chỉ quản lý bán hàng mới đổi được ngày hết hạn của báo giá đã hết hạn."
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.res_config_settings_view_form_mg_expired_guard
+msgid "Only a sales manager can confirm a quotation after its expiration date: extend it, or approve it with a reason."
+msgstr "Chỉ quản lý bán hàng mới xác nhận được báo giá đã quá ngày hết hạn: gia hạn, hoặc duyệt kèm lý do."
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "Or confirm anyway"
+msgstr "Hoặc vẫn xác nhận"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__order_ids
+msgid "Quotations"
+msgstr "Báo giá"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.model.fields,field_description:minigate_expired_quotation_guard.field_mg_expired_quotation_wizard__reason
+msgid "Reason to confirm anyway"
+msgstr "Lý do vẫn xác nhận"
+
+#. module: minigate_expired_quotation_guard
+#: model:ir.module.module,summary:base.module_minigate_expired_quotation_guard
+msgid "Stops salespeople from confirming a quotation after its expiration date. A sales manager extends the date or approves it with a reason, written in the chatter."
+msgstr "Không cho nhân viên xác nhận báo giá đã quá ngày hết hạn. Quản lý bán hàng gia hạn hoặc duyệt kèm lý do, ghi lại ở phần trao đổi."
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "The expiration date of these quotations has passed. Prices, costs or stock may have changed since."
+msgstr "Các báo giá này đã quá ngày hết hạn. Giá bán, giá vốn hoặc tồn kho có thể đã thay đổi."
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "There is no quotation to confirm."
+msgstr "Không có báo giá nào để xác nhận."
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "This quotation has expired, so it cannot be confirmed:\n%(lines)s\n\nPrices or stock may have changed since. Ask a sales manager to extend the expiration date or to approve the order."
+msgstr "Báo giá đã hết hạn nên không xác nhận được:\n%(lines)s\n\nGiá hoặc tồn kho có thể đã thay đổi. Hãy nhờ quản lý bán hàng gia hạn ngày hết hạn hoặc duyệt đơn."
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_order_form_mg_expired_guard
+msgid "This quotation has expired. Only a sales manager can confirm it: extend the expiration date, or approve it with a reason."
+msgstr "Báo giá này đã hết hạn. Chỉ quản lý bán hàng mới xác nhận được: gia hạn ngày hết hạn, hoặc duyệt kèm lý do."
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "This quotation has expired:\n%(lines)s\n\nExtend the expiration date or confirm anyway with a reason."
+msgstr "Báo giá đã hết hạn:\n%(lines)s\n\nGia hạn ngày hết hạn, hoặc vẫn xác nhận kèm lý do."
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/wizard/expired_quotation_wizard.py:0
+msgid "Write the reason to confirm an expired quotation."
+msgstr "Hãy ghi lý do xác nhận báo giá đã hết hạn."
+
+#. module: minigate_expired_quotation_guard
+#: model_terms:ir.ui.view,arch_db:minigate_expired_quotation_guard.view_mg_expired_quotation_wizard_form
+msgid "e.g. Customer paid the deposit before the expiration date"
+msgstr "vd: Khách đã đặt cọc trước ngày hết hạn"
+
+#. module: minigate_expired_quotation_guard
+#. odoo-python
+#: code:addons/minigate_expired_quotation_guard/models/sale_order.py:0
+msgid "valid until %s"
+msgstr "hiệu lực tới %s"

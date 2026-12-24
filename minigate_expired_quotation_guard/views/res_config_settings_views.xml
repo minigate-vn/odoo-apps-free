@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_mg_expired_guard" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.expired.guard</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='quotation_order_setting_container']" position="inside">
+                <setting id="mg_expired_guard" string="Expired Quotation Guard" company_dependent="1"
+                         help="Only a sales manager can confirm a quotation after its expiration date: extend it, or approve it with a reason.">
+                    <field name="mg_expired_guard"/>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>
