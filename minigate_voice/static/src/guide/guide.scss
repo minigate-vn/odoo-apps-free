@@ -1,5 +1,7 @@
 // In-app Guide — MINIGATE colours (lit black side header, blue #4F7CFF accent, light reading page).
 // Everything is scoped under .o_mg_guide_minigate_voice so two modules' guides never clash.
+// Frame 1.1: left/right written as start/end (logical properties), so Arabic (dir=rtl) mirrors by itself — also
+// when Odoo itself runs in Arabic (its right-to-left stylesheet does not touch logical properties).
 .o_mg_guide_minigate_voice {
     --g-bg: #F7F7F8; --g-side: #FFFFFF; --g-card: #FFFFFF; --g-line: #E4E4E7; --g-line-2: #D4D4D8;
     --g-text: #27272A; --g-strong: #151517; --g-muted: #71717A;
@@ -11,9 +13,12 @@
     code { background: #F4F4F5; color: #B42318; padding: 1px 6px; border-radius: 5px; font-size: .9em; }
     b { color: var(--g-strong); }
     .g-ic { width: 1.1em; height: 1.1em; flex: 0 0 auto; vertical-align: -0.18em; }
+    // Right to left: a text not yet translated falls back to English; plaintext lets each paragraph take the direction
+    // of its own first letter, so English stays left to right (full stop at the end) inside an Arabic page.
+    &[dir="rtl"] :is(p, li, h1, h2, h3, h4, td, th, summary, .g-card-title, .g-card-desc, .g-tree-row, .g-sub-name, .g-sub-text, .g-hit-title, .g-hit-text, .g-lead) { unicode-bidi: plaintext; }
 
     // ---------------------------------------------------------------- left column
-    .g-side { width: 316px; flex: 0 0 316px; background: var(--g-side); border-right: 1px solid var(--g-line); display: flex; flex-direction: column; min-height: 0; }
+    .g-side { width: 316px; flex: 0 0 316px; background: var(--g-side); border-inline-end: 1px solid var(--g-line); display: flex; flex-direction: column; min-height: 0; }
     .g-brand {
         display: flex; gap: 12px; align-items: center; padding: 18px 18px 16px; cursor: pointer; position: relative;
         background: radial-gradient(120% 140% at 50% -40%, rgba(255, 255, 255, .10), transparent 60%), linear-gradient(180deg, var(--g-ink-2), var(--g-ink));
@@ -39,7 +44,7 @@
     .g-fold { padding: 8px 2px 8px 4px; color: var(--g-muted); cursor: pointer; width: 20px; flex: 0 0 20px; }
     .g-tree-num { color: var(--g-muted); font-variant-numeric: tabular-nums; min-width: 1.6em; }
     .g-tree-sub { margin: 0 0 4px 14px; }
-    .g-tree-tasks { margin: 0 0 6px 40px; display: flex; flex-direction: column; border-left: 2px solid var(--g-line); padding-left: 4px; }
+    .g-tree-tasks { margin-block: 0 6px; margin-inline: 40px 0; display: flex; flex-direction: column; border-inline-start: 2px solid var(--g-line); padding-inline-start: 4px; }
     .g-tree-tasks a { display: flex; gap: 6px; color: var(--g-text); padding: 5px 8px; font-size: 13.5px; border-radius: 8px; .g-ic { color: var(--g-accent); margin-top: 3px; } }
     .g-tree-tasks a:hover { background: var(--g-soft); }
     .g-tree a.is-active { background: var(--g-soft-2) !important; color: var(--g-accent-d) !important; font-weight: 600; }
@@ -57,6 +62,7 @@
         display: inline-flex; background: #fff; border: 1px solid var(--g-line-2); border-radius: 999px; padding: 3px;
         button { border: 0; background: transparent; color: var(--g-muted); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; }
         button.is-on { background: var(--g-accent); color: #fff; }
+        select { border: 0; background: transparent; color: var(--g-strong); font-size: 13px; font-weight: 600; padding: 2px 8px; }
     }
     .g-btn { background: #fff; border: 1px solid var(--g-line-2); color: var(--g-text); border-radius: 999px; padding: 5px 12px; }
 
@@ -97,7 +103,7 @@
     .g-head { margin: 6px 0 18px; h1 { font-size: 26px; margin: 2px 0 8px; color: var(--g-strong); font-weight: 700; .g-ic { color: var(--g-accent); } } }
     .g-kind { font-size: 12px; font-weight: 700; color: var(--g-muted); text-transform: uppercase; letter-spacing: .08em; }
     .g-who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 8px; }
-    .g-who-lbl { font-size: 13.5px; color: var(--g-muted); margin-right: 4px; }
+    .g-who-lbl { font-size: 13.5px; color: var(--g-muted); margin-inline-end: 4px; }
     .g-lead { font-size: 15.5px; color: #3F3F46; margin: 0; }
     .g-sublist-title { font-size: 16px; font-weight: 700; color: var(--g-strong); margin: 22px 0 8px; }
     .g-sublist { display: flex; flex-direction: column; gap: 8px; }
@@ -135,12 +141,12 @@
         .g-dot { flex: 0 0 22px; margin: 0; }
     }
     // the legend sits on the lower right corner of the picture, like a sticky note
-    .g-fig.has-legend .g-legend { position: absolute; right: 14px; bottom: 14px; }
+    .g-fig.has-legend .g-legend { position: absolute; inset-inline-end: 14px; bottom: 14px; }
     .g-steps { list-style: none; padding: 0; margin: 8px 0 12px; }
     .g-steps > li { display: flex; gap: 12px; margin-bottom: 14px; align-items: flex-start; }
     .g-steps > li > div { flex: 1; min-width: 0; }
     .g-step-num { flex: 0 0 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13.5px; background: var(--g-accent); color: #fff; margin-top: 1px; }
-    .g-list { margin: 0 0 12px; padding-left: 22px; li { margin-bottom: 5px; } }
+    .g-list { margin: 0 0 12px; padding-inline-start: 22px; li { margin-bottom: 5px; } }
     .g-note {
         display: flex; gap: 10px; padding: 11px 14px; border-radius: 12px; margin: 10px 0 12px; border: 1px solid transparent;
         > .g-ic { margin-top: 4px; }
@@ -151,7 +157,7 @@
     .g-table-wrap { overflow: auto; margin: 8px 0 14px; border: 1px solid var(--g-line); border-radius: 12px; }
     .g-table {
         width: 100%; border-collapse: collapse; font-size: 14px; background: #fff;
-        th { background: #F4F4F5; color: var(--g-strong); text-align: left; padding: 9px 12px; white-space: nowrap; }
+        th { background: #F4F4F5; color: var(--g-strong); text-align: start; padding: 9px 12px; white-space: nowrap; }
         td { padding: 9px 12px; border-top: 1px solid var(--g-line); vertical-align: top; }
     }
     .g-faq { border: 1px solid var(--g-line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: #fff; summary { font-weight: 700; color: var(--g-strong); cursor: pointer; } > div { margin-top: 8px; } }
@@ -160,7 +166,7 @@
         a { display: flex; flex-direction: column; max-width: 48%; background: #fff; border: 1px solid var(--g-line); padding: 10px 14px; border-radius: 12px; color: var(--g-strong);
             small { color: var(--g-muted); } span { font-weight: 600; } }
         a:hover { border-color: var(--g-accent); }
-        .g-next { text-align: right; margin-left: auto; }
+        .g-next { text-align: end; margin-inline-start: auto; }
     }
     .g-hit {
         display: block; background: #fff; border: 1px solid var(--g-line); border-radius: 12px; padding: 12px 16px; margin-bottom: 10px; color: var(--g-text);
@@ -175,7 +181,7 @@
 
     @media (max-width: 860px) {
         flex-direction: column !important; overflow: auto;
-        .g-side { width: 100%; flex: 0 0 auto; border-right: 0; border-bottom: 1px solid var(--g-line); }
+        .g-side { width: 100%; flex: 0 0 auto; border-inline-end: 0; border-bottom: 1px solid var(--g-line); }
         .g-tree { max-height: 38vh; }
         .g-main { overflow: visible; padding: 0 14px 40px; }
         .g-crumb { display: none; }
@@ -188,4 +194,5 @@
         .g-main { overflow: visible; padding: 0; }
         .g-fig.has-legend .g-legend { position: static; margin-top: 8px; box-shadow: none; }
     }
+
 }
