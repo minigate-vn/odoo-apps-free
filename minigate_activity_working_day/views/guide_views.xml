@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- In-app Guide (MINIGATE guide frame 1.0). Menu «Guide» at the end of the app's top menu, for every user of the app. -->
+<odoo>
+    <record id="action_guide" model="ir.actions.client">
+        <field name="name">Working Day Deadlines Guide</field>
+        <field name="tag">minigate_activity_working_day.guide</field>
+    </record>
+    <menuitem id="menu_guide" name="Working Day Deadlines Guide" parent="mail.menu_root_discuss" action="action_guide" sequence="999"/>
+</odoo>
