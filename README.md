@@ -19,6 +19,7 @@ Free Odoo modules by **MINIGATE Technology Co., Ltd.** (Vietnam). One branch per
 | [`minigate_attachment_reminder`](minigate_attachment_reminder) | Attachment Reminder - Asks before you send an email that mentions an attachment but has none. Works in the chatter and in the full email window (quotations, invoices...). |
 | [`minigate_confirm_external_email`](minigate_confirm_external_email) | Confirm Before Emailing Customers - Shows who outside your company will receive a message, before it is sent. Stops internal remarks from reaching customers by mistake. |
 | [`minigate_expired_quotation_guard`](minigate_expired_quotation_guard) | Expired Quotation Guard - Stops salespeople from confirming a quotation after its expiration date. A sales manager extends the date or approves it with a reason, written in the chatter. |
+| [`minigate_activity_working_day`](minigate_activity_working_day) | Activity Deadlines on Working Days - Activity deadlines computed by Odoo never fall on a week-end or a public holiday: they move to the next working day of your company's working hours. |
 
 ## Install
 
