@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.activity.working.day</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="92"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Activity Deadlines on Working Days" string="Activity Deadlines on Working Days"
+                     name="minigate_activity_working_day" groups="base.group_system">
+                    <block title="Activity Deadlines on Working Days">
+                        <setting id="mg_activity_working_day" string="Move automatic deadlines to working days"
+                                 company_dependent="1"
+                                 help="A deadline computed from an activity type, a plan or an automation rule that falls on a day off moves to the next working day.">
+                            <field name="mg_activity_working_day"/>
+                            <div class="mt-2" invisible="not mg_activity_working_day">
+                                <span>Working hours and public holidays: </span>
+                                <field name="mg_activity_calendar_id" class="oe_inline" options="{'no_create': True}"/>
+                                <div class="mt-1">
+                                    <button name="mg_action_public_holidays" type="object" string="Public holidays"
+                                            class="btn-link ps-0" icon="fa-arrow-right"/>
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
