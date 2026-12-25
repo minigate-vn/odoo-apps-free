@@ -1,0 +1,813 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_voice
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 06:24+0000\n"
+"PO-Revision-Date: 2026-12-05 06:24+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__sample
+msgid "8 to 15 seconds of this person reading naturally, in a quiet room."
+msgstr ""
+"تسجيل من 8 إلى 15 ثانية لهذا الشخص وهو يقرأ بشكل طبيعي، في غرفة هادئة."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "<b>How to record a voice that sounds like the person</b>"
+msgstr "<b>كيف تسجل صوتا يشبه صوت الشخص</b>"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "A voice that is ready cannot be renamed: delete it and make it again."
+msgstr "لا يمكن تغيير اسم الصوت الجاهز: احذفه وأنشئه من جديد."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_key
+msgid "API Key"
+msgstr "مفتاح API"
+
+#. module: minigate_voice
+#: model:ir.model.constraint,message:minigate_voice.constraint_minigate_voice_custom_voice_name_uniq
+msgid "Another voice already has this name."
+msgstr "يوجد صوت آخر بهذا الاسم بالفعل."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Automatic"
+msgstr "تلقائي"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_url
+msgid ""
+"Base address of the speech API, ending with /v1. Your own server: "
+"http://voice-server:9300/v1. OpenAI: https://api.openai.com/v1"
+msgstr ""
+"العنوان الأساسي لواجهة الكلام البرمجية، وينتهي بـ /v1. الخادم الخاص بك: "
+"http://voice-server:9300/v1. OpenAI: https://api.openai.com/v1"
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__res_config_settings__mg_voice_engine__browser
+msgid "Browser (free, built in)"
+msgstr "المتصفح (مجاني، مدمج)"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_engine
+msgid ""
+"Browser: the speech of Chrome/Edge/Safari. Speech server: your own speech "
+"server (folder voice_server of this app), OpenAI, or any OpenAI-compatible "
+"speech API."
+msgstr ""
+"المتصفح: خدمة الكلام في Chrome أو Edge أو Safari. خادم الكلام: خادمك الخاص "
+"للكلام (مجلد voice_server في هذا التطبيق)، أو OpenAI، أو أي واجهة كلام "
+"متوافقة مع OpenAI."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Cannot reach %(url)s: %(err)s"
+msgstr "تعذر الوصول إلى %(url)s: %(err)s"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Cannot reach the speech server: %s"
+msgstr "تعذر الوصول إلى خادم الكلام: %s"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "Click in a text box first, then press the microphone."
+msgstr "انقر أولا في حقل النص، ثم اضغط على الميكروفون."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Company speech server (private)"
+msgstr "خادم الكلام الخاص بالشركة (خاص)"
+
+#. module: minigate_voice
+#: model:ir.model,name:minigate_voice.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Connected."
+msgstr "متصل."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Connected. %s voices available."
+msgstr "متصل. عدد الأصوات المتوفرة: %s."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_voice
+msgid "Default Voice"
+msgstr "الصوت الافتراضي"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_stt_model
+msgid "Dictation Model"
+msgstr "نموذج الإملاء"
+
+#. module: minigate_voice
+#: model:ir.module.module,description:base.module_minigate_voice
+msgid ""
+"Dictation and read-aloud for every Odoo screen. Browser speech out of the "
+"box; optional private speech server (Docker, included) or any OpenAI-"
+"compatible speech API."
+msgstr ""
+"الإملاء والقراءة بصوت عالٍ في كل شاشة في Odoo. خدمة الكلام في المتصفح جاهزة "
+"للاستخدام مباشرة، ويمكن اختياريًا استخدام خادم كلام خاص (Docker، مرفق) أو أي"
+" واجهة كلام متوافقة مع OpenAI."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__display_name
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Engine:"
+msgstr "المحرك:"
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__minigate_voice_custom_voice__state__error
+msgid "Failed"
+msgstr "فشل"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__sample_filename
+msgid "File name"
+msgstr "اسم الملف"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "Fill in the server address first."
+msgstr "أدخل عنوان الخادم أولا."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"For a voice that sounds like a real person, open Odoo in Microsoft Edge and "
+"pick «Microsoft HoaiMy Online (Natural)» (Vietnamese) or another ★ voice."
+msgstr ""
+"للحصول على صوت يشبه صوت شخص حقيقي، افتح Odoo في Microsoft Edge واختر "
+"«Microsoft HoaiMy Online (Natural)» (الفيتنامية) أو صوتا آخر عليه علامة ★."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+#: model:ir.actions.client,name:minigate_voice.action_guide
+#: model:ir.ui.menu,name:minigate_voice.menu_guide
+msgid "Guide"
+msgstr "الدليل"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Hello, I am happy to work with you. The weather is nice today, so let's "
+"start a little early. If anything is unclear, just ask me, and I will answer"
+" right away."
+msgstr ""
+"مرحبا، يسعدني العمل معك. الطقس جميل اليوم، لذا فلنبدأ مبكرا قليلا. إذا كان "
+"أي شيء غير واضح، فاسألني فقط، وسأجيب فورا."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__id
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_tts_model
+msgid "Ignored by your own server. OpenAI: tts-1 or gpt-4o-mini-tts."
+msgstr "يتجاهله خادمك الخاص. OpenAI: tts-1 أو gpt-4o-mini-tts."
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_stt_model
+msgid "Ignored by your own server. OpenAI: whisper-1 or gpt-4o-transcribe."
+msgstr "يتجاهله خادمك الخاص. OpenAI: whisper-1 أو gpt-4o-transcribe."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Language"
+msgstr "اللغة"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Listening… speak now"
+msgstr "جارٍ الاستماع… تكلم الآن"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_list
+msgid "Made on"
+msgstr "أُنشئ في"
+
+#. module: minigate_voice
+#: model_terms:ir.actions.act_window,help:minigate_voice.custom_voice_action
+msgid "Make a reading voice from a real person"
+msgstr "أنشئ صوت قراءة من شخص حقيقي"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Make it again"
+msgstr "أنشئه مرة أخرى"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Make the voice"
+msgstr "إنشاء الصوت"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Make the voice first."
+msgstr "أنشئ الصوت أولاً."
+
+#. module: minigate_voice
+#: model:res.groups,name:minigate_voice.group_voice_manager
+msgid "Manager: voices from recordings"
+msgstr "المدير: أصوات من التسجيلات"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Microphone"
+msgstr "ميكروفون"
+
+#. module: minigate_voice
+#: model:res.groups.privilege,placeholder:minigate_voice.privilege_voice
+msgid "No"
+msgstr "لا"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid ""
+"No %s voice on this device: the text may sound wrong. Add the language voice"
+" in your system settings."
+msgstr ""
+"لا يوجد صوت %s على هذا الجهاز: قد يُنطق النص بشكل غير صحيح. أضف صوت اللغة في"
+" إعدادات النظام."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "No microphone found."
+msgstr "لم يتم العثور على ميكروفون."
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__minigate_voice_custom_voice__state__draft
+msgid "Not made yet"
+msgstr "لم يُنشأ بعد"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Odoo language ("
+msgstr "لغة Odoo ("
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Open the guide"
+msgstr "افتح الدليل"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Press <b>Start recording</b> and read the text below the way you speak to a "
+"customer: calm, not too fast, with real pauses at commas and full stops."
+msgstr ""
+"اضغط <b>بدء التسجيل</b> واقرأ النص أدناه كما تتحدث مع عميل: بهدوء، وليس "
+"بسرعة كبيرة، مع توقفات حقيقية عند الفواصل والنقاط."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Press <b>Stop</b>, listen, record again if there is noise. 8–15 seconds is "
+"enough."
+msgstr ""
+"اضغط <b>إيقاف</b>، واستمع، وأعد التسجيل إذا كان هناك ضجيج. تكفي مدة من 8 إلى"
+" 15 ثانية."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Quiet room, phone or headset microphone about 20 cm from the mouth."
+msgstr ""
+"غرفة هادئة، وميكروفون الهاتف أو سماعة الرأس على بعد نحو 20 سم من الفم."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/mail_actions.js:0
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Read aloud"
+msgstr "القراءة بصوت عالٍ"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Read aloud the selected text or the text box"
+msgstr "اقرأ بصوت عالٍ النص المحدد أو مربع النص"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Read aloud with"
+msgstr "اقرأ بصوت عالٍ باستخدام"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_tts_model
+msgid "Reading Model"
+msgstr "نموذج القراءة"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Reading speed:"
+msgstr "سرعة القراءة:"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Reading voice"
+msgstr "صوت القراءة"
+
+#. module: minigate_voice
+#: model:ir.model.fields.selection,name:minigate_voice.selection__minigate_voice_custom_voice__state__ready
+msgid "Ready"
+msgstr "جاهز"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Ready: pick «%s» in the voice lists (reload the page)."
+msgstr "جاهز: اختر «%s» في قوائم الأصوات (أعد تحميل الصفحة)."
+
+#. module: minigate_voice
+#: model_terms:ir.actions.act_window,help:minigate_voice.custom_voice_action
+msgid ""
+"Record 8–15 seconds of an employee (who agrees) reading naturally: the "
+"speech server then reads every text with that voice."
+msgstr ""
+"سجّل من 8 إلى 15 ثانية لموظف (وافق على ذلك) يقرأ بشكل طبيعي: عندها يقرأ خادم"
+" الكلام كل نص بذلك الصوت."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "Record or upload the sample first."
+msgstr "سجّل العينة أو ارفعها أولاً."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__sample
+msgid "Recording"
+msgstr "تسجيل"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+msgid ""
+"Recording needs an https:// address and a recent browser. You can upload a "
+"file instead."
+msgstr ""
+"يحتاج التسجيل إلى عنوان https:// ومتصفح حديث. يمكنك رفع ملف بدلاً من ذلك."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"Say «comma», «period», «question mark», «new line» (or «dấu phẩy», «chấm "
+"câu», «dấu hỏi», «xuống dòng») to add punctuation."
+msgstr ""
+"قل «comma»، «period»، «question mark»، «new line» (أو «dấu phẩy»، «chấm "
+"câu»، «dấu hỏi»، «xuống dòng») لإضافة علامات الترقيم."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "Select the text to read, or click in a text box."
+msgstr "حدد النص الذي تريد قراءته، أو انقر داخل مربع نص."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_url
+msgid "Server Address"
+msgstr "عنوان الخادم"
+
+#. module: minigate_voice
+#: model:ir.ui.menu,name:minigate_voice.menu_settings
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: minigate_voice
+#: model:ir.module.module,summary:base.module_minigate_voice
+msgid ""
+"Speak instead of typing in any Odoo field, chatter or Discuss, and have any "
+"text, message or selection read aloud. Free: works with the browser's "
+"speech, or with your own private speech server (natural Vietnamese voices, "
+"voices made from a real person's recording, dictation in ~100 languages)."
+msgstr ""
+"تحدّث بدلًا من الكتابة في أي حقل في Odoo أو في منطقة المحادثات أو في "
+"المناقشة، واجعل أي نص أو رسالة أو تحديد يُقرأ بصوت عالٍ. مجاني: يعمل مع "
+"خاصية الكلام في المتصفح، أو مع خادم الكلام الخاص بك (أصوات فيتنامية طبيعية، "
+"وأصوات مصنوعة من تسجيل لشخص حقيقي، وإملاء بنحو 100 لغة)."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid ""
+"Speak instead of typing, and read texts aloud, with your own speech server "
+"or a paid speech service."
+msgstr ""
+"تحدّث بدلاً من الكتابة، واقرأ النصوص بصوت عالٍ، باستخدام خادم الكلام الخاص "
+"بك أو خدمة كلام مدفوعة."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Speak into the text box (speech to text)"
+msgstr "تحدّث داخل مربع النص (تحويل الكلام إلى نص)"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_res_config_settings__mg_voice_engine
+msgid "Speech Engine"
+msgstr "محرك الكلام"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Speech engine"
+msgstr "محرك الكلام"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "Speech recognition needs an internet connection."
+msgstr "يحتاج التعرف على الكلام إلى اتصال بالإنترنت."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+#: model:ir.model.fields.selection,name:minigate_voice.selection__res_config_settings__mg_voice_engine__server
+msgid "Speech server"
+msgstr "خادم الكلام"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"Speech to text is done by your browser (Chrome/Edge send the audio to "
+"Google, Safari to Apple). Reading aloud uses the voices installed on this "
+"device."
+msgstr ""
+"يتم تحويل الكلام إلى نص بواسطة متصفحك (يرسل Chrome وEdge الصوت إلى Google، "
+"ويرسله Safari إلى Apple). القراءة بصوت عالٍ تستخدم الأصوات المثبتة على هذا "
+"الجهاز."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__seconds
+msgid "Speech used (s)"
+msgstr "الوقت المستخدم للكلام (ث)"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "Start recording"
+msgstr "بدء التسجيل"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Stop"
+msgstr "إيقاف"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "Stop ("
+msgstr "إيقاف ("
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Test connection"
+msgstr "اختبار الاتصال"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_key
+msgid "The VOICE_KEY of your server, or the key of the paid service."
+msgstr "مفتاح VOICE_KEY الخاص بخادمك، أو مفتاح الخدمة المدفوعة."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid ""
+"The browser only allows the microphone on secure pages. Open Odoo with an "
+"https:// address (or on this computer at localhost)."
+msgstr ""
+"يسمح المتصفح بالميكروفون في الصفحات الآمنة فقط. افتح Odoo بعنوان https:// "
+"(أو على هذا الكمبيوتر بعنوان localhost)."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid ""
+"The browser's online voices send the text to the browser maker (Microsoft "
+"for Edge) to be read. Dictation still uses the company server."
+msgstr ""
+"الأصوات الإلكترونية في المتصفح ترسل النص إلى شركة صانع المتصفح (Microsoft في"
+" حالة Edge) لقراءته. أما الإملاء فما زال يستخدم خادم الشركة."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid ""
+"The microphone is blocked. Allow it in the browser (lock icon next to the "
+"address)."
+msgstr "الميكروفون محظور. اسمح به من المتصفح (أيقونة القفل بجوار العنوان)."
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__name
+msgid "The name shown in the voice lists, e.g. «Lan – reception»."
+msgstr "الاسم الذي يظهر في قوائم الأصوات، مثل «Lan – reception»."
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__consent
+msgid "The person agreed"
+msgstr "وافق الشخص"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__person
+msgid "The person who recorded the sample."
+msgstr "الشخص الذي سجّل العينة."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "The server answered with error %(code)s: %(body)s"
+msgstr "ردّ الخادم برسالة خطأ %(code)s: %(body)s"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+msgid "The server refused the key (401). Check the API key."
+msgstr "رفض الخادم المفتاح (401). تحقق من مفتاح API."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "The speech server could not delete the voice: %s"
+msgstr "تعذّر على خادم الكلام حذف الصوت: %s"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "The speech server could not read the text: %s"
+msgstr "تعذّر على خادم الكلام قراءة النص: %s"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "The speech server could not turn the speech into text: %s"
+msgstr "تعذّر على خادم الكلام تحويل الكلام إلى نص: %s"
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_res_config_settings__mg_voice_voice
+msgid ""
+"The voices of your speech server (each person can still pick another one "
+"with the ⚙ button). OpenAI: alloy, nova, shimmer…"
+msgstr ""
+"أصوات خادم الكلام الخاص بك (يمكن لكل شخص اختيار صوت آخر بزر ⚙). OpenAI: "
+"alloy وnova وshimmer…"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "This browser cannot read text aloud."
+msgstr "هذا المتصفح لا يستطيع قراءة النص بصوت عالٍ."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "This browser cannot record the microphone."
+msgstr "هذا المتصفح لا يستطيع تسجيل الميكروفون."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "This browser cannot turn speech into text. Use Chrome, Edge or Safari."
+msgstr ""
+"هذا المتصفح لا يستطيع تحويل الكلام إلى نص. استخدم Chrome أو Edge أو Safari."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "This browser cannot turn speech into text: use Chrome, Edge or Safari."
+msgstr ""
+"هذا المتصفح لا يستطيع تحويل الكلام إلى نص: استخدم Chrome أو Edge أو Safari."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "This browser's voices (Edge: most natural)"
+msgstr "أصوات هذا المتصفح (Edge: الأكثر طبيعية)"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/voice_service.js:0
+msgid "This language is not supported by the browser."
+msgstr "هذه اللغة غير مدعومة في المتصفح."
+
+#. module: minigate_voice
+#: model:ir.model.fields,help:minigate_voice.field_minigate_voice_custom_voice__consent
+msgid ""
+"This person agreed that the company makes and uses a reading voice from "
+"their recording. Without it the voice cannot be made."
+msgstr ""
+"وافق هذا الشخص على أن تنشئ الشركة وتستخدم صوت قراءة من تسجيله. بدون هذه "
+"الموافقة لا يمكن إنشاء الصوت."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid ""
+"Tick «The person agreed» first: a voice is only made with the person's "
+"consent."
+msgstr "حدد «وافق الشخص» أولاً: لا يُنشأ الصوت إلا بموافقة الشخص."
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid ""
+"Tick «The person agreed», then <b>Make the voice</b> (about 10 seconds)."
+msgstr "حدد «وافق الشخص»، ثم انقر على <b>إنشاء الصوت</b> (نحو 10 ثوانٍ)."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+msgid "Too short: read the whole text (8–15 seconds)."
+msgstr "قصير جدًا: اقرأ النص كله (8–15 ثانية)."
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid ""
+"Turn on the speech server first: Settings › Voice Input & Read Aloud › "
+"Speech server."
+msgstr ""
+"شغّل خادم الكلام أولاً: الإعدادات › Voice Input & Read Aloud › خادم الكلام."
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/server_engine.js:0
+msgid "Turning speech into text…"
+msgstr "جارٍ تحويل الكلام إلى نص…"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "Use as default voice"
+msgstr "الاستخدام كصوت افتراضي"
+
+#. module: minigate_voice
+#: model:res.groups,name:minigate_voice.group_voice_user
+msgid "User: speak and listen"
+msgstr "المستخدم: يتحدث ويستمع"
+
+#. module: minigate_voice
+#: model:ir.ui.menu,name:minigate_voice.menu_root
+msgid "Voice"
+msgstr "صوت"
+
+#. module: minigate_voice
+#. odoo-javascript
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+#: code:addons/minigate_voice/models/res_config_settings.py:0
+#: code:addons/minigate_voice/static/src/systray.xml:0
+#: model:ir.module.category,name:minigate_voice.module_category_voice
+#: model:ir.module.module,shortdesc:base.module_minigate_voice
+#: model:res.groups.privilege,name:minigate_voice.privilege_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Voice Input & Read Aloud"
+msgstr "Voice Input & Read Aloud"
+
+#. module: minigate_voice
+#: model:ir.model,name:minigate_voice.model_minigate_voice_custom_voice
+msgid "Voice made from a recording"
+msgstr "صوت مُنشأ من تسجيل"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__name
+msgid "Voice name"
+msgstr "اسم الصوت"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.js:0
+msgid "Voice recording"
+msgstr "تسجيل صوتي"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/systray.xml:0
+msgid "Voice settings"
+msgstr "إعدادات الصوت"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/mail_actions.js:0
+msgid "Voice typing"
+msgstr "الكتابة بالصوت"
+
+#. module: minigate_voice
+#: model:ir.actions.act_window,name:minigate_voice.custom_voice_action
+#: model:ir.ui.menu,name:minigate_voice.menu_custom_voice
+msgid "Voices from recordings"
+msgstr "أصوات من تسجيلات"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "Voices from recordings (a real person's voice)"
+msgstr "أصوات من تسجيلات (صوت شخص حقيقي)"
+
+#. module: minigate_voice
+#: model:ir.model.fields,field_description:minigate_voice.field_minigate_voice_custom_voice__person
+msgid "Whose voice"
+msgstr "صاحب الصوت"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.custom_voice_view_form
+msgid "e.g. Lan – reception"
+msgstr "مثال: لان – الاستقبال"
+
+#. module: minigate_voice
+#: model_terms:ir.ui.view,arch_db:minigate_voice.res_config_settings_view_form
+msgid "http://voice-server:9300/v1"
+msgstr "http://voice-server:9300/v1"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "or upload a file:"
+msgstr "أو ارفع ملفًا:"
+
+#. module: minigate_voice
+#. odoo-javascript
+#: code:addons/minigate_voice/static/src/recorder_field.xml:0
+msgid "s)"
+msgstr "ث)"
+
+#. module: minigate_voice
+#. odoo-python
+#: code:addons/minigate_voice/models/custom_voice.py:0
+msgid "«%s» now reads for everyone who has not picked a voice."
+msgstr "صار الصوت «%s» الآن هو الذي يقرأ لكل من لم يختر صوتًا."

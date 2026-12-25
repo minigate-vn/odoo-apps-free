@@ -8,7 +8,7 @@
                    "microphone and speak; select any text and press the speaker to hear it. Dictation and read-aloud for "
                    "every Odoo screen: browser speech out of the box, optional private speech server (Docker, included) "
                    "or any OpenAI-compatible speech API. Guide inside the app in English and Vietnamese.",
-    "version": "18.0.1.4.0",
+    "version": "18.0.1.4.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
