@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Who may read the report. Every administrator (Settings) has it; it can also be given to an IT person alone. -->
+    <record id="group_mg_storage_viewer" model="res.groups">
+        <field name="name">Attachment Storage: read the report</field>
+    </record>
+    <record id="base.group_system" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_mg_storage_viewer'))]"/>
+    </record>
+</odoo>
