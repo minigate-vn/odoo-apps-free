@@ -2,7 +2,7 @@
     "name": "Hide Delete, Print and Export Buttons per User",
     "summary": "Protect your data: hide Delete, Print and Export user by user, so staff cannot casually "
                "export your customer list, print documents or delete records.",
-    "version": "18.0.1.1.0",
+    "version": "18.0.1.1.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
