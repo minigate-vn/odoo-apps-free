@@ -1,0 +1,269 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_attachment_storage_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 15:47+0000\n"
+"PO-Revision-Date: 2026-12-16 15:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,help:minigate_attachment_storage_report.field_mg_attachment_storage__disk_mb
+msgid "A file shared by several attachments is counted once."
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__archive
+msgid "Archives"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.actions.act_window,name:minigate_attachment_storage_report.action_mg_attachment_storage
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_mg_storage_root
+msgid "Attachment Storage"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:res.groups,name:minigate_attachment_storage_report.group_mg_storage_viewer
+msgid "Attachment Storage: read the report"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model,name:minigate_attachment_storage_report.model_mg_attachment_storage
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_graph
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_list
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_pivot
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Attachment storage"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__audio
+msgid "Audio"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__company_id
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Company"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Created"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__created
+msgid "Created on"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__storage__db
+msgid "Database"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__disk_mb
+msgid "Disk size (MB)"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__res_id
+msgid "Document ID"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__res_model
+msgid "Document model"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__model_id
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Document type"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.actions.act_window,help:minigate_attachment_storage_report.action_mg_attachment_storage
+msgid ""
+"Every file attached to a document (chatter, pictures, reports) appears here "
+"with its size."
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__storage__file
+msgid "File store"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__kind
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "File type"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.actions.client,name:minigate_attachment_storage_report.action_guide
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_guide
+msgid "Guide"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__id
+msgid "ID"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__is_field
+msgid "Image or file field"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__image
+msgid "Images"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Larger than 5 MB"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.actions.act_window,name:minigate_attachment_storage_report.action_mg_attachment_storage_largest
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_mg_storage_largest
+msgid "Largest Files"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__mimetype
+msgid "Mime type"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__month
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Month"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__name
+msgid "Name"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.actions.act_window,help:minigate_attachment_storage_report.action_mg_attachment_storage
+msgid "No file stored yet"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Not attached to a document"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__office
+msgid "Office documents"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_list
+msgid "Open document"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__other
+msgid "Other"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__pdf
+msgid "PDF"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__shared
+msgid "Shared file"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Shared files"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__size_mb
+msgid "Size (MB)"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_mg_storage_report
+msgid "Storage Report"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__storage
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Stored in"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Stored in the database"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__text
+msgid "Text and data"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#. odoo-python
+#: code:addons/minigate_attachment_storage_report/models/attachment_storage.py:0
+msgid "The document of this file no longer exists."
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,help:minigate_attachment_storage_report.field_mg_attachment_storage__is_field
+msgid ""
+"The file belongs to a field of the document (a picture, a signature…), not "
+"to the chatter."
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,help:minigate_attachment_storage_report.field_mg_attachment_storage__shared
+msgid "The same stored file is used by several attachments."
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#. odoo-python
+#: code:addons/minigate_attachment_storage_report/models/attachment_storage.py:0
+msgid "This file is not attached to a document."
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_list
+msgid "Total"
+msgstr ""
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__video
+msgid "Video"
+msgstr ""
