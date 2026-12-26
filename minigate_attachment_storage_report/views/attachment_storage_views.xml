@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mg_attachment_storage_list" model="ir.ui.view">
+        <field name="name">mg.attachment.storage.list</field>
+        <field name="model">mg.attachment.storage</field>
+        <field name="arch" type="xml">
+            <tree string="Attachment storage" create="0" edit="0" delete="0">
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="res_model" column_invisible="1"/>
+                <field name="res_id" optional="hide"/>
+                <field name="kind"/>
+                <field name="mimetype" optional="hide"/>
+                <field name="created" optional="show"/>
+                <field name="month" optional="hide"/>
+                <field name="storage" optional="show"/>
+                <field name="shared" optional="show"/>
+                <field name="is_field" optional="hide"/>
+                <field name="company_id" optional="hide" groups="base.group_multi_company"/>
+                <field name="size_mb" sum="Total"/>
+                <field name="disk_mb" sum="Total"/>
+                <button name="action_open_document" type="object" string="Open document"
+                        invisible="not res_model or not res_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_mg_attachment_storage_pivot" model="ir.ui.view">
+        <field name="name">mg.attachment.storage.pivot</field>
+        <field name="model">mg.attachment.storage</field>
+        <field name="arch" type="xml">
+            <pivot string="Attachment storage" default_order="disk_mb desc">
+                <field name="model_id" type="row"/>
+                <field name="kind" type="col"/>
+                <field name="disk_mb" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_mg_attachment_storage_graph" model="ir.ui.view">
+        <field name="name">mg.attachment.storage.graph</field>
+        <field name="model">mg.attachment.storage</field>
+        <field name="arch" type="xml">
+            <graph string="Attachment storage" type="bar">
+                <field name="month" interval="month"/>
+                <field name="kind"/>
+                <field name="disk_mb" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_mg_attachment_storage_search" model="ir.ui.view">
+        <field name="name">mg.attachment.storage.search</field>
+        <field name="model">mg.attachment.storage</field>
+        <field name="arch" type="xml">
+            <search string="Attachment storage">
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="mimetype"/>
+                <filter name="big" string="Larger than 5 MB" domain="[('size_mb', '&gt;', 5)]"/>
+                <filter name="in_db" string="Stored in the database" domain="[('storage', '=', 'db')]"/>
+                <filter name="shared" string="Shared files" domain="[('shared', '=', True)]"/>
+                <filter name="no_document" string="Not attached to a document" domain="['|', ('res_id', '=', False), ('res_model', '=', False)]"/>
+                <separator/>
+                <filter name="month_date" string="Created" date="month"/>
+                <group>
+                    <filter name="by_model" string="Document type" context="{'group_by': 'model_id'}"/>
+                    <filter name="by_kind" string="File type" context="{'group_by': 'kind'}"/>
+                    <filter name="by_month" string="Month" context="{'group_by': 'month:month'}"/>
+                    <filter name="by_storage" string="Stored in" context="{'group_by': 'storage'}"/>
+                    <filter name="by_company" string="Company" context="{'group_by': 'company_id'}" groups="base.group_multi_company"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_mg_attachment_storage" model="ir.actions.act_window">
+        <field name="name">Attachment Storage</field>
+        <field name="res_model">mg.attachment.storage</field>
+        <field name="view_mode">pivot,graph,list</field>
+        <field name="search_view_id" ref="view_mg_attachment_storage_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No file stored yet</p>
+            <p>Every file attached to a document (chatter, pictures, reports) appears here with its size.</p>
+        </field>
+    </record>
+
+    <record id="action_mg_attachment_storage_largest" model="ir.actions.act_window">
+        <field name="name">Largest Files</field>
+        <field name="res_model">mg.attachment.storage</field>
+        <field name="view_mode">list,pivot,graph</field>
+        <field name="search_view_id" ref="view_mg_attachment_storage_search"/>
+    </record>
+
+    <menuitem id="menu_mg_storage_root" name="Attachment Storage" parent="base.menu_administration"
+              sequence="45" groups="group_mg_storage_viewer"/>
+    <menuitem id="menu_mg_storage_report" name="Storage Report" parent="menu_mg_storage_root"
+              action="action_mg_attachment_storage" sequence="10"/>
+    <menuitem id="menu_mg_storage_largest" name="Largest Files" parent="menu_mg_storage_root"
+              action="action_mg_attachment_storage_largest" sequence="20"/>
+</odoo>
