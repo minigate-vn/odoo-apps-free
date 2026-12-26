@@ -1,0 +1,264 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_attachment_storage_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 15:47+0000\n"
+"PO-Revision-Date: 2026-12-16 15:47+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,help:minigate_attachment_storage_report.field_mg_attachment_storage__disk_mb
+msgid "A file shared by several attachments is counted once."
+msgstr "Một tệp gắn vào nhiều phiếu chỉ tính một lần."
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__archive
+msgid "Archives"
+msgstr "Tệp nén"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__attachment_id
+msgid "Attachment"
+msgstr "Tệp đính kèm"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.actions.act_window,name:minigate_attachment_storage_report.action_mg_attachment_storage
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_mg_storage_root
+msgid "Attachment Storage"
+msgstr "Dung lượng tệp"
+
+#. module: minigate_attachment_storage_report
+#: model:res.groups,name:minigate_attachment_storage_report.group_mg_storage_viewer
+msgid "Attachment Storage: read the report"
+msgstr "Dung lượng tệp: xem báo cáo"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_graph
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_list
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_pivot
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Attachment storage"
+msgstr "Dung lượng tệp"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__audio
+msgid "Audio"
+msgstr "Âm thanh"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__company_id
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Company"
+msgstr "Công ty"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Created"
+msgstr "Ngày tạo"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__created
+msgid "Created on"
+msgstr "Ngày tạo"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__storage__db
+msgid "Database"
+msgstr "Cơ sở dữ liệu"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__disk_mb
+msgid "Disk size (MB)"
+msgstr "Dung lượng trên đĩa (MB)"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__res_id
+msgid "Document ID"
+msgstr "Mã phiếu"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__res_model
+msgid "Document model"
+msgstr "Mô hình phiếu"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__model_id
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Document type"
+msgstr "Loại phiếu"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.actions.act_window,help:minigate_attachment_storage_report.action_mg_attachment_storage
+msgid "Every file attached to a document (chatter, pictures, reports) appears here with its size."
+msgstr "Mọi tệp gắn vào phiếu (trao đổi, hình ảnh, báo cáo) hiện ở đây kèm dung lượng."
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__storage__file
+msgid "File store"
+msgstr "Kho tệp"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__kind
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "File type"
+msgstr "Kiểu tệp"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.actions.client,name:minigate_attachment_storage_report.action_guide
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_guide
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__is_field
+msgid "Image or file field"
+msgstr "Hình hoặc tệp của phiếu"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__image
+msgid "Images"
+msgstr "Hình ảnh"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Larger than 5 MB"
+msgstr "Lớn hơn 5 MB"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.actions.act_window,name:minigate_attachment_storage_report.action_mg_attachment_storage_largest
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_mg_storage_largest
+msgid "Largest Files"
+msgstr "Tệp lớn nhất"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__mimetype
+msgid "Mime type"
+msgstr "Kiểu MIME"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__month
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Month"
+msgstr "Tháng"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__name
+msgid "Name"
+msgstr "Tên"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.actions.act_window,help:minigate_attachment_storage_report.action_mg_attachment_storage
+msgid "No file stored yet"
+msgstr "Chưa có tệp nào"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Not attached to a document"
+msgstr "Không gắn vào phiếu nào"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__office
+msgid "Office documents"
+msgstr "Tài liệu văn phòng"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_list
+msgid "Open document"
+msgstr "Mở phiếu"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__other
+msgid "Other"
+msgstr "Khác"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__shared
+msgid "Shared file"
+msgstr "Tệp dùng chung"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Shared files"
+msgstr "Tệp dùng chung"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__size_mb
+msgid "Size (MB)"
+msgstr "Dung lượng (MB)"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.ui.menu,name:minigate_attachment_storage_report.menu_mg_storage_report
+msgid "Storage Report"
+msgstr "Báo cáo dung lượng"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,field_description:minigate_attachment_storage_report.field_mg_attachment_storage__storage
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Stored in"
+msgstr "Nơi lưu"
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_search
+msgid "Stored in the database"
+msgstr "Lưu trong cơ sở dữ liệu"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__text
+msgid "Text and data"
+msgstr "Văn bản và dữ liệu"
+
+#. module: minigate_attachment_storage_report
+#. odoo-python
+#: code:addons/minigate_attachment_storage_report/models/attachment_storage.py:0
+msgid "The document of this file no longer exists."
+msgstr "Phiếu chứa tệp này không còn nữa."
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,help:minigate_attachment_storage_report.field_mg_attachment_storage__is_field
+msgid "The file belongs to a field of the document (a picture, a signature…), not to the chatter."
+msgstr "Tệp thuộc một ô của phiếu (hình, chữ ký…), không phải tệp gửi trong phần trao đổi."
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields,help:minigate_attachment_storage_report.field_mg_attachment_storage__shared
+msgid "The same stored file is used by several attachments."
+msgstr "Cùng một tệp đang gắn vào nhiều phiếu."
+
+#. module: minigate_attachment_storage_report
+#. odoo-python
+#: code:addons/minigate_attachment_storage_report/models/attachment_storage.py:0
+msgid "This file is not attached to a document."
+msgstr "Tệp này không gắn vào phiếu nào."
+
+#. module: minigate_attachment_storage_report
+#: model_terms:ir.ui.view,arch_db:minigate_attachment_storage_report.view_mg_attachment_storage_list
+msgid "Total"
+msgstr "Tổng"
+
+#. module: minigate_attachment_storage_report
+#: model:ir.model.fields.selection,name:minigate_attachment_storage_report.selection__mg_attachment_storage__kind__video
+msgid "Video"
+msgstr "Video"

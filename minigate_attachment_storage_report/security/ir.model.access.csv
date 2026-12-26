@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mg_attachment_storage_viewer,mg.attachment.storage viewer,model_mg_attachment_storage,group_mg_storage_viewer,1,0,0,0
