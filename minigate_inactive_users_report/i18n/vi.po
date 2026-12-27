@@ -1,0 +1,188 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_inactive_users_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 16:09+0000\n"
+"PO-Revision-Date: 2026-12-16 16:09+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_inactive_users_report
+#. odoo-python
+#: code:addons/minigate_inactive_users_report/models/inactive_user.py:0
+msgid "%(count)s users did not log in for %(days)s days or more. Check whether they still need their account (Settings › Users & Companies › Inactive Users)."
+msgstr "%(count)s người dùng không đăng nhập từ %(days)s ngày trở lên. Xem lại họ còn cần tài khoản không (Cài đặt › Người dùng & Công ty › Người dùng lâu không đăng nhập)."
+
+#. module: minigate_inactive_users_report
+#. odoo-python
+#: code:addons/minigate_inactive_users_report/models/inactive_user.py:0
+msgid "%(days)s days"
+msgstr "%(days)s ngày"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.res_config_settings_view_form
+msgid "<span> days</span>"
+msgstr "<span> ngày</span>"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.res_config_settings_view_form
+msgid "<span>Inactive after </span>"
+msgstr "<span>Tính là lâu không đăng nhập sau </span>"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__created_on
+msgid "Account created"
+msgstr "Ngày tạo tài khoản"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__company_id
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_search
+msgid "Company"
+msgstr "Công ty"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__days_since
+msgid "Days idle"
+msgstr "Số ngày không vào"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,help:minigate_inactive_users_report.field_mg_inactive_user__days_since
+msgid "Days since the last login, or since the account was created when the user never logged in."
+msgstr "Số ngày từ lần đăng nhập gần nhất, hoặc từ ngày tạo tài khoản nếu chưa đăng nhập lần nào."
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.res_config_settings_view_form
+msgid "Every week, administrators get a message in Odoo with the users who did not log in for this number of days. Nobody is locked out."
+msgstr "Mỗi tuần quản trị viên nhận một tin trong Odoo kèm danh sách người không đăng nhập quá số ngày này. Không khoá ai."
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.actions.act_window,help:minigate_inactive_users_report.action_mg_inactive_user
+msgid "Everybody logged in recently"
+msgstr "Mọi người đều mới đăng nhập"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_inactive_users_report
+#: model:ir.actions.act_window,name:minigate_inactive_users_report.action_mg_inactive_user
+#: model:ir.ui.menu,name:minigate_inactive_users_report.menu_mg_inactive_user
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.res_config_settings_view_form
+msgid "Inactive Users"
+msgstr "Người dùng lâu không đăng nhập"
+
+#. module: minigate_inactive_users_report
+#: model:ir.actions.client,name:minigate_inactive_users_report.action_guide
+#: model:ir.ui.menu,name:minigate_inactive_users_report.menu_guide
+msgid "Inactive Users Guide"
+msgstr "Hướng dẫn người dùng lâu không đăng nhập"
+
+#. module: minigate_inactive_users_report
+#: model:res.groups,name:minigate_inactive_users_report.group_mg_inactive_viewer
+msgid "Inactive Users: read the report"
+msgstr "Người dùng lâu không đăng nhập: xem báo cáo"
+
+#. module: minigate_inactive_users_report
+#: model:ir.actions.server,name:minigate_inactive_users_report.cron_remind_ir_actions_server
+msgid "Inactive Users: weekly reminder to administrators"
+msgstr "Người dùng lâu không đăng nhập: nhắc quản trị hằng tuần"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_res_config_settings__mg_inactive_days
+msgid "Inactive after (days)"
+msgstr "Tính là lâu không đăng nhập sau (ngày)"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_list
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_search
+msgid "Inactive users"
+msgstr "Người dùng lâu không đăng nhập"
+
+#. module: minigate_inactive_users_report
+#. odoo-python
+#: code:addons/minigate_inactive_users_report/models/inactive_user.py:0
+msgid "Inactive users: %(count)s"
+msgstr "Người dùng lâu không đăng nhập: %(count)s"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__last_login
+msgid "Last login"
+msgstr "Đăng nhập gần nhất"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__login
+msgid "Login"
+msgstr "Tên đăng nhập"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__name
+msgid "Name"
+msgstr "Tên"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__never
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_search
+msgid "Never logged in"
+msgstr "Chưa đăng nhập lần nào"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_search
+msgid "No login for 30+ days"
+msgstr "Không đăng nhập từ 30 ngày"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_search
+msgid "No login for 60+ days"
+msgstr "Không đăng nhập từ 60 ngày"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_search
+msgid "No login for 90+ days"
+msgstr "Không đăng nhập từ 90 ngày"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.view_mg_inactive_user_list
+msgid "Open user"
+msgstr "Mở người dùng"
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_mg_inactive_user__user_id
+msgid "User"
+msgstr "Người dùng"
+
+#. module: minigate_inactive_users_report
+#: model_terms:ir.actions.act_window,help:minigate_inactive_users_report.action_mg_inactive_user
+msgid "Users who did not log in for a long time appear here, the longest first."
+msgstr "Người dùng lâu không đăng nhập hiện ở đây, ai lâu nhất đứng đầu."
+
+#. module: minigate_inactive_users_report
+#: model:ir.model.fields,field_description:minigate_inactive_users_report.field_res_config_settings__mg_inactive_remind
+#: model_terms:ir.ui.view,arch_db:minigate_inactive_users_report.res_config_settings_view_form
+msgid "Weekly reminder to administrators"
+msgstr "Nhắc quản trị hằng tuần"
+
+#. module: minigate_inactive_users_report
+#. odoo-python
+#: code:addons/minigate_inactive_users_report/models/inactive_user.py:0
+msgid "never logged in"
+msgstr "chưa đăng nhập lần nào"
+
+#. module: minigate_inactive_users_report
+#. odoo-python
+#: code:addons/minigate_inactive_users_report/models/inactive_user.py:0
+msgid "…and %(more)s more."
+msgstr "…và %(more)s người nữa."

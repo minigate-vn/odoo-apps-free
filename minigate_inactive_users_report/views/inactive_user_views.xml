@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mg_inactive_user_list" model="ir.ui.view">
+        <field name="name">mg.inactive.user.list</field>
+        <field name="model">mg.inactive.user</field>
+        <field name="arch" type="xml">
+            <tree string="Inactive users" create="0" edit="0" delete="0"
+                  decoration-danger="days_since &gt;= 90" decoration-warning="days_since &gt;= 30 and days_since &lt; 90">
+                <field name="name"/>
+                <field name="login"/>
+                <field name="company_id" optional="show" groups="base.group_multi_company"/>
+                <field name="last_login"/>
+                <field name="never" optional="show"/>
+                <field name="days_since"/>
+                <field name="created_on" optional="hide"/>
+                <field name="user_id" column_invisible="1"/>
+                <button name="action_open_user" type="object" string="Open user"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_mg_inactive_user_search" model="ir.ui.view">
+        <field name="name">mg.inactive.user.search</field>
+        <field name="model">mg.inactive.user</field>
+        <field name="arch" type="xml">
+            <search string="Inactive users">
+                <field name="name"/>
+                <field name="login"/>
+                <filter name="d30" string="No login for 30+ days" domain="[('days_since', '&gt;=', 30)]"/>
+                <filter name="d60" string="No login for 60+ days" domain="[('days_since', '&gt;=', 60)]"/>
+                <filter name="d90" string="No login for 90+ days" domain="[('days_since', '&gt;=', 90)]"/>
+                <separator/>
+                <filter name="never" string="Never logged in" domain="[('never', '=', True)]"/>
+                <group>
+                    <filter name="by_company" string="Company" context="{'group_by': 'company_id'}" groups="base.group_multi_company"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_mg_inactive_user" model="ir.actions.act_window">
+        <field name="name">Inactive Users</field>
+        <field name="res_model">mg.inactive.user</field>
+        <field name="view_mode">tree</field>
+        <field name="search_view_id" ref="view_mg_inactive_user_search"/>
+        <field name="context">{'search_default_d30': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Everybody logged in recently</p>
+            <p>Users who did not log in for a long time appear here, the longest first.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_mg_inactive_user" name="Inactive Users" parent="base.menu_users"
+              action="action_mg_inactive_user" sequence="40" groups="group_mg_inactive_viewer"/>
+</odoo>
