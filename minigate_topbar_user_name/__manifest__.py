@@ -2,7 +2,7 @@
     "name": "Show User Name in Top Bar",
     "summary": "Always show the name of the logged-in user next to the avatar in the top bar. "
                "See at once which account you are working with.",
-    "version": "17.0.1.1.0",
+    "version": "17.0.1.1.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
