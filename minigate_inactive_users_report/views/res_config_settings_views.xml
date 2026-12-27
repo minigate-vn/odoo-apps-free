@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.minigate.inactive.users</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="93"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Inactive Users" string="Inactive Users" name="minigate_inactive_users_report" groups="base.group_system">
+                    <block title="Inactive Users">
+                        <setting id="mg_inactive_users" string="Weekly reminder to administrators"
+                                 help="Every week, administrators get a message in Odoo with the users who did not log in for this number of days. Nobody is locked out.">
+                            <field name="mg_inactive_remind"/>
+                            <div class="mt-2">
+                                <span>Inactive after </span>
+                                <field name="mg_inactive_days" class="oe_inline" style="width: 4rem"/>
+                                <span> days</span>
+                            </div>
+                            <div class="mt-1">
+                                <button name="%(action_mg_inactive_user)d" type="action" string="Inactive Users" class="btn-link ps-0"/>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
