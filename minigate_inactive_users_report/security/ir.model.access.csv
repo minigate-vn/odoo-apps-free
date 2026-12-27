@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mg_inactive_user_viewer,mg.inactive.user viewer,model_mg_inactive_user,group_mg_inactive_viewer,1,0,0,0
