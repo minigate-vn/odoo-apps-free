@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_mg_inactive_user_viewer,mg.inactive.user viewer,mg.inactive.user,group_mg_inactive_viewer,r,
