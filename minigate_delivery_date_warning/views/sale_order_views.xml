@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_mg_delivery_warning" model="ir.ui.view">
+        <field name="name">sale.order.form.minigate.delivery.warning</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form/header" position="after">
+                <field name="mg_delivery_offday" invisible="1"/>
+                <field name="mg_delivery_next_day" invisible="1"/>
+                <div class="alert alert-warning mb-0 d-flex align-items-center gap-3 o_mg_delivery_alert" role="alert"
+                     invisible="not mg_delivery_offday">
+                    <span><i class="fa fa-calendar-times-o me-1" title="Day off"/><field name="mg_delivery_warning_text" class="d-inline"/></span>
+                    <button name="action_mg_delivery_next_day" type="object" class="btn btn-sm btn-secondary ms-auto"
+                            string="Move to next working day" invisible="not mg_delivery_next_day or state in ('done', 'cancel')"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
