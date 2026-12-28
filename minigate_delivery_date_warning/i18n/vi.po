@@ -1,0 +1,98 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_delivery_date_warning
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 16:36+0000\n"
+"PO-Revision-Date: 2026-12-16 16:36+0000\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: \n"
+
+#. module: minigate_delivery_date_warning
+#: model_terms:ir.ui.view,arch_db:minigate_delivery_date_warning.view_order_form_mg_delivery_warning
+msgid "<i class=\"fa fa-calendar-times-o me-1\" title=\"Day off\"/>"
+msgstr "<i class=\"fa fa-calendar-times-o me-1\" title=\"Ngày nghỉ\"/>"
+
+#. module: minigate_delivery_date_warning
+#: model_terms:ir.ui.view,arch_db:minigate_delivery_date_warning.res_config_settings_view_form_mg_delivery_warning
+msgid "<span>Working hours and public holidays: </span>"
+msgstr "<span>Giờ làm việc và ngày lễ: </span>"
+
+#. module: minigate_delivery_date_warning
+#: model:ir.actions.client,name:minigate_delivery_date_warning.action_guide
+#: model:ir.ui.menu,name:minigate_delivery_date_warning.menu_guide
+msgid "Delivery Date Warning Guide"
+msgstr "Hướng dẫn cảnh báo ngày giao"
+
+#. module: minigate_delivery_date_warning
+#: model_terms:ir.ui.view,arch_db:minigate_delivery_date_warning.res_config_settings_view_form_mg_delivery_warning
+msgid "Delivery date on a day off"
+msgstr "Ngày giao rơi vào ngày nghỉ"
+
+#. module: minigate_delivery_date_warning
+#: model:ir.model.fields,field_description:minigate_delivery_date_warning.field_sale_order__mg_delivery_offday
+msgid "Delivery on a day off"
+msgstr "Giao vào ngày nghỉ"
+
+#. module: minigate_delivery_date_warning
+#: model:ir.model.fields,field_description:minigate_delivery_date_warning.field_sale_order__mg_delivery_warning_text
+msgid "Delivery warning"
+msgstr "Cảnh báo ngày giao"
+
+#. module: minigate_delivery_date_warning
+#: model_terms:ir.ui.view,arch_db:minigate_delivery_date_warning.view_order_form_mg_delivery_warning
+msgid "Move to next working day"
+msgstr "Dời sang ngày làm việc kế tiếp"
+
+#. module: minigate_delivery_date_warning
+#: model:ir.model.fields,field_description:minigate_delivery_date_warning.field_sale_order__mg_delivery_next_day
+msgid "Next working day"
+msgstr "Ngày làm việc kế tiếp"
+
+#. module: minigate_delivery_date_warning
+#. odoo-python
+#: code:addons/minigate_delivery_date_warning/models/sale_order.py:0
+msgid "Next working day: %(day)s."
+msgstr "Ngày làm việc kế tiếp: %(day)s."
+
+#. module: minigate_delivery_date_warning
+#. odoo-python
+#: code:addons/minigate_delivery_date_warning/models/res_config_settings.py:0
+#: model_terms:ir.ui.view,arch_db:minigate_delivery_date_warning.res_config_settings_view_form_mg_delivery_warning
+msgid "Public holidays"
+msgstr "Ngày lễ"
+
+#. module: minigate_delivery_date_warning
+#: model:ir.model.fields,help:minigate_delivery_date_warning.field_res_company__mg_delivery_warning
+#: model:ir.model.fields,help:minigate_delivery_date_warning.field_res_config_settings__mg_delivery_warning
+msgid "Show a warning on sales orders whose delivery date falls on a week-end or a public holiday of the company working hours."
+msgstr "Hiện cảnh báo trên đơn bán khi ngày giao rơi vào cuối tuần hoặc ngày lễ theo giờ làm việc của công ty."
+
+#. module: minigate_delivery_date_warning
+#. odoo-python
+#: code:addons/minigate_delivery_date_warning/models/sale_order.py:0
+msgid "The delivery date, %(day)s, is not a working day (week-end or public holiday)."
+msgstr "Ngày giao hàng, %(day)s, không phải ngày làm việc (cuối tuần hoặc ngày lễ)."
+
+#. module: minigate_delivery_date_warning
+#: model_terms:ir.ui.view,arch_db:minigate_delivery_date_warning.res_config_settings_view_form_mg_delivery_warning
+msgid "Warn on the sales order when the delivery date falls on a week-end or a public holiday of the company working hours, and suggest the next working day."
+msgstr "Cảnh báo trên đơn bán khi ngày giao rơi vào cuối tuần hoặc ngày lễ theo giờ làm việc của công ty, và gợi ý ngày làm việc kế tiếp."
+
+#. module: minigate_delivery_date_warning
+#: model:ir.model.fields,field_description:minigate_delivery_date_warning.field_res_company__mg_delivery_warning
+#: model:ir.model.fields,field_description:minigate_delivery_date_warning.field_res_config_settings__mg_delivery_warning
+msgid "Warn when the delivery date is a day off"
+msgstr "Cảnh báo khi ngày giao là ngày nghỉ"
+
+#. module: minigate_delivery_date_warning
+#: model:ir.model.fields,field_description:minigate_delivery_date_warning.field_res_config_settings__mg_delivery_calendar_id
+msgid "Working hours used"
+msgstr "Giờ làm việc đang dùng"
