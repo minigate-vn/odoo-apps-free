@@ -16,7 +16,7 @@ as usual.
 * Administrators can switch it off, or skip chosen models, in Settings.
 * Does not change your data and adds no database tables.
 """,
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
