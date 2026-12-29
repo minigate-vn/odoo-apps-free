@@ -16,7 +16,7 @@ for example 09/12/2026 for Vietnamese or British English, 12/09/2026 for America
 * The hover text of a message (Odoo 17 to 20).
 * One switch in Settings; nothing is changed in the database.
 """,
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Productivity",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
