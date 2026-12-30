@@ -1,0 +1,568 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_vat_lookup
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 15:14+0000\n"
+"PO-Revision-Date: 2026-12-05 15:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid ""
+"12-digit numbers are personal identification numbers of people and household"
+" businesses. This app only looks up companies, so this number is not looked "
+"up. Type the details by hand."
+msgstr ""
+"الأرقام المكونة من 12 خانة هي أرقام تعريف شخصية للأفراد والمشاريع الأسرية. "
+"يبحث هذا التطبيق عن الشركات فقط، لذلك لا يُبحث عن هذا الرقم. اكتب التفاصيل "
+"يدويا."
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid ""
+"<strong>Required credit.</strong> The licence of this register asks you to "
+"show this text, word for word, wherever you use its data (for example on "
+"documents or pages built from it):"
+msgstr ""
+"<strong>الإشادة المطلوبة.</strong> ترخيص هذا السجل يطلب منك عرض هذا النص "
+"حرفيا حيثما تستخدم بياناته (مثلا في المستندات أو الصفحات المبنية عليه):"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_minigate_vat_lookup_source__test_number
+msgid "A public tax ID used by the Test button."
+msgstr "المعرف الضريبي العام الذي يستخدمه زر الاختبار."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__url
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Address"
+msgstr "العنوان"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_au_abr
+msgid "Australia"
+msgstr "أستراليا"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_au_abr
+msgid "Australia – ABN Lookup (Australian Business Register)"
+msgstr "أستراليا – البحث في ABN (سجل الأعمال الأسترالي)"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_eu_vies
+msgid ""
+"Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, "
+"Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, "
+"Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, "
+"Slovakia, Slovenia, Spain, Sweden, Northern Ireland (XI)"
+msgstr ""
+"النمسا، بلجيكا، بلغاريا، كرواتيا، قبرص، التشيك، الدنمارك، إستونيا، فنلندا، "
+"فرنسا، ألمانيا، اليونان، المجر، أيرلندا، إيطاليا، لاتفيا، ليتوانيا، "
+"لوكسمبورغ، مالطا، هولندا، بولندا، البرتغال، رومانيا، سلوفاكيا، سلوفينيا، "
+"إسبانيا، السويد، أيرلندا الشمالية (XI)"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__code
+msgid "Code"
+msgstr "رمز"
+
+#. module: minigate_vat_lookup
+#: model:ir.model,name:minigate_vat_lookup.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Contact «%s» already uses this email/phone."
+msgstr "جهة الاتصال «%s» تستخدم هذا البريد/الهاتف بالفعل."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid ""
+"Could not look up tax code %s (no data, no key for this country, or no "
+"internet connection)."
+msgstr ""
+"تعذر البحث عن الرمز الضريبي %s (لا توجد بيانات، أو لا يوجد مفتاح لهذه "
+"الدولة، أو لا يوجد اتصال بالإنترنت)."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__countries
+msgid "Countries"
+msgstr "الدول"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_partner__mg_vat_key
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_users__mg_vat_key
+msgid ""
+"Country + tax ID without spaces, used to find duplicates (e.g. "
+"VN:0319717320, BE:0477472701)."
+msgstr ""
+"الدولة + المعرف الضريبي بدون مسافات، ويُستخدم للبحث عن التكرارات (مثال: "
+"VN:0319717320، BE:0477472701)."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__display_name
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_eu_vies
+msgid "European Union – VIES (European Commission)"
+msgstr "الاتحاد الأوروبي – VIES (المفوضية الأوروبية)"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_partner_form_vn_vat_lookup
+msgid ""
+"Fill company name, address and status from the official register (overwrites"
+" name and address)"
+msgstr ""
+"املأ اسم الشركة والعنوان والحالة من السجل الرسمي (يستبدل الاسم والعنوان)"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "Fill in a test number first."
+msgstr "أدخل رقم اختبار أولا."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__fills_address
+msgid "Fills Address"
+msgstr "يملأ العنوان"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__fills_name
+msgid "Fills Name"
+msgstr "يملأ الاسم"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_au_abr
+msgid ""
+"Free GUID from abr.business.gov.au. Gives the name, state and postcode (no "
+"street). If the register withdraws a record, delete it from your contacts."
+msgstr ""
+"معرف GUID مجاني من abr.business.gov.au. يعطي الاسم والولاية والرمز البريدي "
+"(بدون الشارع). إذا سحب السجل الرسمي قيدا ما، فاحذفه من جهات الاتصال لديك."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_jp_nta
+msgid ""
+"Free application ID from the National Tax Agency (2–4 weeks). The ID is "
+"yours: do not share it. Article 6 of the Web-API terms asks you to show the "
+"sentence below in Japanese."
+msgstr ""
+"معرّف تطبيق مجاني من الوكالة الوطنية للضرائب (من 2 إلى 4 أسابيع). المعرّف "
+"خاص بك: لا تشاركه. تطلب المادة 6 من شروط Web-API أن تعرض الجملة أدناه "
+"باليابانية."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_vn_casso
+msgid ""
+"Private service, not a tax authority. Free key at open.casso.vn (quota per "
+"app). Read Casso's terms before you enter a key. Replaces the free VietQR "
+"service."
+msgstr ""
+"خدمة خاصة، وليست هيئة ضريبية. مفتاح مجاني من open.casso.vn (حصة لكل تطبيق). "
+"اقرأ شروط Casso قبل إدخال مفتاح. تحل محل خدمة VietQR المجانية."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_gb_hmrc
+msgid ""
+"Free. Register an application on the HMRC Developer Hub (takes about 2 "
+"weeks)."
+msgstr "مجاني. سجّل تطبيقًا في HMRC Developer Hub (يستغرق نحو 2 أسبوع)."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__id
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "It works"
+msgstr "يعمل"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_jp_nta
+msgid "Japan"
+msgstr "اليابان"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_jp_nta
+msgid "Japan – National Tax Agency corporate number"
+msgstr "اليابان – رقم الشركة لدى الوكالة الوطنية للضرائب"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Key"
+msgstr "المفتاح"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key1
+msgid "Key 1"
+msgstr "المفتاح 1"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "Key 1:"
+msgstr "المفتاح 1:"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key2
+msgid "Key 2"
+msgstr "المفتاح 2"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key1_label
+msgid "Key1 Label"
+msgstr "تسمية المفتاح 1"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__key2_label
+msgid "Key2 Label"
+msgstr "تسمية المفتاح 2"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_vn_vietqr
+msgid ""
+"Legacy free service, off by default: it may stop at any time. Use a Casso "
+"key instead."
+msgstr ""
+"خدمة مجانية قديمة، وهي معطلة افتراضيًا: قد تتوقف في أي وقت. استخدم مفتاح "
+"Casso بدلًا من ذلك."
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_partner_form_vn_vat_lookup
+msgid "Look up tax ID"
+msgstr "البحث عن المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Name"
+msgstr "الاسم"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__needs_key
+msgid "Needs Your Own Key"
+msgstr "يحتاج إلى مفتاحك الخاص"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_ch_uid
+msgid ""
+"No key. At most 20 look-ups a minute. Off by default: we could not find "
+"terms of use for this web service. Read the terms of the Federal Statistical"
+" Office before you switch it on."
+msgstr ""
+"لا يلزم مفتاح. 20 عملية بحث في الدقيقة كحد أقصى. معطلة افتراضيًا: لم نجد "
+"شروط استخدام لهذه الخدمة الإلكترونية. اقرأ شروط المكتب الاتحادي للإحصاء قبل "
+"تفعيلها."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_eu_vies
+msgid ""
+"No key. Checks the VAT number; name and address only where the country "
+"shares them (not Germany, Spain and a few others)."
+msgstr ""
+"لا يلزم مفتاح. يتحقق من رقم ضريبة القيمة المضافة. الاسم والعنوان فقط حيث "
+"تشاركهما الدولة (لا تشاركهما ألمانيا وإسبانيا وبعض الدول الأخرى)."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_tw_gcis
+msgid ""
+"No key. Companies only (sole proprietorships are not in this register); the "
+"name of the representative is never copied. Open Government Data License "
+"1.0: show the credit below, otherwise the licence is void."
+msgstr ""
+"لا يلزم مفتاح. الشركات فقط (المؤسسات الفردية غير مسجلة في هذا السجل)؛ لا يتم"
+" نسخ اسم الممثل أبدًا. ترخيص Open Government Data License 1.0: اعرض الإشادة "
+"أدناه، وإلا يصبح الترخيص باطلًا."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,note:minigate_vat_lookup.source_no_brreg
+msgid ""
+"No key. Open data under the Norwegian licence for Open Government data (NLOD"
+" 2.0): show the credit below. Sole proprietorships carry the owner's name: "
+"use them only on the contact card, never for marketing lists."
+msgstr ""
+"لا يلزم مفتاح. بيانات مفتوحة بموجب الترخيص النرويجي للبيانات الحكومية "
+"المفتوحة (NLOD 2.0): اعرض الإشادة أدناه. تحمل المؤسسات الفردية اسم المالك: "
+"استخدمها في بطاقة الاتصال فقط، ولا تستخدمها أبدًا في قوائم التسويق."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_no_brreg
+msgid "Norway"
+msgstr "النرويج"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_no_brreg
+msgid "Norway – Brønnøysund Register Centre"
+msgstr "النرويج – مركز تسجيل برونيسوند"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__note
+msgid "Note"
+msgstr "الملاحظات"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_minigate_vat_lookup_source__url
+msgid ""
+"Only for sources whose address can change. Leave empty to use the default."
+msgstr ""
+"لمصادر يمكن أن يتغير عنوانها فقط. اتركه فارغًا لاستخدام الإعداد الافتراضي."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Possible duplicate"
+msgstr "احتمال وجود تكرار"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__name
+msgid "Register"
+msgstr "السجل"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__attribution
+msgid "Required Credit"
+msgstr "الإشادة المطلوبة"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_minigate_vat_lookup_source__attribution
+msgid ""
+"Sentence the register's licence or terms ask you to show wherever its data "
+"is used, word for word."
+msgstr ""
+"الجملة التي يطلب ترخيص السجل أو شروطه عرضها أينما استُخدمت بياناته، كما هي "
+"حرفيًا."
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__sequence
+msgid "Sequence"
+msgstr "تسلسل"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_partner__vn_vat_status
+#: model:ir.model.fields,help:minigate_vat_lookup.field_res_users__vn_vat_status
+msgid ""
+"Status returned by the official register (e.g. active, valid VAT number)."
+msgstr ""
+"الحالة التي يعيدها السجل الرسمي (مثل: نشط، رقم ضريبة قيمة مضافة صالح)."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_ch_uid
+msgid "Switzerland"
+msgstr "سويسرا"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_ch_uid
+msgid "Switzerland – UID register (Federal Statistical Office)"
+msgstr "سويسرا – سجل المعرف الاقتصادي (UID) (المكتب الاتحادي للإحصاء)"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_tw_gcis
+msgid "Taiwan"
+msgstr "تايوان"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_tw_gcis
+msgid "Taiwan – company register (Ministry of Economic Affairs)"
+msgstr "تايوان – سجل الشركات (وزارة الشؤون الاقتصادية)"
+
+#. module: minigate_vat_lookup
+#: model:ir.actions.client,name:minigate_vat_lookup.action_guide
+#: model:ir.ui.menu,name:minigate_vat_lookup.menu_guide
+msgid "Tax Code Guide"
+msgstr "دليل رمز الضريبة"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__vn_vat_checked_on
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_users__vn_vat_checked_on
+msgid "Tax ID Checked On"
+msgstr "تاريخ فحص المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__mg_vat_key
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_users__mg_vat_key
+msgid "Tax ID Key"
+msgstr "مفتاح المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#: model:ir.model,name:minigate_vat_lookup.model_minigate_vat_lookup_source
+msgid "Tax ID Lookup Source"
+msgstr "مصدر البحث عن المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "Tax ID Source"
+msgstr "مصدر المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#: model:ir.actions.act_window,name:minigate_vat_lookup.action_vat_lookup_source
+#: model:ir.ui.menu,name:minigate_vat_lookup.menu_vat_lookup_source
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_list
+msgid "Tax ID Sources"
+msgstr "مصادر المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#: model:res.groups,name:minigate_vat_lookup.group_vat_source_manager
+msgid "Tax ID Sources: manage keys"
+msgstr "مصادر المعرف الضريبي: إدارة المفاتيح"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_partner__vn_vat_status
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_res_users__vn_vat_status
+msgid "Tax ID Status"
+msgstr "حالة المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax code %(vat)s already exists on «%(name)s»."
+msgstr "رمز الضريبة %(vat)s موجود بالفعل على «%(name)s»."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid ""
+"Tax code %(vat)s already exists on «%(name)s». Open that contact instead of "
+"creating a new one."
+msgstr ""
+"رمز الضريبة %(vat)s موجود بالفعل على «%(name)s». افتح جهة الاتصال تلك بدلًا "
+"من إنشاء واحدة جديدة."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax code already exists"
+msgstr "رمز الضريبة موجود بالفعل"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "Test"
+msgstr "اختبار"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__test_number
+msgid "Test Number"
+msgstr "رقم الاختبار"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "The source answered, but does not know this number."
+msgstr "ردّ المصدر، لكنه لا يعرف هذا الرقم."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "The source did not answer: %s"
+msgstr "لم يردّ المصدر: %s"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/vat_lookup_source.py:0
+msgid "The test number does not belong to this source."
+msgstr "رقم الاختبار لا يتبع لهذا المصدر."
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid ""
+"This tax ID cannot be looked up: the country is not supported or the number "
+"has the wrong length. See Contacts > Configuration > Tax ID Sources."
+msgstr ""
+"لا يمكن البحث عن هذا المعرف الضريبي: الدولة غير مدعومة أو طول الرقم غير "
+"صحيح. راجع جهات الاتصال > الإعدادات > مصادر المعرف الضريبي."
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_gb_hmrc
+msgid "United Kingdom"
+msgstr "المملكة المتحدة"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_gb_hmrc
+msgid "United Kingdom – HMRC Check a UK VAT number"
+msgstr ""
+"المملكة المتحدة – التحقق من رقم ضريبة القيمة المضافة في المملكة المتحدة "
+"(HMRC)"
+
+#. module: minigate_vat_lookup
+#: model:ir.model.fields,field_description:minigate_vat_lookup.field_minigate_vat_lookup_source__enabled
+msgid "Use"
+msgstr "استخدم"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_vn_casso
+#: model:minigate.vat.lookup.source,countries:minigate_vat_lookup.source_vn_vietqr
+msgid "Vietnam"
+msgstr "فيتنام"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_vn_casso
+msgid "Vietnam - Casso Open Platform (private service)"
+msgstr "فيتنام - Casso Open Platform (خدمة خاصة)"
+
+#. module: minigate_vat_lookup
+#: model:minigate.vat.lookup.source,name:minigate_vat_lookup.source_vn_vietqr
+msgid "Vietnam – VietQR (legacy, may stop at any time)"
+msgstr "فيتنام – VietQR (قديمة، قد تتوقف في أي وقت)"
+
+#. module: minigate_vat_lookup
+#: model_terms:ir.ui.view,arch_db:minigate_vat_lookup.view_vat_lookup_source_form
+msgid "· Key 2:"
+msgstr "· المفتاح 2:"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid "Tax ID not looked up"
+msgstr "لم يتم البحث عن المعرف الضريبي"
+
+#. module: minigate_vat_lookup
+#. odoo-python
+#: code:addons/minigate_vat_lookup/models/res_partner.py:0
+msgid ""
+"The lookup service did not answer. You can go on filling in the form. To try"
+" again, type a name and click «Look up tax ID»."
+msgstr ""
+"خدمة البحث لم ترد. يمكنك متابعة تعبئة النموذج. للمحاولة مرة أخرى، اكتب اسمًا"
+" ثم انقر على «البحث عن المعرف الضريبي»."
