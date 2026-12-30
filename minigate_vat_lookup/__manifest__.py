@@ -27,7 +27,7 @@ internet; when a register is down you can still type by hand.
 
 A step-by-step guide (English / Vietnamese) is inside the app: Contacts > Tax Code Guide.
 """,
-    "version": "19.0.1.4.1",
+    "version": "19.0.1.4.2",
     "category": "Sales/CRM",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
