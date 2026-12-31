@@ -16,7 +16,7 @@ when to use it, what paper to bring or how many days before they must ask. They 
   which working schedule and why** (public holiday, other approved time off, or days off of the schedule),
   instead of only "not supposed to work during that period".
 """,
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Human Resources/Time Off",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
