@@ -72,14 +72,14 @@ msgid "Created on"
 msgstr ""
 
 #. module: minigate_leave_type_description
-#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_work_entry_type__mg_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__mg_description
 #: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_type_view_form
 msgid "Detailed Description"
 msgstr ""
 
 #. module: minigate_leave_type_description
 #: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave__display_name
-#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_work_entry_type__display_name
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__display_name
 #: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__display_name
 #: model:ir.model.fields,field_description:minigate_leave_type_description.field_res_company__display_name
 msgid "Display Name"
@@ -111,7 +111,7 @@ msgstr ""
 
 #. module: minigate_leave_type_description
 #: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave__id
-#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_work_entry_type__id
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__id
 #: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__id
 #: model:ir.model.fields,field_description:minigate_leave_type_description.field_res_company__id
 msgid "ID"
@@ -221,7 +221,7 @@ msgstr ""
 
 #. module: minigate_leave_type_description
 #: model:ir.model.fields,help:minigate_leave_type_description.field_hr_leave__mg_type_description
-#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_work_entry_type__mg_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_leave_type__mg_description
 msgid ""
 "When to use this type, papers to bring, how many days before to ask... Shown"
 " on the time off request when this type is chosen, and on the Time Off Rules"

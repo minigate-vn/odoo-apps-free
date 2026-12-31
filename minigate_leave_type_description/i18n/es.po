@@ -1,0 +1,307 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_leave_type_description
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"PO-Revision-Date: 2026-12-14 17:58+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: minigate_leave_type_description
+#: model:ir.module.module,description:base.module_minigate_leave_type_description
+msgid ""
+"\n"
+"Leave Type Description\n"
+"======================\n"
+"Employees see only the name of a time off type (\"Paid Time Off\", \"Sick Time Off\", \"Unpaid\") and do not know\n"
+"when to use it, what paper to bring or how many days before they must ask. They ask HR again or pick the wrong type.\n"
+"\n"
+"* HR writes a **description** for each time off type (bold, lists, links; translatable).\n"
+"* The employee creates a request, chooses the type: the description is **shown on the request** at once.\n"
+"* Menu **Time Off > Time Off Rules**: the company's general instructions and every time off type with its\n"
+"  description on one page, for every employee. Time Off managers edit the general instructions there.\n"
+"* When a request cannot be approved because it has no working day, the message says **who, which dates,\n"
+"  which working schedule and why** (public holiday, other approved time off, or days off of the schedule),\n"
+"  instead of only \"not supposed to work during that period\".\n"
+msgstr ""
+"\n"
+"Leave Type Description\n"
+"======================\n"
+"Los empleados solo ven el nombre de un tipo de ausencia (\"Ausencia retribuida\", \"Ausencia por enfermedad\", \"Sin sueldo\") y no saben\n"
+"cuándo usarlo, qué documentos traer ni con cuántos días de antelación deben pedirlo. Vuelven a preguntar a RRHH o eligen el tipo equivocado.\n"
+"\n"
+"* RRHH escribe una **descripción** para cada tipo de ausencia (negrita, listas, enlaces; traducible).\n"
+"* El empleado crea una solicitud y elige el tipo: la descripción se **muestra en la solicitud** de inmediato.\n"
+"* Menú **Ausencias > Reglas de ausencias**: las instrucciones generales de la compañía y cada tipo de ausencia con su\n"
+"  descripción en una sola página, para todos los empleados. Los gestores de ausencias editan allí las instrucciones generales.\n"
+"* Cuando una solicitud no se puede aprobar porque no tiene ningún día laborable, el mensaje indica **quién, qué fechas,\n"
+"  qué horario de trabajo y por qué** (festivo, otra ausencia aprobada o días libres del horario),\n"
+"  en lugar de solo \"no se supone que trabaje durante ese periodo\".\n"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave__mg_type_description
+msgid "About this type"
+msgstr "Sobre este tipo"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Approval: %s"
+msgstr "Aprobación: %s"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__can_edit
+msgid "Can Edit"
+msgstr "Puede editar"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "Change the dates of the request, or refuse it."
+msgstr "Cambie las fechas de la solicitud o rechácela."
+
+#. module: minigate_leave_type_description
+#: model:ir.model,name:minigate_leave_type_description.model_res_company
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__mg_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_type_view_form
+msgid "Detailed Description"
+msgstr "Descripción detallada"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave__display_name
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__display_name
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__display_name
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__instructions
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "General instructions"
+msgstr "Instrucciones generales"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_res_company__mg_leave_guide
+msgid "General instructions shown at the top of the Time Off Rules page."
+msgstr ""
+"Instrucciones generales que se muestran en la parte superior de la página "
+"Reglas de ausencias."
+
+#. module: minigate_leave_type_description
+#: model:ir.actions.client,name:minigate_leave_type_description.action_guide
+#: model:ir.ui.menu,name:minigate_leave_type_description.menu_guide
+msgid "Guide"
+msgstr "Guía"
+
+#. module: minigate_leave_type_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid ""
+"How to ask for time off in our company: who approves, how many days before, "
+"what to do when you are sick..."
+msgstr ""
+"Cómo pedir una ausencia en nuestra compañía: quién aprueba, con cuántos días"
+" de antelación, qué hacer cuando está enfermo..."
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave__id
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_hr_leave_type__id
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__id
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: minigate_leave_type_description
+#: model:ir.module.module,shortdesc:base.module_minigate_leave_type_description
+msgid "Leave Type Description"
+msgstr "Leave Type Description"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Needs allocated days"
+msgstr "Necesita días asignados"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "No allocation needed"
+msgstr "No necesita asignación"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid ""
+"No time off type has a description yet. Time Off managers write it in the "
+"time off type, in Detailed Description."
+msgstr ""
+"Ningún tipo de ausencia tiene todavía una descripción. Los gestores de "
+"ausencias la escriben en el tipo de ausencia, en Descripción detallada."
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Only Time Off managers can change the general instructions."
+msgstr ""
+"Solo los gestores de ausencias pueden cambiar las instrucciones generales."
+
+#. module: minigate_leave_type_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "Save instructions"
+msgstr "Guardar instrucciones"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Taken in: %s"
+msgstr "Disfrutado en: %s"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid ""
+"These time off requests cannot be approved because they do not contain any "
+"working day:"
+msgstr ""
+"Estas solicitudes de ausencia no se pueden aprobar porque no contienen "
+"ningún día laborable:"
+
+#. module: minigate_leave_type_description
+#: model:ir.model,name:minigate_leave_type_description.model_hr_leave
+msgid "Time Off"
+msgstr "Ausencias"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_res_company__mg_leave_guide
+msgid "Time Off Instructions"
+msgstr "Instrucciones de ausencias"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+#: model:ir.actions.server,name:minigate_leave_type_description.action_leave_guide
+#: model:ir.model,name:minigate_leave_type_description.model_minigate_leave_guide
+#: model:ir.ui.menu,name:minigate_leave_type_description.menu_leave_guide
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "Time Off Rules"
+msgstr "Reglas de ausencias"
+
+#. module: minigate_leave_type_description
+#: model:ir.model,name:minigate_leave_type_description.model_hr_work_entry_type
+msgid "Time Type"
+msgstr "Tipo de tiempo"
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,field_description:minigate_leave_type_description.field_minigate_leave_guide__types_html
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_guide_view_form
+msgid "Time off types"
+msgstr "Tipos de ausencia"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/leave_guide.py:0
+msgid "Time off types without a description are not listed."
+msgstr "Los tipos de ausencia sin descripción no se muestran en la lista."
+
+#. module: minigate_leave_type_description
+#: model_terms:ir.ui.view,arch_db:minigate_leave_type_description.leave_type_view_form
+msgid "When to use this type, papers to bring, how many days before to ask..."
+msgstr ""
+"Cuándo usar este tipo, documentos que traer, con cuántos días de antelación "
+"pedirlo..."
+
+#. module: minigate_leave_type_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_leave__mg_type_description
+#: model:ir.model.fields,help:minigate_leave_type_description.field_hr_leave_type__mg_description
+msgid ""
+"When to use this type, papers to bring, how many days before to ask... Shown"
+" on the time off request when this type is chosen, and on the Time Off Rules"
+" page."
+msgstr ""
+"Cuándo usar este tipo, documentos que traer, con cuántos días de antelación "
+"pedirlo... Se muestra en la solicitud de ausencia cuando se elige este tipo,"
+" y en la página Reglas de ausencias."
+
+#. module: minigate_leave_type_description
+#: model:ir.module.module,summary:base.module_minigate_leave_type_description
+msgid ""
+"Write a description for each time off type, show it on the request as soon "
+"as the type is chosen, a Time Off Rules page for every employee, and a clear"
+" message when a request cannot be approved."
+msgstr ""
+"Escriba una descripción para cada tipo de ausencia, muéstrela en la "
+"solicitud en cuanto se elija el tipo, una página Reglas de ausencias para "
+"cada empleado, y un mensaje claro cuando una solicitud no se pueda aprobar."
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "no name"
+msgstr "sin nombre"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "none"
+msgstr "ninguno"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "other approved time off «%(name)s» (%(start)s – %(stop)s)"
+msgstr "otra ausencia aprobada «%(name)s» (%(start)s – %(stop)s)"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "public holiday «%(name)s» (%(start)s – %(stop)s)"
+msgstr "día festivo «%(name)s» (%(start)s – %(stop)s)"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid "these days are days off in the working schedule (%(days)s)"
+msgstr "estos días son días libres en el horario laboral (%(days)s)"
+
+#. module: minigate_leave_type_description
+#. odoo-python
+#: code:addons/minigate_leave_type_description/models/hr_leave.py:0
+msgid ""
+"• %(employee)s — %(type)s, from %(start)s to %(stop)s — working schedule "
+"«%(calendar)s»: %(why)s."
+msgstr ""
+"• %(employee)s — %(type)s, desde %(start)s hasta %(stop)s — horario laboral "
+"«%(calendar)s»: %(why)s."
