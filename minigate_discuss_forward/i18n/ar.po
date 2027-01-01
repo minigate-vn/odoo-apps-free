@@ -1,0 +1,205 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* minigate_discuss_forward
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 19:24+0000\n"
+"PO-Revision-Date: 2026-12-14 19:24+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: minigate_discuss_forward
+#: model:ir.module.module,description:base.module_minigate_discuss_forward
+msgid ""
+"\n"
+"Forward Discuss Messages\n"
+"========================\n"
+"Odoo Discuss has no Forward button: to pass a message and its files from one channel to a colleague or to another\n"
+"channel you have to copy the text, download the files and send everything again, and the receiver does not know\n"
+"who wrote it first.\n"
+"\n"
+"* Hover a message in a Discuss channel or chat and press **Forward**.\n"
+"* Tick more messages of the same conversation if needed (up to 50).\n"
+"* Choose a colleague (a direct chat is opened for you) or a channel you are a member of, and press **Forward**.\n"
+"* The receiver sees \"Forwarded from <author> - <date>\", the original text and a copy of the files.\n"
+"\n"
+"Works in Odoo 17, 18, 19 and 20, Community and Enterprise. Uses the access rights of Discuss: you can only forward\n"
+"messages you can read, to channels you are in.\n"
+msgstr ""
+"\n"
+"Forward Discuss Messages\n"
+"========================\n"
+"المناقشة في Odoo ليس فيها زر إعادة توجيه: لإعادة توجيه رسالة وملفاتها من قناة إلى زميل أو إلى قناة أخرى\n"
+"عليك نسخ النص وتنزيل الملفات وإرسال كل شيء من جديد، ولا يعرف المستلم\n"
+"من كتبها أولاً.\n"
+"\n"
+"* مرّر المؤشر فوق رسالة في قناة أو محادثة في المناقشة، ثم اضغط **إعادة توجيه**.\n"
+"* حدّد رسائل أخرى من المحادثة نفسها عند الحاجة (حتى 50 رسالة).\n"
+"* اختر زميلاً (تُفتح لك محادثة مباشرة) أو قناة أنت عضو فيها، ثم اضغط **إعادة توجيه**.\n"
+"* يرى المستلم العبارة \"مُعاد توجيهها من <author> - <date>\" والنص الأصلي ونسخة من الملفات.\n"
+"\n"
+"يعمل في Odoo 17 و18 و19 و20، في إصداري Community وEnterprise. يستخدم صلاحيات الوصول في المناقشة: يمكنك إعادة توجيه\n"
+"الرسائل التي تستطيع قراءتها فقط، إلى القنوات التي أنت عضو فيها.\n"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Channel"
+msgstr "القناة"
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Choose a colleague or a channel."
+msgstr "اختر زميلا أو قناة."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Choose at least one message to forward."
+msgstr "اختر رسالة واحدة على الأقل لإعادة توجيهها."
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Colleague"
+msgstr "زميل"
+
+#. module: minigate_discuss_forward
+#: model:ir.model.fields,field_description:minigate_discuss_forward.field_mail_message__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+#: code:addons/minigate_discuss_forward/static/src/js/message_action.js:0
+msgid "Forward"
+msgstr "إعادة توجيه"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forward %s messages"
+msgstr "إعادة توجيه %s رسالة"
+
+#. module: minigate_discuss_forward
+#: model:ir.module.module,shortdesc:base.module_minigate_discuss_forward
+msgid "Forward Discuss Messages"
+msgstr "Forward Discuss Messages"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forward messages"
+msgstr "إعادة توجيه الرسائل"
+
+#. module: minigate_discuss_forward
+#: model:ir.module.module,summary:base.module_minigate_discuss_forward
+msgid ""
+"Forward one or several Discuss messages, with their files, to a colleague or"
+" to a channel you are in. The receiver sees who wrote the message first."
+msgstr ""
+"أعد توجيه رسالة واحدة أو عدة رسائل من المناقشة، مع ملفاتها، إلى زميل أو إلى "
+"قناة أنت عضو فيها. يرى المستلم أولاً من كتب الرسالة."
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Forward to"
+msgstr "إعادة توجيه إلى"
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Forwarded from %(author)s · %(date)s"
+msgstr "أُعيد توجيهها من %(author)s · %(date)s"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.js:0
+msgid "Forwarded to %s"
+msgstr "أُعيد توجيهها إلى %s"
+
+#. module: minigate_discuss_forward
+#: model:ir.actions.client,name:minigate_discuss_forward.action_guide
+#: model:ir.ui.menu,name:minigate_discuss_forward.menu_guide
+msgid "Guide"
+msgstr "الدليل"
+
+#. module: minigate_discuss_forward
+#: model:ir.model.fields,field_description:minigate_discuss_forward.field_mail_message__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: minigate_discuss_forward
+#: model:ir.model,name:minigate_discuss_forward.model_mail_message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Messages to forward"
+msgstr "الرسائل المراد إعادة توجيهها"
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Nothing found."
+msgstr "لم يتم العثور على شيء."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "Only Discuss messages can be forwarded here."
+msgstr "يمكن إعادة توجيه رسائل المناقشة فقط هنا."
+
+#. module: minigate_discuss_forward
+#. odoo-javascript
+#: code:addons/minigate_discuss_forward/static/src/js/forward_dialog.xml:0
+msgid "Search a colleague or a channel…"
+msgstr "ابحث عن زميل أو قناة…"
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "This conversation does not exist any more."
+msgstr "هذه المحادثة لم تعد موجودة."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can forward at most %s messages at once."
+msgstr "يمكنك إعادة توجيه %s رسالة كحد أقصى في كل مرة."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can only forward to a channel you are a member of."
+msgstr "يمكنك إعادة التوجيه إلى قناة أنت عضو فيها فقط."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "You can only forward to a colleague who uses Odoo."
+msgstr "يمكنك إعادة التوجيه إلى زميل يستخدم Odoo فقط."
+
+#. module: minigate_discuss_forward
+#. odoo-python
+#: code:addons/minigate_discuss_forward/models/mail_message.py:0
+msgid "unknown"
+msgstr "مجهول"

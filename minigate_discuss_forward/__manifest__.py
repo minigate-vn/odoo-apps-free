@@ -17,7 +17,7 @@ who wrote it first.
 Works in Odoo 17, 18, 19 and 20, Community and Enterprise. Uses the access rights of Discuss: you can only forward
 messages you can read, to channels you are in.
 """,
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "category": "Productivity/Discuss",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
