@@ -18,7 +18,7 @@ light on a dark screen. Colours that can be read (red, blue, grey signatures) ar
 * Works both ways: light text on a light screen, dark text on a dark screen.
 * One switch in Settings.
 """,
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Productivity/Discuss",
     "author": "MINIGATE Technology Co., Ltd.",
     "website": "https://minigate.com.vn",
